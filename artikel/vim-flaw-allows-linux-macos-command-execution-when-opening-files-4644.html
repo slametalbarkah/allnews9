@@ -1,0 +1,288 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="content-language" content="en">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Vim flaw allows Linux, macOS command execution when opening files</title>
+    <meta name="description" content="This report was submitted with AI assistance. Date: 27.12.2026 Severity: High CVE: CVE-2026-160591 CWE: Improper Neutralization of Special Elements used in">
+    <meta name="keywords" content="flaw, allows, linux, macos, command, execution">
+    <link rel="canonical" href="https://slametalbarkah.github.io/allnews9/artikel/vim-flaw-allows-linux-macos-command-execution-when-opening-files-4644.html">
+    <meta property="og:locale" content="en_US">
+    <meta property="og:title" content="Vim flaw allows Linux, macOS command execution when opening files">
+    <meta property="og:description" content="This report was submitted with AI assistance. Date: 27.12.2026 Severity: High CVE: CVE-2026-160591 CWE: Improper Neutralization of Special Elements used in">
+    <meta property="og:image" content="https://opengraph.githubassets.com/3efb154bb709c7abd69877e933fbe4a9699cecaafcaeddef08724adc633a5005/vim/vim/security/advisories/GHSA-f7c2-f595-5frh">
+    <meta property="og:url" content="https://slametalbarkah.github.io/allnews9/artikel/vim-flaw-allows-linux-macos-command-execution-when-opening-files-4644.html">
+    <meta property="og:type" content="article">
+    <meta property="og:updated_time" content="2027-01-02T06:20:51+07:00">
+    <meta name="pubdate" content="2026-12-29T02:09:21+07:00">
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "NewsArticle", "headline": "Vim flaw allows Linux, macOS command execution when opening files", "image": ["https://opengraph.githubassets.com/3efb154bb709c7abd69877e933fbe4a9699cecaafcaeddef08724adc633a5005/vim/vim/security/advisories/GHSA-f7c2-f595-5frh"], "datePublished": "2026-12-29T02:09:21+07:00", "dateModified": "2027-01-02T06:20:51+07:00", "inLanguage": "en", "author": {"@type": "Person", "name": "Global News Desk Editor"}, "publisher": {"@type": "NewsMediaOrganization", "name": "Global News Desk", "logo": {"@type": "ImageObject", "url": "https://slametalbarkah.github.io/allnews9/favicon.ico"}}, "mainEntityOfPage": {"@type": "WebPage", "@id": "https://slametalbarkah.github.io/allnews9/artikel/vim-flaw-allows-linux-macos-command-execution-when-opening-files-4644.html"}}</script>
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://slametalbarkah.github.io/allnews9/"}, {"@type": "ListItem", "position": 2, "name": "General", "item": "https://slametalbarkah.github.io/allnews9/category-general.html"}, {"@type": "ListItem", "position": 3, "name": "Vim flaw allows Linux, macOS command execution when opening files", "item": "https://slametalbarkah.github.io/allnews9/artikel/vim-flaw-allows-linux-macos-command-execution-when-opening-files-4644.html"}]}</script>
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "What is the main update regarding Vim flaw allows Linux, macOS command execution when opening files?", "acceptedAnswer": {"@type": "Answer", "text": "Date: 27.12.2026\nSeverity: High\nCVE: CVE-2026-160591\nCWE: Improper Neutralization of Special Elements used in an OS Command\n('OS Command Injection') (CWE-78)."}}, {"@type": "Question", "name": "What are the key details about Vim flaw allows Linux, macOS command execution when opening files?", "acceptedAnswer": {"@type": "Answer", "text": "Recent findings suggest that A modeline can set terminal key codes, such as set =... or\nset =..., even when 'modelinestrict' is on. This turns the\nresponses that the terminal sends by itself, for example the answer to the\ncursor position request, into key presses, which can execute commands from\nthe"}}]}</script>
+    <meta property="article:section" content="General">
+    <meta property="article:published_time" content="2026-12-29T02:09:21+07:00">
+    <meta property="article:modified_time" content="2027-01-02T06:20:51+07:00">
+    <style>
+        :root {
+            --primary: #2563eb;
+            --bg-color: #f8fafc;
+            --card-bg: #ffffff;
+            --text-main: #1e293b;
+            --text-muted: #64748b;
+            --border: #e2e8f0;
+            --badge-bg: #eff6ff;
+            --badge-text: #1d4ed8;
+        }
+        body.dark-mode {
+            --bg-color: #0f172a;
+            --card-bg: #1e293b;
+            --text-main: #f1f5f9;
+            --text-muted: #94a3b8;
+            --border: #334155;
+            --badge-bg: #1e3a8a;
+            --badge-text: #93c5fd;
+        }
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: var(--bg-color);
+            color: var(--text-main);
+            margin: 0;
+            padding: 20px;
+            line-height: 1.8;
+        }
+        .article-wrapper {
+            max-width: 840px;
+            margin: 0 auto;
+            background: var(--card-bg);
+            padding: 32px;
+            border-radius: 12px;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.06);
+        }
+        .top-nav {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding-bottom: 16px;
+            margin-bottom: 20px;
+            border-bottom: 1px solid var(--border);
+            flex-wrap: wrap;
+            gap: 10px;
+        }
+        .back-link {
+            text-decoration: none;
+            color: var(--primary);
+            font-weight: 700;
+            font-size: 14px;
+        }
+        .cat-badge {
+            background: var(--badge-bg);
+            color: var(--badge-text);
+            font-size: 12px;
+            font-weight: 700;
+            padding: 4px 10px;
+            border-radius: 6px;
+            text-decoration: none;
+        }
+        h1 {
+            font-size: 28px;
+            line-height: 1.35;
+            margin: 10px 0 14px 0;
+        }
+        .meta-line {
+            font-size: 13px;
+            color: var(--text-muted);
+            margin-bottom: 20px;
+        }
+        .ctrl-btn {
+            background: var(--bg-color);
+            color: var(--text-main);
+            border: 1px solid var(--border);
+            padding: 6px 12px;
+            border-radius: 8px;
+            cursor: pointer;
+            font-size: 12px;
+            font-weight: 600;
+        }
+        @media (max-width: 600px) {
+            body { padding: 0; }
+            .article-wrapper { border-radius: 0; padding: 20px; }
+            h1 { font-size: 22px; }
+        }
+    </style>
+    <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+    <link rel="preconnect" href="https://cdnjs.cloudflare.com" crossorigin>
+    <link rel="dns-prefetch" href="https://cdnjs.cloudflare.com">
+    <meta name="referrer" content="strict-origin-when-cross-origin">
+    <meta http-equiv="X-Content-Type-Options" content="nosniff">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Vim flaw allows Linux, macOS command execution when opening files">
+    <meta name="twitter:description" content="This report was submitted with AI assistance. Date: 27.12.2026 Severity: High CVE: CVE-2026-160591 CWE: Improper Neutralization of Special Elements used in">
+    <meta name="twitter:image" content="https://opengraph.githubassets.com/3efb154bb709c7abd69877e933fbe4a9699cecaafcaeddef08724adc633a5005/vim/vim/security/advisories/GHSA-f7c2-f595-5frh">
+</head>
+<body>
+    <div class="article-wrapper">
+        <div class="top-nav">
+            <a href="../index.html" class="back-link">&larr; Back to Portal Home</a>
+            <div style="display:flex; gap:8px; align-items:center; flex-wrap:wrap;">
+                <a href="../category-general.html" class="cat-badge">General</a>
+                <span class="cat-badge" style="background:#fef3c7; color:#d97706;">⚖️ Neutral</span>
+                <button class="ctrl-btn" onclick="document.body.classList.toggle('dark-mode')">🌙 Dark Mode</button>
+            </div>
+        </div>
+        <h1>Vim flaw allows Linux, macOS command execution when opening files</h1>
+        <div class="meta-line">🌐 Source: <strong>Github</strong> &bull; 📅 <time datetime="2026-12-29T02:09:21+07:00">29 Dec 2026, 02:09 (4 days ago)</time> &bull; ⏱️ 2 min read (333 words, 📖 Standard, 🟡 Moderate)</div>
+        <div style="display:flex; gap:8px; flex-wrap:wrap; margin-bottom:18px;">
+            <a href="https://api.whatsapp.com/send?text=Vim flaw allows Linux, macOS command execution when opening files%20https://slametalbarkah.github.io/allnews9/artikel/vim-flaw-allows-linux-macos-command-execution-when-opening-files-4644.html" target="_blank" rel="noopener" style="background:#25d366; color:#fff; padding:6px 12px; border-radius:6px; font-size:12px; font-weight:700; text-decoration:none;">💬 WhatsApp</a>
+            <a href="https://twitter.com/intent/tweet?text=Vim flaw allows Linux, macOS command execution when opening files&url=https://slametalbarkah.github.io/allnews9/artikel/vim-flaw-allows-linux-macos-command-execution-when-opening-files-4644.html" target="_blank" rel="noopener" style="background:#0f172a; color:#fff; padding:6px 12px; border-radius:6px; font-size:12px; font-weight:700; text-decoration:none;">✖ Share on X</a>
+            <button class="ctrl-btn" onclick="navigator.clipboard.writeText(window.location.href).then(() => { this.innerText='✅ Copied!'; setTimeout(() => this.innerText='🔗 Copy Link', 1800); })">🔗 Copy Link</button>
+        </div>
+        
+        <div class="tldr-box" style="background: rgba(37, 99, 235, 0.08); border-left: 4px solid #2563eb; padding: 14px 18px; border-radius: 8px; margin: 18px 0;">
+            <div style="font-weight: 700; margin-bottom: 8px; color: #2563eb; font-size: 14px;">💡 Key Takeaways</div>
+            <ul style="margin: 0; padding-left: 18px; font-size: 14px; line-height: 1.6;"><li style='margin-bottom:6px;'>Date: 27.12.2026
+Severity: High
+CVE: CVE-2026-160591
+CWE: Improper Neutralization of Special Elements used in an OS Command
+('OS Command Injection') (CWE-78).</li><li style='margin-bottom:6px;'>Recent findings suggest that A modeline can set terminal key codes, such as set =...</li><li style='margin-bottom:6px;'>When an option is set, validate_opt_idx() in src/option.c enforces the
+restrictions for modelines and the sandbox.</li></ul>
+        </div>
+        
+        
+        <div style="display:flex; flex-wrap:wrap; align-items:center; gap:8px; margin:12px 0 18px 0; padding:10px 14px; border:1px solid var(--border, #e2e8f0); border-radius:8px; font-size:13px;">
+            <strong style="color:var(--text-muted, #64748b);">📑 Quick Jump:</strong>
+            <a href="#sec-start-4644"  style="color:var(--primary, #2563eb); text-decoration:none; font-weight:600;">1. Overview</a>
+            <span style="color:var(--text-muted, #64748b);">•</span>
+            <a href="#sec-mid-4644"  style="color:var(--primary, #2563eb); text-decoration:none; font-weight:600;">2. Key Details</a>
+            <span style="color:var(--text-muted, #64748b);">•</span>
+            <a href="#sec-end-4644"  style="color:var(--primary, #2563eb); text-decoration:none; font-weight:600;">3. Closing Notes</a>
+        </div>
+        
+<div style="text-align:center; margin-bottom:20px;"><img decoding="async" alt="Vim flaw allows Linux, macOS command execution when opening files" loading="lazy" src="https://opengraph.githubassets.com/3efb154bb709c7abd69877e933fbe4a9699cecaafcaeddef08724adc633a5005/vim/vim/security/advisories/GHSA-f7c2-f595-5frh" style="max-width:100%; height:auto; border-radius:8px;"/></div>
+<div style="text-align:center; margin:20px 0;">
+<script type="text/javascript">
+        atOptions = {
+            'key' : 'f9e40eb3b3cd05f1038aac7b36b33ad2',
+            'format' : 'iframe',
+            'height' : 90,
+            'width' : 728,
+            'params' : {}
+        };
+    </script>
+<script src="https://upholdbrilliancerecast.com/f9e40eb3b3cd05f1038aac7b36b33ad2/invoke.js" type="text/javascript"></script>
+</div>
+<div class="article-body" style="line-height: 1.8;">
+<p id="sec-start-4644">This report was submitted with AI assistance.</p>
+<p>Date: 27.12.2026
+Severity: High
+CVE: CVE-2026-160591
+CWE: Improper Neutralization of Special Elements used in an OS Command
+('OS Command Injection') (CWE-78).</p>
+<p>Recent findings suggest that A modeline can set terminal key codes, such as set =... or
+set =..., even when 'modelinestrict' is on. This turns the
+responses that the terminal sends by itself, for example the answer to the
+cursor position request, into key presses, which can execute commands from
+the opened file without any key press by the user.</p>
+<p>When an option is set, validate_opt_idx() in src/option.c enforces the
+restrictions for modelines and the sandbox. For a key code (t_xx or a
+ name) the option index is negative and the key code carries none of
+the option flags, so both the modeline check and the sandbox check are
+skipped:.</p>
+<p>This also contradicts :help :set-termcap, which states that the t_xx
+options cannot be set from a modeline or in the sandbox.</p>
+<p id="sec-mid-4644">By mapping the bytes of a terminal response to characters, for example the
+[2 of the cursor position report requested at startup, a modeline in
+an ordinary text file can synthesize a command such as Y@" that yanks a
+line and executes it, so opening the file runs a command of the author's
+choosing. The same applies to focus reporting responses in a running Vim,
+and, through the sandbox gap, to the commands in a tags file even with
+'nomodeline'.</p>
+<p>The issue has been addressed by rejecting any attempt to set a key code
+from a modeline and in the sandbox.</p>
+<p>A person who opens a text file from an untrusted source, with any name such
+as README.md or Makefile, runs operating-system commands chosen by its
+author with their own privileges. Exploitation requires:.</p>
+<p>It works in the default configuration for terminal Vim, the GUI version is not affected.</p>
+<p>The Vim project would like to thank raster0x2a for reporting the concern.</p>
+<p id="sec-end-4644">The matter has been fixed as of Vim patch v9.2.1608.</p>
+<div style="margin:16px 0;padding:12px 16px;background:rgba(37,99,235,0.05);border-left:3px solid #2563eb;border-radius:6px;font-size:14px;"><strong>📌 Read also:</strong><ul style="margin:6px 0 0 0;padding-left:18px;"><li><a href="ai-agents-find-a-26-year-old-linux-flaw-that-gives-any-user-full--3068.html" style="color:var(--primary,#2563eb);font-weight:600;text-decoration:none;">AI agents find a 26-year-old Linux flaw that gives any user full control</a></li><li><a href="how-to-view-markdown-files-on-linux-in-a-terminal-desktop-or-brow-2695.html" style="color:var(--primary,#2563eb);font-weight:600;text-decoration:none;">How to View Markdown Files on Linux in a Terminal, Desktop or Browser</a></li></ul></div>
+<p style="margin-top: 25px;">
+<a href="https://github.com/vim/vim/security/advisories/GHSA-f7c2-f595-5frh" rel="nofollow noopener" style="color: #0d6efd; text-decoration: none; font-weight: bold;" target="_blank">
+                        → Read original article
+                    </a>
+</p>
+</div>
+<div style="text-align:center; margin:20px 0;">
+<script type="text/javascript">
+        atOptions = {
+            'key' : 'f9e40eb3b3cd05f1038aac7b36b33ad2',
+            'format' : 'iframe',
+            'height' : 90,
+            'width' : 728,
+            'params' : {}
+        };
+    </script>
+<script src="https://upholdbrilliancerecast.com/f9e40eb3b3cd05f1038aac7b36b33ad2/invoke.js" type="text/javascript"></script>
+</div>
+
+        
+    <nav aria-label="Article navigation" style="display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px;margin-top:22px;padding:14px;background:var(--bg-color,#f8fafc);border:1px solid var(--border,#e2e8f0);border-radius:8px;font-size:13px;">
+        <div><a href="february-argument-session-will-include-major-immigration-dispute--1937.html" style="color:var(--primary,#2563eb);text-decoration:none;font-weight:600;">&larr; Newer: #1937. February argument session will include major immigratio</a></div>
+        <div><a href="tech-report-the-best-new-wallcoverings-of-2026-1832.html" style="color:var(--primary,#2563eb);text-decoration:none;font-weight:600;">Older: #1832. Tech Report: The Best New Wallcoverings of 2026 &rarr;</a></div>
+    </nav>
+    
+        
+    <div style="margin-top: 28px; padding-top: 18px; border-top: 1px dashed var(--border, #e2e8f0);">
+        <h3 style="font-size: 16px; margin: 0 0 12px 0; color: var(--text-main, #1e293b);">🔗 Related Articles</h3>
+        
+        <a href="ai-agents-find-a-26-year-old-linux-flaw-that-gives-any-user-full--3068.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #3068. AI agents find a 26-year-old Linux flaw that gives any user full control
+        </a>
+        
+        <a href="how-to-view-markdown-files-on-linux-in-a-terminal-desktop-or-brow-2695.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #2695. How to View Markdown Files on Linux in a Terminal, Desktop or Browser
+        </a>
+        
+        <a href="industry-news-ohio-now-allows-direct-sales-of-more-ev-brands-but--4734.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #4734. Industry News: Ohio Now Allows Direct Sales Of More EV Brands, But There’s a Catch
+        </a>
+        
+        <a href="linux-mint-and-deepin-both-turn-27-amid-distro-release-flurry-4394.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #4394. Linux Mint and Deepin both turn 27 amid distro release flurry
+        </a>
+        
+    </div>
+    
+        
+    <div style="margin-top:22px;padding:14px 16px;border:1px solid var(--border,#e2e8f0);border-radius:8px;font-size:13px;">
+        <div style="font-weight:700;margin-bottom:8px;color:var(--text-main,#1e293b);">⚡ Freshly Published Articles</div>
+        <ul style="margin:0;padding-left:18px;"><li style="margin-bottom:5px;"><a href="discrete-transactions-oracle7s-no-undo-update-measured-on-734-and-4896.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #4896. Discrete Transactions: Oracle7&#x27;s No-Undo Update, Measured on 7.3.4 and 26ai</a></li><li style="margin-bottom:5px;"><a href="same-prompt-4-ai-video-models-first-take-the-prettiest-runner-ran-4897.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #4897. Same prompt, 4 AI video models, first take: the prettiest runner ran into the sea</a></li><li style="margin-bottom:5px;"><a href="nfl-news-live-updates-christian-mccaffrey-ceedee-lamb-not-expecte-4583.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #4583. NFL news, live updates: Christian McCaffrey, CeeDee Lamb not expected to play Week 17; Jahmyr Gibbs sits out with ankle injury; Falcons release DE James Pearce Jr.</a></li><li style="margin-bottom:5px;"><a href="the-10-greatest-middle-earth-villains-that-arent-sauron-4628.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #4628. The 10 Greatest Middle-earth Villains That Aren&#x27;t Sauron</a></li><li style="margin-bottom:5px;"><a href="most-caches-in-system-design-are-an-apology-for-a-missing-index-4900.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #4900. Most caches in system design are an apology for a missing index</a></li><li style="margin-bottom:5px;"><a href="decoding-cs2s-latest-crosshair-codes-in-30-lines-of-javascript-4902.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #4902. Decoding CS2&#x27;s latest crosshair codes in 30 lines of JavaScript</a></li><li style="margin-bottom:5px;"><a href="the-empty-program-that-exposed-a-startup-regression-in-bibo-4905.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #4905. The empty program that exposed a startup regression in Bibo</a></li><li style="margin-bottom:5px;"><a href="our-cad-tests-checked-every-size-and-missed-that-the-hook-was-on--4904.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #4904. Our CAD Tests Checked Every Size and Missed That the Hook Was on the Wrong Side</a></li><li style="margin-bottom:5px;"><a href="my-2027-developer-goals-scaling-open-source-projects-shipping-bet-4906.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #4906. My 2027 Developer Goals: Scaling Open-Source Projects, Shipping Better UX, and Building with AI</a></li><li style="margin-bottom:5px;"><a href="football-301-on-nfc-north-showdown-heres-what-will-ultimately-dec-4580.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #4580. Football 301 on NFC North showdown: Here&#x27;s what will ultimately decide Lions-Bears</a></li><li style="margin-bottom:5px;"><a href="latest-update-harry-potter-season-1-review-removed-from-rotten-to-4629.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #4629. Latest Update: Harry Potter Season 1 Review Removed From Rotten Tomatoes After Major Critic Controversy</a></li><li style="margin-bottom:5px;"><a href="radiant-logistics-adjusted-ebitda-jumps-79-4587.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #4587. Radiant Logistics&#x27; Adjusted EBITDA Jumps 79%</a></li></ul>
+    </div>
+    
+        <footer style="margin-top:28px; padding-top:16px; border-top:1px solid var(--border); font-size:13px; color:var(--text-muted); display:flex; flex-wrap:wrap; gap:14px; justify-content:space-between;">
+            <span>&copy; Global News Desk</span>
+            <span style="display:flex; gap:14px; flex-wrap:wrap;">
+                <a href="../index.html" style="color:var(--primary); text-decoration:none;">Home</a>
+                <a href="../about.html" style="color:var(--primary); text-decoration:none;">About</a>
+                <a href="../editorial-policy.html" style="color:var(--primary); text-decoration:none;">Editorial Policy</a>
+                <a href="../sitemap.html" style="color:var(--primary); text-decoration:none;">Sitemap</a>
+                <a href="../feed.xml" style="color:var(--primary); text-decoration:none;">RSS</a>
+            </span>
+        </footer>
+    </div>
+    <script>
+        (function() {
+            const saved = localStorage.getItem('themeMode');
+            if (saved === 'dark' || saved === 'oled' || (!saved && new Date().getHours() >= 18)) {
+                document.body.classList.add('dark-mode');
+            }
+            const btn = document.querySelector('.top-nav .ctrl-btn');
+            if (btn) {
+                btn.onclick = function() {
+                    document.body.classList.toggle('dark-mode');
+                    localStorage.setItem('themeMode', document.body.classList.contains('dark-mode') ? 'dark' : 'light');
+                };
+            }
+        })();
+    </script>
+</body>
+</html>
