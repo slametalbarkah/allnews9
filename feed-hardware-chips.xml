@@ -5,9 +5,40 @@
     <link>https://slametalbarkah.github.io/allnews9/</link>
     <description>Curated English news feed for Hardware & Chips.</description>
     <language>en-us</language>
-    <lastBuildDate>Fri, 01 Jan 2027 06:23:04 +0700</lastBuildDate>
-    <pubDate>Fri, 01 Jan 2027 06:23:04 +0700</pubDate>
+    <lastBuildDate>Fri, 01 Jan 2027 12:48:45 +0700</lastBuildDate>
+    <pubDate>Fri, 01 Jan 2027 12:48:45 +0700</pubDate>
     
+            <item>
+                <title>A gaming PC drawing 400W for three hours costs about 22 cents a session. Idle is the trap.</title>
+                <link>https://slametalbarkah.github.io/allnews9/artikel/a-gaming-pc-drawing-400w-for-three-hours-costs-about-22-cents-a-s-3865.html</link>
+                <guid>https://slametalbarkah.github.io/allnews9/artikel/a-gaming-pc-drawing-400w-for-three-hours-costs-about-22-cents-a-s-3865.html</guid>
+                <pubDate>Fri, 01 Jan 2027 12:43:35 +0700</pubDate>
+                <description>According to recent reports, A gaming PC with a 400-watt power draw sounds like it should be expensive to run. The session maths indicates otherwise — and the hours you are not gaming are where the real waste hides. Take a PC that actually pulls 400W from the wall while gaming (n...</description>
+            </item>
+            <item>
+                <title>Tech Report: The Next Gaming Laptop Breakthrough Isn’t Just About More Power - It’s About What You See</title>
+                <link>https://slametalbarkah.github.io/allnews9/artikel/tech-report-the-next-gaming-laptop-breakthrough-isnt-just-about-m-3747.html</link>
+                <guid>https://slametalbarkah.github.io/allnews9/artikel/tech-report-the-next-gaming-laptop-breakthrough-isnt-just-about-m-3747.html</guid>
+                <pubDate>Fri, 01 Jan 2027 12:07:00 +0700</pubDate>
+                <description>At CES 2027, ASUS ROG’s evolving Nebula display technology and new
+        Zephyrus G14 and G16 make the case for a more complete kind of
+        performance. Ask anyone what makes a great gaming laptop, and the conversation
+        usually starts with the processor and graphi...</description>
+            </item>
+            <item>
+                <title>Should You Sell the Semiconductor ETF After One of Its Worst Quarters Ever?</title>
+                <link>https://slametalbarkah.github.io/allnews9/artikel/should-you-sell-the-semiconductor-etf-after-one-of-its-worst-quar-3682.html</link>
+                <guid>https://slametalbarkah.github.io/allnews9/artikel/should-you-sell-the-semiconductor-etf-after-one-of-its-worst-quar-3682.html</guid>
+                <pubDate>Fri, 01 Jan 2027 08:37:01 +0700</pubDate>
+                <description>By Daniel Sparks – Dec 31, 2026 at 8:37PM EST. 10 stocks we like better than VanEck ETF Trust - VanEck Semiconductor ETF ›. Recent findings suggest that with just hours left in 2026, the VanEck Semiconductor ETF (SMH -1.40%) is still up about 19% for the year. That's quite a feat...</description>
+            </item>
+            <item>
+                <title>Latest Update: Keeping SSH keys off my laptop</title>
+                <link>https://slametalbarkah.github.io/allnews9/artikel/latest-update-keeping-ssh-keys-off-my-laptop-3708.html</link>
+                <guid>https://slametalbarkah.github.io/allnews9/artikel/latest-update-keeping-ssh-keys-off-my-laptop-3708.html</guid>
+                <pubDate>Fri, 01 Jan 2027 05:47:00 +0700</pubDate>
+                <description>December 31, 2026Gavin CarothersselfsecurityCC BY 4.0. Just want the app? Pocket Signer is an open-source SSH agent and iPhone app (live on GitHub, with TestFlight in Apple review) that keeps long-lived SSH keys off your laptop, signs with Face ID, and defaults to 12-hour certifi...</description>
+            </item>
             <item>
                 <title>Tech Report: Prediction: Nvidia Stock Will Trade at This Price by the End of 2027</title>
                 <link>https://slametalbarkah.github.io/allnews9/artikel/tech-report-prediction-nvidia-stock-will-trade-at-this-price-by-t-3025.html</link>
@@ -47,6 +78,13 @@
                 <description>By Brett Schafer – Dec 31, 2026 at 3:24PM EST. 10 stocks we like better than Nvidia ›. Sources indicate that the stock market collectively decided that Nvidia (NVDA -1.33%) was worth much less in 2026 than it had previously thought. Due to a host of problems, some of which involv...</description>
             </item>
             <item>
+                <title>The Next Evolution in Laptop Tech Starts With Your Screen</title>
+                <link>https://slametalbarkah.github.io/allnews9/artikel/the-next-evolution-in-laptop-tech-starts-with-your-screen-3717.html</link>
+                <guid>https://slametalbarkah.github.io/allnews9/artikel/the-next-evolution-in-laptop-tech-starts-with-your-screen-3717.html</guid>
+                <pubDate>Fri, 01 Jan 2027 01:30:21 +0700</pubDate>
+                <description>This article was produced in collaboration with our sponsor, ASUS ROG. We are well-and-truly beyond the age of laptops needing more than just a solid processor and graphic cards to do the countless tasks we ask of them. Of course, there’s no denying you do still need these as a s...</description>
+            </item>
+            <item>
                 <title>High-NA EUV unlocks curved chip interconnects that improve chip frequencies</title>
                 <link>https://slametalbarkah.github.io/allnews9/artikel/high-na-euv-unlocks-curved-chip-interconnects-that-improve-chip-f-3595.html</link>
                 <guid>https://slametalbarkah.github.io/allnews9/artikel/high-na-euv-unlocks-curved-chip-interconnects-that-improve-chip-f-3595.html</guid>
@@ -80,41 +118,6 @@
                 <guid>https://slametalbarkah.github.io/allnews9/artikel/open-source-nouveau-linux-driver-reaches-60-of-nvidias-binary-per-2697.html</guid>
                 <pubDate>Thu, 31 Dec 2026 20:20:00 +0700</pubDate>
                 <description>Linux fans with an Nvidia graphics card have always had a tricky choice: use the open-source Nouveau driver with limited performance, or bite the bullet and use the fast proprietary driver that often comes with installation headaches. That choice is steadily tilting towards the o...</description>
-            </item>
-            <item>
-                <title>Latest Update: Prediction: This Is What a $5,000 Investment in Nvidia Right Now Could Be Worth by the End of 2027 in a Best-Case and Worst-Case Scenario</title>
-                <link>https://slametalbarkah.github.io/allnews9/artikel/latest-update-prediction-this-is-what-a-5000-investment-in-nvidia-738.html</link>
-                <guid>https://slametalbarkah.github.io/allnews9/artikel/latest-update-prediction-this-is-what-a-5000-investment-in-nvidia-738.html</guid>
-                <pubDate>Thu, 31 Dec 2026 20:00:02 +0700</pubDate>
-                <description>By Geoffrey Seiler – Dec 31, 2026 at 8:00AM EST. 10 stocks we like better than Nvidia ›. In a recent development, while Nvidia (NVDA -2.46%) has long been the poster child of the AI infrastructure build-out, the stock is much more polarizing heading into 2027 than it has been in ...</description>
-            </item>
-            <item>
-                <title>Budget GTX 1650 unlocked to full RTX 2070 core count via USB tool — salvaged TU106 GPU hits up to 3.5X the performance in Cyberpunk 2077 with DLSS, 1.4X without</title>
-                <link>https://slametalbarkah.github.io/allnews9/artikel/budget-gtx-1650-unlocked-to-full-rtx-2070-core-count-via-usb-tool-2703.html</link>
-                <guid>https://slametalbarkah.github.io/allnews9/artikel/budget-gtx-1650-unlocked-to-full-rtx-2070-core-count-via-usb-tool-2703.html</guid>
-                <pubDate>Thu, 31 Dec 2026 20:00:00 +0700</pubDate>
-                <description>Industry observers note that A GeForce GTX 1650 owner, GitHub user ZuzeTt, has successfully used the free nv-uefi-unlocker tool to power on every CUDA core inside the Turing graphics card. This user's specific revision of the GeForce GTX 1650 employs the TU106 chip, the same one ...</description>
-            </item>
-            <item>
-                <title>2 Stocks That Are Better Buys Than Nvidia Right Now</title>
-                <link>https://slametalbarkah.github.io/allnews9/artikel/2-stocks-that-are-better-buys-than-nvidia-right-now-742.html</link>
-                <guid>https://slametalbarkah.github.io/allnews9/artikel/2-stocks-that-are-better-buys-than-nvidia-right-now-742.html</guid>
-                <pubDate>Thu, 31 Dec 2026 19:52:01 +0700</pubDate>
-                <description>By James Halley – Dec 31, 2026 at 7:52AM EST. 10 stocks we like better than Intuitive Surgical ›. According to recent reports, while Nvidia (NVDA -2.46%) has dominated financial headlines for years as the face of the artificial intelligence (AI) boom, investing in the market's ho...</description>
-            </item>
-            <item>
-                <title>Latest Update: Silver smuggling seizures surge 7X in Hong Kong — semiconductor and electronics industries drive demand for precious metal</title>
-                <link>https://slametalbarkah.github.io/allnews9/artikel/latest-update-silver-smuggling-seizures-surge-7x-in-hong-kong-sem-2713.html</link>
-                <guid>https://slametalbarkah.github.io/allnews9/artikel/latest-update-silver-smuggling-seizures-surge-7x-in-hong-kong-sem-2713.html</guid>
-                <pubDate>Thu, 31 Dec 2026 19:40:00 +0700</pubDate>
-                <description>Hong Kong Customs confiscated more than seven times as much smuggled silver in the first nine months of 2026 as in the whole of 2025, reports the South China Morning Post. The main reason behind the apparent surge in illicit silver trade is reportedly not the considerable increas...</description>
-            </item>
-            <item>
-                <title>9 Gaming Upcoming Year's Resolutions You Might Actually Keep in 2027</title>
-                <link>https://slametalbarkah.github.io/allnews9/artikel/9-gaming-upcoming-years-resolutions-you-might-actually-keep-in-20-843.html</link>
-                <guid>https://slametalbarkah.github.io/allnews9/artikel/9-gaming-upcoming-years-resolutions-you-might-actually-keep-in-20-843.html</guid>
-                <pubDate>Thu, 31 Dec 2026 19:00:22 +0700</pubDate>
-                <description>Industry observers note that fun game for your New Year’s Eve: Ask your fellow gamers about their New Year's resolution. We already know exactly how this will play out: Someone will say 1440p. Someone else will hold out for 4K. A Steam Deck owner will proudly announce their goal ...</description>
             </item>
 </channel>
 </rss>

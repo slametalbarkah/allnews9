@@ -5,113 +5,113 @@
     <link>https://slametalbarkah.github.io/allnews9/</link>
     <description>Curated English news feed for AI & Tech.</description>
     <language>en-us</language>
-    <lastBuildDate>Fri, 01 Jan 2027 06:23:04 +0700</lastBuildDate>
-    <pubDate>Fri, 01 Jan 2027 06:23:04 +0700</pubDate>
+    <lastBuildDate>Fri, 01 Jan 2027 12:48:45 +0700</lastBuildDate>
+    <pubDate>Fri, 01 Jan 2027 12:48:45 +0700</pubDate>
     
             <item>
-                <title>AI Landing Pages: 1 Reference Changed Everything</title>
-                <link>https://slametalbarkah.github.io/allnews9/artikel/ai-landing-pages-1-reference-changed-everything-3529.html</link>
-                <guid>https://slametalbarkah.github.io/allnews9/artikel/ai-landing-pages-1-reference-changed-everything-3529.html</guid>
-                <pubDate>Fri, 01 Jan 2027 06:18:50 +0700</pubDate>
-                <description>Recent findings suggest that yesterday morning I made an AI build the same landing page twice. Same brief, same model, back to back. One run got words only. The other got words plus a design reference. It has been revealed that I expected a difference. I didn't expect a different...</description>
+                <title>I gave an AI agent a map of the Lichess app. It didn't help.</title>
+                <link>https://slametalbarkah.github.io/allnews9/artikel/i-gave-an-ai-agent-a-map-of-the-lichess-app-it-didnt-help-3866.html</link>
+                <guid>https://slametalbarkah.github.io/allnews9/artikel/i-gave-an-ai-agent-a-map-of-the-lichess-app-it-didnt-help-3866.html</guid>
+                <pubDate>Fri, 01 Jan 2027 12:43:25 +0700</pubDate>
+                <description>I maintain flutter_atlas, an open source tool that reads a Flutter project and builds a map of it: screens, navigation, state, API calls and storage. Every entry has a file and a line. A coding agent can ask it questions over MCP. It sounds obvious that an agent with a map does b...</description>
             </item>
             <item>
-                <title>My LLM benchmark said 237,650 tokens per second</title>
-                <link>https://slametalbarkah.github.io/allnews9/artikel/my-llm-benchmark-said-237650-tokens-per-second-3546.html</link>
-                <guid>https://slametalbarkah.github.io/allnews9/artikel/my-llm-benchmark-said-237650-tokens-per-second-3546.html</guid>
-                <pubDate>Fri, 01 Jan 2027 06:07:37 +0700</pubDate>
-                <description>According to recent reports, I maintain llmrace, an open source tool that sends the same request to several LLMs at once and compares them. I raced six cloud models through OpenRouter, and it told me gpt-oss-120b had answered one prompt at 237,650 tokens per second. It hadn't. He...</description>
+                <title>Industry News: A cache hit is still a generated answer: scoping response reuse for LLM APIs</title>
+                <link>https://slametalbarkah.github.io/allnews9/artikel/industry-news-a-cache-hit-is-still-a-generated-answer-scoping-res-3867.html</link>
+                <guid>https://slametalbarkah.github.io/allnews9/artikel/industry-news-a-cache-hit-is-still-a-generated-answer-scoping-res-3867.html</guid>
+                <pubDate>Fri, 01 Jan 2027 12:43:08 +0700</pubDate>
+                <description>Operator disclosure: I work on AbliteratedAI, a hosted OpenAI-compatible API for six abliterated open-weight model families. This is vendor-side engineering guidance about reusing generated answers. It is not an independent benchmark, a security certification, or a guarantee abou...</description>
             </item>
             <item>
-                <title>Media Stocks Winners &amp; Losers In 2026: Shares Catch Year-End Break As AI Darlings Stumble</title>
-                <link>https://slametalbarkah.github.io/allnews9/artikel/media-stocks-winners-losers-in-2026-shares-catch-year-end-break-a-3051.html</link>
-                <guid>https://slametalbarkah.github.io/allnews9/artikel/media-stocks-winners-losers-in-2026-shares-catch-year-end-break-a-3051.html</guid>
-                <pubDate>Fri, 01 Jan 2027 05:34:51 +0700</pubDate>
-                <description>A booming box office made stars of movie theater stocks in 2026 with AMC Entertainment, Cinemark, Marcus and Imax all cracking the top 10 best performers list. Vibrant demand for live events also powered shares of Live Nation and Sphere, especially after the latter revealed looks...</description>
+                <title>Andy Cohen Slams AI During CNN’s ‘New Year’s Eve Live’: “That B*tch Is Not Our Friend”</title>
+                <link>https://slametalbarkah.github.io/allnews9/artikel/andy-cohen-slams-ai-during-cnns-new-years-eve-live-that-btch-is-n-3693.html</link>
+                <guid>https://slametalbarkah.github.io/allnews9/artikel/andy-cohen-slams-ai-during-cnns-new-years-eve-live-that-btch-is-n-3693.html</guid>
+                <pubDate>Fri, 01 Jan 2027 12:04:58 +0700</pubDate>
+                <description>As the Newly introduced Year’s drinks flow, Andy Cohen is ringing in 2027 with a message condemning artificial intelligence. During CNN’s Fresh Year’s Eve Live broadcast on Thursday, the Emmy winner declared “that bitch is not our friend” as he and co-host Anderson Cooper played ...</description>
             </item>
             <item>
-                <title>Your S&amp;P 500 Index Fund Doesn't Own SpaceX or Anthropic. Here's My Estimate of the Cost So Far on Every $10,000.</title>
-                <link>https://slametalbarkah.github.io/allnews9/artikel/your-sp-500-index-fund-doesnt-own-spacex-or-anthropic-heres-my-es-3026.html</link>
-                <guid>https://slametalbarkah.github.io/allnews9/artikel/your-sp-500-index-fund-doesnt-own-spacex-or-anthropic-heres-my-es-3026.html</guid>
-                <pubDate>Fri, 01 Jan 2027 05:33:01 +0700</pubDate>
-                <description>By Daniel Sparks – Dec 31, 2026 at 5:33PM EST. 10 stocks we like better than S&amp;P 500 Index ›. From the close of its first day of trading on Nov. 19 through Tuesday's close, shares of artificial intelligence manufacturer Anthropic (ANT -5.65%) soared about 55%. The S&amp;P 500 (^GSPC ...</description>
+                <title>Tech Report: Microsoft Brings MAI Cyber 2 Flash to Three MDASH Regions</title>
+                <link>https://slametalbarkah.github.io/allnews9/artikel/tech-report-microsoft-brings-mai-cyber-2-flash-to-three-mdash-reg-3860.html</link>
+                <guid>https://slametalbarkah.github.io/allnews9/artikel/tech-report-microsoft-brings-mai-cyber-2-flash-to-three-mdash-reg-3860.html</guid>
+                <pubDate>Fri, 01 Jan 2027 12:04:02 +0700</pubDate>
+                <description>Microsoft made MAI Cyber 2 Flash available on December 31, 2026 to MDASH preview customers in Japan East, France Central and West US, giving security teams there a lower-cost option for finding and validating vulnerabilities in code. Additional regions are planned for January 202...</description>
             </item>
             <item>
-                <title>Stock Market Today, Dec. 31: Nvidia Ends 2026 Down Amid AI Chip Probe Fallout</title>
-                <link>https://slametalbarkah.github.io/allnews9/artikel/stock-market-today-dec-31-nvidia-ends-2026-down-amid-ai-chip-prob-3027.html</link>
-                <guid>https://slametalbarkah.github.io/allnews9/artikel/stock-market-today-dec-31-nvidia-ends-2026-down-amid-ai-chip-prob-3027.html</guid>
-                <pubDate>Fri, 01 Jan 2027 05:19:21 +0700</pubDate>
-                <description>By Robert Izquierdo – Dec 31, 2026 at 5:19PM EST. NASDAQ · As of 4:00 PM ET 12/31/26. According to recent reports, nvidia (NVDA -1.33%), an AI accelerators, graphics chips, and data-center networking hardware provider, closed at $134.85, down 1.33%. Thursday trading reflected pre...</description>
+                <title>Latest Update: Why indie agencies are handing over their operation to AI agents</title>
+                <link>https://slametalbarkah.github.io/allnews9/artikel/latest-update-why-indie-agencies-are-handing-over-their-operation-3813.html</link>
+                <guid>https://slametalbarkah.github.io/allnews9/artikel/latest-update-why-indie-agencies-are-handing-over-their-operation-3813.html</guid>
+                <pubDate>Fri, 01 Jan 2027 12:01:00 +0700</pubDate>
+                <description>In a recent development, use code SAVE2027 on all passes to save. Ends Dec. 31. Small independent marketing agencies are turning to AI agents to help them offer a greater range of services to more clients. Sources indicate that butler/Till, for example, expects to manage 20% of i...</description>
             </item>
             <item>
-                <title>Breaking: Delta Air Lines Facing 2nd Lawsuit Over Alleged AI Surveillance Pricing</title>
-                <link>https://slametalbarkah.github.io/allnews9/artikel/breaking-delta-air-lines-facing-2nd-lawsuit-over-alleged-ai-surve-3356.html</link>
-                <guid>https://slametalbarkah.github.io/allnews9/artikel/breaking-delta-air-lines-facing-2nd-lawsuit-over-alleged-ai-surve-3356.html</guid>
-                <pubDate>Fri, 01 Jan 2027 04:38:41 +0700</pubDate>
-                <description>If you've ever returned to an airline's website to book a flight, only to discover that the airfare has increased since your last search, you might have wondered whether the airline knew you were coming back. According to a second proposed class action lawsuit filed against Delta...</description>
+                <title>Industry News: Anderson Cooper Loses It When Andy Cohen Suggests Sparring With AI on NYE: “Not Our Friend”</title>
+                <link>https://slametalbarkah.github.io/allnews9/artikel/industry-news-anderson-cooper-loses-it-when-andy-cohen-suggests-s-3619.html</link>
+                <guid>https://slametalbarkah.github.io/allnews9/artikel/industry-news-anderson-cooper-loses-it-when-andy-cohen-suggests-s-3619.html</guid>
+                <pubDate>Fri, 01 Jan 2027 11:05:55 +0700</pubDate>
+                <description>It may be a new year, but it’s Anderson Cooper‘s same giggles on CNN‘s holiday special, New Year’s Eve Live 2027. With Cooper and Andy Cohen back for their 10th consecutive year co-hosting the program, it didn’t take long for the Watch What Happens Live host to have the journalis...</description>
             </item>
             <item>
-                <title>FAA strikes deal for potential stake in AI firm Air Space Intelligence</title>
-                <link>https://slametalbarkah.github.io/allnews9/artikel/faa-strikes-deal-for-potential-stake-in-ai-firm-air-space-intelli-2796.html</link>
-                <guid>https://slametalbarkah.github.io/allnews9/artikel/faa-strikes-deal-for-potential-stake-in-ai-firm-air-space-intelli-2796.html</guid>
-                <pubDate>Fri, 01 Jan 2027 04:14:28 +0700</pubDate>
-                <description>The Federal Aviation Administration struck an agreement with artificial intelligence firm Air Space Intelligence that grants the federal agency the option to buy stock in the manufacturer, according to a press release on Thursday. The FAA said the deal would come at no upfront co...</description>
+                <title>FCC grants second approval for an orbital AI data center</title>
+                <link>https://slametalbarkah.github.io/allnews9/artikel/fcc-grants-second-approval-for-an-orbital-ai-data-center-3605.html</link>
+                <guid>https://slametalbarkah.github.io/allnews9/artikel/fcc-grants-second-approval-for-an-orbital-ai-data-center-3605.html</guid>
+                <pubDate>Fri, 01 Jan 2027 10:39:33 +0700</pubDate>
+                <description>American company Starcloud gets permission to deploy 88,000 satellites for its constellation. The Federal Communications Commission has granted its second approval for the deployment satellites that will be used to build an orbital AI data center. In an announcement, the agency h...</description>
             </item>
             <item>
-                <title>Anthropic pledges to make cybersecurity ‘top priority’ in 2027 following AI lab breaches</title>
-                <link>https://slametalbarkah.github.io/allnews9/artikel/anthropic-pledges-to-make-cybersecurity-top-priority-in-2027-foll-3299.html</link>
-                <guid>https://slametalbarkah.github.io/allnews9/artikel/anthropic-pledges-to-make-cybersecurity-top-priority-in-2027-foll-3299.html</guid>
-                <pubDate>Fri, 01 Jan 2027 04:09:19 +0700</pubDate>
-                <description>UPDATED 16:09 EST / DECEMBER 31 2026. Anthropic PBC will step up its cybersecurity efforts next year to fend off attempts to steal its artificial intelligence models’ code. “Anthropic is making security its top priority in the new year,” Chief Executive Officer Dario Amodei wrote...</description>
+                <title>Breaking: Anthropic CTO Apologizes for Claude Privacy Lapses and Releases Audits</title>
+                <link>https://slametalbarkah.github.io/allnews9/artikel/breaking-anthropic-cto-apologizes-for-claude-privacy-lapses-and-r-3861.html</link>
+                <guid>https://slametalbarkah.github.io/allnews9/artikel/breaking-anthropic-cto-apologizes-for-claude-privacy-lapses-and-r-3861.html</guid>
+                <pubDate>Fri, 01 Jan 2027 10:39:07 +0700</pubDate>
+                <description>Anthropic is auditing all of its vendor relationships and its own data collection after two Claude privacy incidents, with Chief Technology Officer Rahul Patil personally apologizing for the mistakes and the company’s slow communication. According to recent reports, in a statemen...</description>
             </item>
             <item>
-                <title>Apple pushes back as OpenAI seeks more time to turn over documents</title>
-                <link>https://slametalbarkah.github.io/allnews9/artikel/apple-pushes-back-as-openai-seeks-more-time-to-turn-over-document-3070.html</link>
-                <guid>https://slametalbarkah.github.io/allnews9/artikel/apple-pushes-back-as-openai-seeks-more-time-to-turn-over-document-3070.html</guid>
-                <pubDate>Fri, 01 Jan 2027 03:27:31 +0700</pubDate>
-                <description>In a newly introduced court filing, Apple claims OpenAI is refusing to conduct a court-mandated search for documents it had previously agreed to look for. Here are the details. Since Apple sued OpenAI, two former employees, and io Products earlier this year, accusing them of trad...</description>
+                <title>Anthropic Discloses Erroneous Sharing of Claude Data With Sift</title>
+                <link>https://slametalbarkah.github.io/allnews9/artikel/anthropic-discloses-erroneous-sharing-of-claude-data-with-sift-3863.html</link>
+                <guid>https://slametalbarkah.github.io/allnews9/artikel/anthropic-discloses-erroneous-sharing-of-claude-data-with-sift-3863.html</guid>
+                <pubDate>Fri, 01 Jan 2027 10:13:01 +0700</pubDate>
+                <description>Anthropic has disclosed that it unintentionally sent Claude chat, project, and artifact titles to Sift, a vendor it uses to detect fake accounts and fraud, along with page addresses and, in limited cases, mobile device location. Full conversations were not shared, but titles can ...</description>
             </item>
             <item>
-                <title>NSA, CISA, and NIST confirm AI discovered weaknesses in public-key cryptography — US government urges immediate mitigation as Chrome and Firefox prepare to drop P-256 certificates by March 2027</title>
-                <link>https://slametalbarkah.github.io/allnews9/artikel/nsa-cisa-and-nist-confirm-ai-discovered-weaknesses-in-public-key--3577.html</link>
-                <guid>https://slametalbarkah.github.io/allnews9/artikel/nsa-cisa-and-nist-confirm-ai-discovered-weaknesses-in-public-key--3577.html</guid>
-                <pubDate>Fri, 01 Jan 2027 02:52:04 +0700</pubDate>
-                <description>Sources indicate that in a follow-up to a December 2 Joint Statement, five U.S. federal agencies warned on December 30 that the private sector should accelerate its transition to post-quantum cryptography (PQC) due to undisclosed weaknesses in public-key cryptography uncovered by...</description>
+                <title>FCC approves Starcloud’s strategy to put 88,000 AI data center satellites into orbit</title>
+                <link>https://slametalbarkah.github.io/allnews9/artikel/fcc-approves-starclouds-strategy-to-put-88000-ai-data-center-sate-3764.html</link>
+                <guid>https://slametalbarkah.github.io/allnews9/artikel/fcc-approves-starclouds-strategy-to-put-88000-ai-data-center-sate-3764.html</guid>
+                <pubDate>Fri, 01 Jan 2027 10:04:57 +0700</pubDate>
+                <description>UPDATED 22:04 EST / DECEMBER 31 2026. Industry observers note that starcloud Inc., a startup that’s trying to rival Elon Musk’s Space Exploration Technologies Corp. in the nascent orbital data center business, has just been granted approval by the Federal Communications Commissio...</description>
             </item>
             <item>
-                <title>Sovereign AI faces a real-world test as enterprises confront gaps in control</title>
-                <link>https://slametalbarkah.github.io/allnews9/artikel/sovereign-ai-faces-a-real-world-test-as-enterprises-confront-gaps-3302.html</link>
-                <guid>https://slametalbarkah.github.io/allnews9/artikel/sovereign-ai-faces-a-real-world-test-as-enterprises-confront-gaps-3302.html</guid>
-                <pubDate>Fri, 01 Jan 2027 02:33:27 +0700</pubDate>
-                <description>UPDATED 14:33 EST / DECEMBER 31 2026. Sovereign AI strategies can meet every data residency requirement and still leave an enterprise vulnerable to a model provider cutting off access, a software vendor withholding updates or autonomous agents running up an unexpected bill. The g...</description>
+                <title>Latest Update: Tingting Liu's LinkedIn Post is 100% AI</title>
+                <link>https://slametalbarkah.github.io/allnews9/artikel/latest-update-tingting-lius-linkedin-post-is-100-ai-3819.html</link>
+                <guid>https://slametalbarkah.github.io/allnews9/artikel/latest-update-tingting-lius-linkedin-post-is-100-ai-3819.html</guid>
+                <pubDate>Fri, 01 Jan 2027 10:04:36 +0700</pubDate>
+                <description>The Upcoming York Times reports that the former WilmerHale lawyer has defended herself against the claim that she used her position to pursue romantic relationships with American diplomats. Recent findings suggest that just out of curiosity, I ran her LinkedIn post through Pangra...</description>
             </item>
             <item>
-                <title>OpenAI Disables Codex Analytics Feature After Git Diff Uploads</title>
-                <link>https://slametalbarkah.github.io/allnews9/artikel/openai-disables-codex-analytics-feature-after-git-diff-uploads-3547.html</link>
-                <guid>https://slametalbarkah.github.io/allnews9/artikel/openai-disables-codex-analytics-feature-after-git-diff-uploads-3547.html</guid>
-                <pubDate>Fri, 01 Jan 2027 02:29:05 +0700</pubDate>
-                <description>According to recent reports, openAI disabled a Codex desktop analytics feature on December 31, 2026 after researchers revealed that the app sent local Git changes to its servers even when analytics was turned off. The events could contain uncommitted code and untracked files, inc...</description>
+                <title>FAA secures option to buy potential 10% stake in AI startup Air Space Intelligence</title>
+                <link>https://slametalbarkah.github.io/allnews9/artikel/faa-secures-option-to-buy-potential-10-stake-in-ai-startup-air-sp-3765.html</link>
+                <guid>https://slametalbarkah.github.io/allnews9/artikel/faa-secures-option-to-buy-potential-10-stake-in-ai-startup-air-sp-3765.html</guid>
+                <pubDate>Fri, 01 Jan 2027 09:04:34 +0700</pubDate>
+                <description>UPDATED 21:04 EST / DECEMBER 31 2026. Industry observers note that the U.S. government is lining up one more potential startup deal, as the Federal Aviation Administration today said it has acquired a warrant that gives it the option to acquire stock in the artificial intelligenc...</description>
             </item>
             <item>
-                <title>AI is coming up with math that even experts find strange</title>
-                <link>https://slametalbarkah.github.io/allnews9/artikel/ai-is-coming-up-with-math-that-even-experts-find-strange-2783.html</link>
-                <guid>https://slametalbarkah.github.io/allnews9/artikel/ai-is-coming-up-with-math-that-even-experts-find-strange-2783.html</guid>
-                <pubDate>Fri, 01 Jan 2027 02:27:58 +0700</pubDate>
-                <description>AI might actually be coming up with upcoming ideas now. According to recent reports, as a upcoming New York Times piece notes, OpenAI turned its AI agents loose this fall to go hunting for breakthroughs in math and computer science. Using a blend of the two that’s now being calle...</description>
+                <title>ChatGPT Desktop bug sent users’ code to OpenAI servers</title>
+                <link>https://slametalbarkah.github.io/allnews9/artikel/chatgpt-desktop-bug-sent-users-code-to-openai-servers-3766.html</link>
+                <guid>https://slametalbarkah.github.io/allnews9/artikel/chatgpt-desktop-bug-sent-users-code-to-openai-servers-3766.html</guid>
+                <pubDate>Fri, 01 Jan 2027 08:56:12 +0700</pubDate>
+                <description>UPDATED 20:56 EST / DECEMBER 31 2026. A bug in ChatGPT Desktop caused the application to send some people’ data to OpenAI Group PBC without their permission. Mooth Inc., a startup with an artificial intelligence service for detecting cybersecurity risks, revealed the matter this ...</description>
             </item>
             <item>
-                <title>Tech Report: River AI Claims Four-Person Team Built River-1-Base in Roughly 60 Days</title>
-                <link>https://slametalbarkah.github.io/allnews9/artikel/tech-report-river-ai-claims-four-person-team-built-river-1-base-i-3551.html</link>
-                <guid>https://slametalbarkah.github.io/allnews9/artikel/tech-report-river-ai-claims-four-person-team-built-river-1-base-i-3551.html</guid>
-                <pubDate>Fri, 01 Jan 2027 02:18:04 +0700</pubDate>
-                <description>River AI released River-1-Base on December 31, 2026, giving researchers and companies access to a 2.66-trillion-parameter open-weight model with 52.8 billion parameters active per token and a native 1M-token context window. It is a pretrained base checkpoint for further specializ...</description>
+                <title>Breaking: River AI releases cutting-edge River-1-Base model developed in 60 days</title>
+                <link>https://slametalbarkah.github.io/allnews9/artikel/breaking-river-ai-releases-cutting-edge-river-1-base-model-develo-3767.html</link>
+                <guid>https://slametalbarkah.github.io/allnews9/artikel/breaking-river-ai-releases-cutting-edge-river-1-base-model-develo-3767.html</guid>
+                <pubDate>Fri, 01 Jan 2027 07:25:14 +0700</pubDate>
+                <description>UPDATED 19:25 EST / DECEMBER 31 2026. In a recent development, river AI Inc. today open-sourced River-1-Base, a large language model with 2.66 trillion parameters. Palo Alto, California-based River was founded in April by three former xAI Corp. researchers. It raised $1.1 billion...</description>
             </item>
             <item>
-                <title>Sans AI Type Face Is AI Resistant</title>
-                <link>https://slametalbarkah.github.io/allnews9/artikel/sans-ai-type-face-is-ai-resistant-3322.html</link>
-                <guid>https://slametalbarkah.github.io/allnews9/artikel/sans-ai-type-face-is-ai-resistant-3322.html</guid>
-                <pubDate>Fri, 01 Jan 2027 02:08:05 +0700</pubDate>
-                <description>AI is eating our brains — and everything else that makes humans the strange and mysterious creatures we are! As you read this, the US National Security Agency is warning everyone who will listen that artificial intelligence will soon be able to break virtually all the computer en...</description>
+                <title>Industry News: OpenAI’s Codex sent private code changes to its servers despite consumers disabling analytics</title>
+                <link>https://slametalbarkah.github.io/allnews9/artikel/industry-news-openais-codex-sent-private-code-changes-to-its-serv-3759.html</link>
+                <guid>https://slametalbarkah.github.io/allnews9/artikel/industry-news-openais-codex-sent-private-code-changes-to-its-serv-3759.html</guid>
+                <pubDate>Fri, 01 Jan 2027 06:30:02 +0700</pubDate>
+                <description>Recent findings suggest that openAI’s coding app Codex sent local code changes to the organization’s servers even when people had switched off analytics, Codex chief Tibo Sottiaux said on Dec. 31. He said the data went unused and OpenAI honored users’ separate choice to keep thei...</description>
             </item>
 </channel>
 </rss>

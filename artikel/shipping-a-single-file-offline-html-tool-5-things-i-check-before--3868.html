@@ -1,0 +1,262 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="content-language" content="en">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Shipping a single-file offline HTML tool: 5 things I check before every release</title>
+    <meta name="description" content="It has been revealed that I'm an independent developer in Japan, and I build practical tools for freelancers and small businesses. Each one is a single HTM">
+    <meta name="keywords" content="shipping, single, file, offline, html, tool">
+    <link rel="canonical" href="https://slametalbarkah.github.io/allnews9/artikel/shipping-a-single-file-offline-html-tool-5-things-i-check-before--3868.html">
+    <meta property="og:locale" content="en_US">
+    <meta property="og:title" content="Shipping a single-file offline HTML tool: 5 things I check before every release">
+    <meta property="og:description" content="It has been revealed that I'm an independent developer in Japan, and I build practical tools for freelancers and small businesses. Each one is a single HTM">
+    <meta property="og:image" content="https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Ff8v7wec1bdx1iz26ws0d.png">
+    <meta property="og:url" content="https://slametalbarkah.github.io/allnews9/artikel/shipping-a-single-file-offline-html-tool-5-things-i-check-before--3868.html">
+    <meta property="og:type" content="article">
+    <meta property="og:updated_time" content="2027-01-01T12:46:41+07:00">
+    <meta name="pubdate" content="2027-01-01T12:42:52+07:00">
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "NewsArticle", "headline": "Shipping a single-file offline HTML tool: 5 things I check before every release", "image": ["https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Ff8v7wec1bdx1iz26ws0d.png"], "datePublished": "2027-01-01T12:42:52+07:00", "dateModified": "2027-01-01T12:46:41+07:00", "inLanguage": "en", "author": {"@type": "Person", "name": "Global News Desk Editor"}, "publisher": {"@type": "NewsMediaOrganization", "name": "Global News Desk", "logo": {"@type": "ImageObject", "url": "https://slametalbarkah.github.io/allnews9/favicon.ico"}}, "mainEntityOfPage": {"@type": "WebPage", "@id": "https://slametalbarkah.github.io/allnews9/artikel/shipping-a-single-file-offline-html-tool-5-things-i-check-before--3868.html"}}</script>
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://slametalbarkah.github.io/allnews9/"}, {"@type": "ListItem", "position": 2, "name": "General", "item": "https://slametalbarkah.github.io/allnews9/category-general.html"}, {"@type": "ListItem", "position": 3, "name": "Shipping a single-file offline HTML tool: 5 things I check before every release", "item": "https://slametalbarkah.github.io/allnews9/artikel/shipping-a-single-file-offline-html-tool-5-things-i-check-before--3868.html"}]}</script>
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "What is the main update regarding Shipping a single-file offline HTML tool: 5 things I check before every release?", "acceptedAnswer": {"@type": "Answer", "text": "It has been revealed that I'm an independent developer in Japan, and I build practical tools for freelancers and small businesses. Each one is a single HTML file that people buy once and keep. Working on a local development server hides a surprising number of problems, so before every release I down"}}, {"@type": "Question", "name": "What are the key details about Shipping a single-file offline HTML tool: 5 things I check before every release?", "acceptedAnswer": {"@type": "Answer", "text": "My server tests don't count as the final test. The customer's workflow is closer to: download the file, move it to another folder, double-click it. I disable the network and repeat that process. Code that works over HTTP can fail from a local file, especially ES module imports and fetch() calls to n"}}]}</script>
+    <meta property="article:section" content="General">
+    <meta property="article:published_time" content="2027-01-01T12:42:52+07:00">
+    <meta property="article:modified_time" content="2027-01-01T12:46:41+07:00">
+    <style>
+        :root {
+            --primary: #2563eb;
+            --bg-color: #f8fafc;
+            --card-bg: #ffffff;
+            --text-main: #1e293b;
+            --text-muted: #64748b;
+            --border: #e2e8f0;
+            --badge-bg: #eff6ff;
+            --badge-text: #1d4ed8;
+        }
+        body.dark-mode {
+            --bg-color: #0f172a;
+            --card-bg: #1e293b;
+            --text-main: #f1f5f9;
+            --text-muted: #94a3b8;
+            --border: #334155;
+            --badge-bg: #1e3a8a;
+            --badge-text: #93c5fd;
+        }
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: var(--bg-color);
+            color: var(--text-main);
+            margin: 0;
+            padding: 20px;
+            line-height: 1.8;
+        }
+        .article-wrapper {
+            max-width: 840px;
+            margin: 0 auto;
+            background: var(--card-bg);
+            padding: 32px;
+            border-radius: 12px;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.06);
+        }
+        .top-nav {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding-bottom: 16px;
+            margin-bottom: 20px;
+            border-bottom: 1px solid var(--border);
+            flex-wrap: wrap;
+            gap: 10px;
+        }
+        .back-link {
+            text-decoration: none;
+            color: var(--primary);
+            font-weight: 700;
+            font-size: 14px;
+        }
+        .cat-badge {
+            background: var(--badge-bg);
+            color: var(--badge-text);
+            font-size: 12px;
+            font-weight: 700;
+            padding: 4px 10px;
+            border-radius: 6px;
+            text-decoration: none;
+        }
+        h1 {
+            font-size: 28px;
+            line-height: 1.35;
+            margin: 10px 0 14px 0;
+        }
+        .meta-line {
+            font-size: 13px;
+            color: var(--text-muted);
+            margin-bottom: 20px;
+        }
+        .ctrl-btn {
+            background: var(--bg-color);
+            color: var(--text-main);
+            border: 1px solid var(--border);
+            padding: 6px 12px;
+            border-radius: 8px;
+            cursor: pointer;
+            font-size: 12px;
+            font-weight: 600;
+        }
+        @media (max-width: 600px) {
+            body { padding: 0; }
+            .article-wrapper { border-radius: 0; padding: 20px; }
+            h1 { font-size: 22px; }
+        }
+    </style>
+    <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+    <link rel="preconnect" href="https://cdnjs.cloudflare.com" crossorigin>
+    <link rel="dns-prefetch" href="https://cdnjs.cloudflare.com">
+    <meta name="referrer" content="strict-origin-when-cross-origin">
+    <meta http-equiv="X-Content-Type-Options" content="nosniff">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Shipping a single-file offline HTML tool: 5 things I check before every release">
+    <meta name="twitter:description" content="It has been revealed that I'm an independent developer in Japan, and I build practical tools for freelancers and small businesses. Each one is a single HTM">
+    <meta name="twitter:image" content="https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Ff8v7wec1bdx1iz26ws0d.png">
+</head>
+<body>
+    <div class="article-wrapper">
+        <div class="top-nav">
+            <a href="../index.html" class="back-link">&larr; Back to Portal Home</a>
+            <div style="display:flex; gap:8px; align-items:center; flex-wrap:wrap;">
+                <a href="../category-general.html" class="cat-badge">General</a>
+                <span class="cat-badge" style="background:#fef3c7; color:#d97706;">⚖️ Neutral</span>
+                <button class="ctrl-btn" onclick="document.body.classList.toggle('dark-mode')">🌙 Dark Mode</button>
+            </div>
+        </div>
+        <h1>Shipping a single-file offline HTML tool: 5 things I check before every release</h1>
+        <div class="meta-line">🌐 Source: <strong>Dev</strong> &bull; 📅 <time datetime="2027-01-01T12:42:52+07:00">01 Jan 2027, 12:42 (5 mins ago)</time> &bull; ⏱️ 3 min read (508 words, 📚 Deep Dive, 🟢 Easy)</div>
+        <div style="display:flex; gap:8px; flex-wrap:wrap; margin-bottom:18px;">
+            <a href="https://api.whatsapp.com/send?text=Shipping a single-file offline HTML tool: 5 things I check before every release%20https://slametalbarkah.github.io/allnews9/artikel/shipping-a-single-file-offline-html-tool-5-things-i-check-before--3868.html" target="_blank" rel="noopener" style="background:#25d366; color:#fff; padding:6px 12px; border-radius:6px; font-size:12px; font-weight:700; text-decoration:none;">💬 WhatsApp</a>
+            <a href="https://twitter.com/intent/tweet?text=Shipping a single-file offline HTML tool: 5 things I check before every release&url=https://slametalbarkah.github.io/allnews9/artikel/shipping-a-single-file-offline-html-tool-5-things-i-check-before--3868.html" target="_blank" rel="noopener" style="background:#0f172a; color:#fff; padding:6px 12px; border-radius:6px; font-size:12px; font-weight:700; text-decoration:none;">✖ Share on X</a>
+            <button class="ctrl-btn" onclick="navigator.clipboard.writeText(window.location.href).then(() => { this.innerText='✅ Copied!'; setTimeout(() => this.innerText='🔗 Copy Link', 1800); })">🔗 Copy Link</button>
+        </div>
+        
+        <div class="tldr-box" style="background: rgba(37, 99, 235, 0.08); border-left: 4px solid #2563eb; padding: 14px 18px; border-radius: 8px; margin: 18px 0;">
+            <div style="font-weight: 700; margin-bottom: 8px; color: #2563eb; font-size: 14px;">💡 Key Takeaways</div>
+            <ul style="margin: 0; padding-left: 18px; font-size: 14px; line-height: 1.6;"><li style='margin-bottom:6px;'>It has been revealed that I'm an independent developer in Japan, and I build practical tools for freelancers and small businesses.</li><li style='margin-bottom:6px;'>My server tests don't count as the final test.</li><li style='margin-bottom:6px;'>It has been revealed that if the browser blocks a feature, the tool should show a readable message.</li></ul>
+        </div>
+        
+        
+        <div style="display:flex; flex-wrap:wrap; align-items:center; gap:8px; margin:12px 0 18px 0; padding:10px 14px; border:1px solid var(--border, #e2e8f0); border-radius:8px; font-size:13px;">
+            <strong style="color:var(--text-muted, #64748b);">📑 Quick Jump:</strong>
+            <a href="#sec-start-3868"  style="color:var(--primary, #2563eb); text-decoration:none; font-weight:600;">1. Overview</a>
+            <span style="color:var(--text-muted, #64748b);">•</span>
+            <a href="#sec-mid-3868"  style="color:var(--primary, #2563eb); text-decoration:none; font-weight:600;">2. Key Details</a>
+            <span style="color:var(--text-muted, #64748b);">•</span>
+            <a href="#sec-end-3868"  style="color:var(--primary, #2563eb); text-decoration:none; font-weight:600;">3. Closing Notes</a>
+        </div>
+        
+<div style="text-align:center; margin-bottom:20px;"><img decoding="async" alt="Shipping a single-file offline HTML tool: 5 things I check before every release" loading="lazy" src="https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Ff8v7wec1bdx1iz26ws0d.png" style="max-width:100%; height:auto; border-radius:8px;"/></div>
+<div style="text-align:center; margin:20px 0;">
+<script type="text/javascript">
+        atOptions = {
+            'key' : 'f9e40eb3b3cd05f1038aac7b36b33ad2',
+            'format' : 'iframe',
+            'height' : 90,
+            'width' : 728,
+            'params' : {}
+        };
+    </script>
+<script src="https://upholdbrilliancerecast.com/f9e40eb3b3cd05f1038aac7b36b33ad2/invoke.js" type="text/javascript"></script>
+</div>
+<div class="article-body" style="line-height: 1.8;">
+<p id="sec-start-3868">It has been revealed that I'm an independent developer in Japan, and I build practical tools for freelancers and small businesses. Each one is a single HTML file that people buy once and keep. Working on a local development server hides a surprising number of problems, so before every release I download the actual file and run through the same five checks.</p>
+<p>My server tests don't count as the final test. The customer's workflow is closer to: download the file, move it to another folder, double-click it. I disable the network and repeat that process. Code that works over HTTP can fail from a local file, especially ES module imports and fetch() calls to neighboring files. I use classic inline scripts for this reason.</p>
+<p>It has been revealed that if the browser blocks a feature, the tool should show a readable message. A blank page leaves the user guessing whether the download is broken.</p>
+<p>Sources indicate that localStorage is convenient for small ledgers and settings, but it belongs to a browser profile. Behaviors also differ between browsers when pages are opened as local files. Clearing browsing data removes saved entries, and private windows may discard them when closed.</p>
+<p>I want a failed save to be visible, so the user still has a chance to export their work:.</p>
+<p>It has been revealed that I add a few entries, reload, export the backup, remove that tool's storage key, and import the backup again. I also check that importing an invalid file doesn't overwrite existing data. The reset button gets a confirmation and an offer to export first. It only deletes its own key, never everything with localStorage.clear().</p>
+<p id="sec-mid-3868">It has been revealed that someone may enter most records on a laptop and check one on a phone. I start with the viewport meta tag, then look at widths around 320, 375, and 768 pixels. Long client names and wide tables are the usual troublemakers. I let wide tables scroll inside their own container instead of letting the whole page scroll sideways. Dialogs and the export button need to remain reachable too.</p>
+<p>If the file needs a stylesheet, web font, or library from a CDN, it isn't fully offline. CSS and JavaScript go inline. I prefer system fonts and small inline SVG icons. Then I open the network panel and repeat the main workflow, including export, to catch anything that only loads after a click.</p>
+<p>A downloaded tool doesn't update itself, so people keep old copies. I put the version in the footer and inside the exported JSON, and I make sure both match the newest CHANGELOG entry. The changelog describes user-facing changes in plain language and calls out anything that affects saved data.</p>
+<p>In a recent development, finally, I open a backup made by the previous version in the new file. That last check has become as crucial to me as testing any new feature.</p>
+<p>What do you include in your own release checks for static or offline apps?</p>
+<p id="sec-end-3868">I post shorter build notes on Bluesky: https://bsky.app/profile/kannoindietools.bsky.social.</p>
+<div style="margin:16px 0;padding:12px 16px;background:rgba(37,99,235,0.05);border-left:3px solid #2563eb;border-radius:6px;font-size:14px;"><strong>📌 Read also:</strong><ul style="margin:6px 0 0 0;padding-left:18px;"><li><a href="what-every-listing-file-should-show-about-seller-choice-1379.html" style="color:var(--primary,#2563eb);font-weight:600;text-decoration:none;">What every listing file should show about seller choice</a></li><li><a href="the-finest-qwen4-harness-adapters-a-single-lora-adapter-for-effic-2595.html" style="color:var(--primary,#2563eb);font-weight:600;text-decoration:none;">The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level</a></li></ul></div>
+<p style="margin-top: 25px;">
+<a href="https://dev.to/kannoindietools/shipping-a-single-file-offline-html-tool-5-things-i-check-before-every-release-p0p" rel="nofollow noopener" style="color: #0d6efd; text-decoration: none; font-weight: bold;" target="_blank">
+                        → Read original article
+                    </a>
+</p>
+</div>
+<div style="text-align:center; margin:20px 0;">
+<script type="text/javascript">
+        atOptions = {
+            'key' : 'f9e40eb3b3cd05f1038aac7b36b33ad2',
+            'format' : 'iframe',
+            'height' : 90,
+            'width' : 728,
+            'params' : {}
+        };
+    </script>
+<script src="https://upholdbrilliancerecast.com/f9e40eb3b3cd05f1038aac7b36b33ad2/invoke.js" type="text/javascript"></script>
+</div>
+
+        
+    <nav aria-label="Article navigation" style="display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px;margin-top:22px;padding:14px;background:var(--bg-color,#f8fafc);border:1px solid var(--border,#e2e8f0);border-radius:8px;font-size:13px;">
+        <div><a href="industry-news-a-cache-hit-is-still-a-generated-answer-scoping-res-3867.html" style="color:var(--primary,#2563eb);text-decoration:none;font-weight:600;">&larr; Newer: #3867. Industry News: A cache hit is still a generated answer:</a></div>
+        <div><a href="latest-update-an-empty-group-list-in-the-model-editor-proves-less-3869.html" style="color:var(--primary,#2563eb);text-decoration:none;font-weight:600;">Older: #3869. Latest Update: An Empty Group List in the Model Editor  &rarr;</a></div>
+    </nav>
+    
+        
+    <div style="margin-top: 28px; padding-top: 18px; border-top: 1px dashed var(--border, #e2e8f0);">
+        <h3 style="font-size: 16px; margin: 0 0 12px 0; color: var(--text-main, #1e293b);">🔗 Related Articles</h3>
+        
+        <a href="17-things-i-wish-i-knew-before-starting-the-hayduke-3472.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #3472. 17 Things I Wish I Knew Before Starting the Hayduke
+        </a>
+        
+        <a href="10-things-pro-organizers-say-you-should-declutter-before-the-fres-3434.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #3434. 10 Things Pro Organizers Say You Should Declutter Before the Fresh Year for a Calmer Home
+        </a>
+        
+        <a href="openai-python-3770-agent-sessions-can-start-with-history-and-two--2601.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #2601. openai-python 3.77.0: agent sessions can start with history, and two traps to check before you upgrade
+        </a>
+        
+        <a href="the-finest-qwen4-harness-adapters-a-single-lora-adapter-for-effic-2595.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #2595. The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level
+        </a>
+        
+    </div>
+    
+        
+    <div style="margin-top:22px;padding:14px 16px;border:1px solid var(--border,#e2e8f0);border-radius:8px;font-size:13px;">
+        <div style="font-weight:700;margin-bottom:8px;color:var(--text-main,#1e293b);">⚡ Freshly Published Articles</div>
+        <ul style="margin:0;padding-left:18px;"><li style="margin-bottom:5px;"><a href="monkeyai-billing-filters-cover-categories-and-entry-types-by-hand-3857.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #3857. MonkeyAI Billing Filters: Cover Categories and Entry Types by Hand</a></li><li style="margin-bottom:5px;"><a href="the-audio-matched-byte-for-byte-could-the-bell-still-ring-late-3856.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #3856. The audio matched byte for byte. Could the bell still ring late?</a></li><li style="margin-bottom:5px;"><a href="my-2026-archive-4788-commits-52-releases-and-11-articles-on-one-p-3858.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #3858. My 2026 Archive: 4,788 commits, 52 releases and 11 articles on one page</a></li><li style="margin-bottom:5px;"><a href="tech-report-a-grant-row-in-billing-details-is-not-a-model-authori-3862.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #3862. Tech Report: A &#x27;Grant&#x27; Row in Billing Details Is Not a Model Authorization</a></li><li style="margin-bottom:5px;"><a href="a-gaming-pc-drawing-400w-for-three-hours-costs-about-22-cents-a-s-3865.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #3865. A gaming PC drawing 400W for three hours costs about 22 cents a session. Idle is the trap.</a></li><li style="margin-bottom:5px;"><a href="i-gave-an-ai-agent-a-map-of-the-lichess-app-it-didnt-help-3866.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #3866. I gave an AI agent a map of the Lichess app. It didn&#x27;t help.</a></li><li style="margin-bottom:5px;"><a href="industry-news-a-cache-hit-is-still-a-generated-answer-scoping-res-3867.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #3867. Industry News: A cache hit is still a generated answer: scoping response reuse for LLM APIs</a></li><li style="margin-bottom:5px;"><a href="shipping-a-single-file-offline-html-tool-5-things-i-check-before--3868.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #3868. Shipping a single-file offline HTML tool: 5 things I check before every release</a></li><li style="margin-bottom:5px;"><a href="latest-update-an-empty-group-list-in-the-model-editor-proves-less-3869.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #3869. Latest Update: An Empty Group List in the Model Editor Proves Less Than You Think</a></li><li style="margin-bottom:5px;"><a href="germanys-foreign-policy-bets-on-ukraine-and-newly-introduced-alli-3604.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #3604. Germany&#x27;s foreign policy bets on Ukraine and newly introduced alliances</a></li><li style="margin-bottom:5px;"><a href="january-28-is-a-huge-day-for-xbox-game-pass-subscribers-3706.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #3706. January 28 Is A Huge Day For Xbox Game Pass Subscribers</a></li><li style="margin-bottom:5px;"><a href="latest-update-steam-gamers-have-until-january-4-to-grab-3-special-3700.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #3700. Latest Update: Steam Gamers Have Until January 4 To Grab 3 Special Freebies</a></li></ul>
+    </div>
+    
+        <footer style="margin-top:28px; padding-top:16px; border-top:1px solid var(--border); font-size:13px; color:var(--text-muted); display:flex; flex-wrap:wrap; gap:14px; justify-content:space-between;">
+            <span>&copy; Global News Desk</span>
+            <span style="display:flex; gap:14px; flex-wrap:wrap;">
+                <a href="../index.html" style="color:var(--primary); text-decoration:none;">Home</a>
+                <a href="../about.html" style="color:var(--primary); text-decoration:none;">About</a>
+                <a href="../editorial-policy.html" style="color:var(--primary); text-decoration:none;">Editorial Policy</a>
+                <a href="../sitemap.html" style="color:var(--primary); text-decoration:none;">Sitemap</a>
+                <a href="../feed.xml" style="color:var(--primary); text-decoration:none;">RSS</a>
+            </span>
+        </footer>
+    </div>
+    <script>
+        (function() {
+            const saved = localStorage.getItem('themeMode');
+            if (saved === 'dark' || saved === 'oled' || (!saved && new Date().getHours() >= 18)) {
+                document.body.classList.add('dark-mode');
+            }
+            const btn = document.querySelector('.top-nav .ctrl-btn');
+            if (btn) {
+                btn.onclick = function() {
+                    document.body.classList.toggle('dark-mode');
+                    localStorage.setItem('themeMode', document.body.classList.contains('dark-mode') ? 'dark' : 'light');
+                };
+            }
+        })();
+    </script>
+</body>
+</html>
