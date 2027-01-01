@@ -8,221 +8,221 @@
     <link>https://slametalbarkah.github.io/allnews9/</link>
     <description>Hourly curated English technology, automotive, and business news.</description>
     <language>en-us</language>
-    <lastBuildDate>Fri, 01 Jan 2027 12:48:45 +0700</lastBuildDate>
-    <pubDate>Fri, 01 Jan 2027 12:48:45 +0700</pubDate>
+    <lastBuildDate>Fri, 01 Jan 2027 21:45:27 +0700</lastBuildDate>
+    <pubDate>Fri, 01 Jan 2027 21:45:27 +0700</pubDate>
     
         <item>
-            <title>MonkeyAI Billing Filters: Cover Categories and Entry Types by Hand</title>
-            <link>https://slametalbarkah.github.io/allnews9/artikel/monkeyai-billing-filters-cover-categories-and-entry-types-by-hand-3857.html</link>
-            <guid>https://slametalbarkah.github.io/allnews9/artikel/monkeyai-billing-filters-cover-categories-and-entry-types-by-hand-3857.html</guid>
-            <pubDate>Fri, 01 Jan 2027 12:45:13 +0700</pubDate>
-            <description>A filter regression can look covered while its fixture never exercises the category and entry-type pair named in the bug report. On MonkeyAI's billing details page, the cited source defines category filters for model, tool, environment, and other, plus separate entry-type filters...</description>
+            <title>Latest Update: How to get Xiaohongshu (RedNote) note comments with Python</title>
+            <link>https://slametalbarkah.github.io/allnews9/artikel/latest-update-how-to-get-xiaohongshu-rednote-note-comments-with-p-4379.html</link>
+            <guid>https://slametalbarkah.github.io/allnews9/artikel/latest-update-how-to-get-xiaohongshu-rednote-note-comments-with-p-4379.html</guid>
+            <pubDate>Fri, 01 Jan 2027 21:43:01 +0700</pubDate>
+            <description>According to recent reports, on Xiaohongshu (RedNote / 小红书), the real product research often lives in the comments rather than the post caption. Under a viral review of a coffee grinder, sunscreen, or hotel, hundreds of commenters share long-term durability issues, price comparis...</description>
         </item>
         <item>
-            <title>The audio matched byte for byte. Could the bell still ring late?</title>
-            <link>https://slametalbarkah.github.io/allnews9/artikel/the-audio-matched-byte-for-byte-could-the-bell-still-ring-late-3856.html</link>
-            <guid>https://slametalbarkah.github.io/allnews9/artikel/the-audio-matched-byte-for-byte-could-the-bell-still-ring-late-3856.html</guid>
-            <pubDate>Fri, 01 Jan 2027 12:45:13 +0700</pubDate>
-            <description>Listen to the desk bell at the start of Last Call for Lost Property. Now imagine the bell ringing six frames late. At 30 frames per second, that's a fifth of a second. It's enough to make a perfectly ordinary bell sound like it belongs to somebody else's desk. According to recent...</description>
+            <title>Send an image to the Claude API in Python and work out what it costs</title>
+            <link>https://slametalbarkah.github.io/allnews9/artikel/send-an-image-to-the-claude-api-in-python-and-work-out-what-it-co-4381.html</link>
+            <guid>https://slametalbarkah.github.io/allnews9/artikel/send-an-image-to-the-claude-api-in-python-and-work-out-what-it-co-4381.html</guid>
+            <pubDate>Fri, 01 Jan 2027 21:42:52 +0700</pubDate>
+            <description>Originally published on KBY Technologies. If you are adding image questions to a Python script or a small internal tool, we would read the size limits and the token formula below before you choose between base64, a URL and the Files API. In a recent development, claude can read a...</description>
         </item>
         <item>
-            <title>My 2026 Archive: 4,788 commits, 52 releases and 11 articles on one page</title>
-            <link>https://slametalbarkah.github.io/allnews9/artikel/my-2026-archive-4788-commits-52-releases-and-11-articles-on-one-p-3858.html</link>
-            <guid>https://slametalbarkah.github.io/allnews9/artikel/my-2026-archive-4788-commits-52-releases-and-11-articles-on-one-p-3858.html</guid>
-            <pubDate>Fri, 01 Jan 2027 12:45:00 +0700</pubDate>
-            <description>DEV Fresh Year Challenge Build Submission 🎉. This is a submission for the DEV Fresh Year Challenge: Build Your 2026 Archive. A single, explorable page that records my 2026 as a .NET developer. It has three parts:. To decide what belonged in it, I followed one rule: if you can't v...</description>
+            <title>Inspect Platform Event Webhook Delivery Attempts — Credentials and Retry Spending Limits</title>
+            <link>https://slametalbarkah.github.io/allnews9/artikel/inspect-platform-event-webhook-delivery-attempts-credentials-and--4383.html</link>
+            <guid>https://slametalbarkah.github.io/allnews9/artikel/inspect-platform-event-webhook-delivery-attempts-credentials-and--4383.html</guid>
+            <pubDate>Fri, 01 Jan 2027 21:42:47 +0700</pubDate>
+            <description>To inspect webhook delivery attempts without exposing credentials, give the admin dashboard a server-side, read-only view of explicitly approved attempt metadata. Start with that small boundary. For a B2B SaaS workload that must stop spending before the invoice arrives, the same ...</description>
         </item>
         <item>
-            <title>Tech Report: A 'Grant' Row in Billing Details Is Not a Model Authorization</title>
-            <link>https://slametalbarkah.github.io/allnews9/artikel/tech-report-a-grant-row-in-billing-details-is-not-a-model-authori-3862.html</link>
-            <guid>https://slametalbarkah.github.io/allnews9/artikel/tech-report-a-grant-row-in-billing-details-is-not-a-model-authori-3862.html</guid>
-            <pubDate>Fri, 01 Jan 2027 12:44:03 +0700</pubDate>
-            <description>It has been revealed that A teammate filters Billing details to entry type grant, sees a row, and asks you to confirm that a member has access to a team model. Those are two different admin pages with two different vocabularies, and one does not answer the other. The takeaway: a ...</description>
+            <title>Breaking: Why Installing 40+ AI Agent Skills Breaks Security and Context — Building an Offline Rust Auditor</title>
+            <link>https://slametalbarkah.github.io/allnews9/artikel/breaking-why-installing-40-ai-agent-skills-breaks-security-and-co-4384.html</link>
+            <guid>https://slametalbarkah.github.io/allnews9/artikel/breaking-why-installing-40-ai-agent-skills-breaks-security-and-co-4384.html</guid>
+            <pubDate>Fri, 01 Jan 2027 21:42:29 +0700</pubDate>
+            <description>Third-party AI coding agent skills (SKILL.md folders plus helper scripts, lifecycle hooks, and MCP configs) look like harmless Markdown. They are not. In practice, they behave like executable supply-chain dependencies. When developers install 40 or more community skill packs blin...</description>
         </item>
         <item>
-            <title>A gaming PC drawing 400W for three hours costs about 22 cents a session. Idle is the trap.</title>
-            <link>https://slametalbarkah.github.io/allnews9/artikel/a-gaming-pc-drawing-400w-for-three-hours-costs-about-22-cents-a-s-3865.html</link>
-            <guid>https://slametalbarkah.github.io/allnews9/artikel/a-gaming-pc-drawing-400w-for-three-hours-costs-about-22-cents-a-s-3865.html</guid>
-            <pubDate>Fri, 01 Jan 2027 12:43:35 +0700</pubDate>
-            <description>According to recent reports, A gaming PC with a 400-watt power draw sounds like it should be expensive to run. The session maths indicates otherwise — and the hours you are not gaming are where the real waste hides. Take a PC that actually pulls 400W from the wall while gaming (n...</description>
+            <title>Testing Spreadsheet Formulas Before Handing the Workbook to Someone Else</title>
+            <link>https://slametalbarkah.github.io/allnews9/artikel/testing-spreadsheet-formulas-before-handing-the-workbook-to-someo-4386.html</link>
+            <guid>https://slametalbarkah.github.io/allnews9/artikel/testing-spreadsheet-formulas-before-handing-the-workbook-to-someo-4386.html</guid>
+            <pubDate>Fri, 01 Jan 2027 21:42:08 +0700</pubDate>
+            <description>This article was prepared with AI assistance. Disclosure: I sell the spreadsheets linked at the end. You can use the formulas below without buying anything. Sources indicate that A business spreadsheet can look finished once its columns are named and its first row calculates corr...</description>
         </item>
         <item>
-            <title>I gave an AI agent a map of the Lichess app. It didn't help.</title>
-            <link>https://slametalbarkah.github.io/allnews9/artikel/i-gave-an-ai-agent-a-map-of-the-lichess-app-it-didnt-help-3866.html</link>
-            <guid>https://slametalbarkah.github.io/allnews9/artikel/i-gave-an-ai-agent-a-map-of-the-lichess-app-it-didnt-help-3866.html</guid>
-            <pubDate>Fri, 01 Jan 2027 12:43:25 +0700</pubDate>
-            <description>I maintain flutter_atlas, an open source tool that reads a Flutter project and builds a map of it: screens, navigation, state, API calls and storage. Every entry has a file and a line. A coding agent can ask it questions over MCP. It sounds obvious that an agent with a map does b...</description>
+            <title>YouTube Died After Exactly 60 Seconds. I Blamed My DNS Resolver. The Fix Was an Extension I Wrote Myself</title>
+            <link>https://slametalbarkah.github.io/allnews9/artikel/youtube-died-after-exactly-60-seconds-i-blamed-my-dns-resolver-th-4388.html</link>
+            <guid>https://slametalbarkah.github.io/allnews9/artikel/youtube-died-after-exactly-60-seconds-i-blamed-my-dns-resolver-th-4388.html</guid>
+            <pubDate>Fri, 01 Jan 2027 21:42:06 +0700</pubDate>
+            <description>A few days ago YouTube on my desktop browser started doing something very specific:. Sources indicate that not random. Not “sometimes”. Almost exactly 60 seconds. So I did what any person with a custom proxy engine would do: I started debugging my own infrastructure. I've been wr...</description>
         </item>
         <item>
-            <title>Industry News: A cache hit is still a generated answer: scoping response reuse for LLM APIs</title>
-            <link>https://slametalbarkah.github.io/allnews9/artikel/industry-news-a-cache-hit-is-still-a-generated-answer-scoping-res-3867.html</link>
-            <guid>https://slametalbarkah.github.io/allnews9/artikel/industry-news-a-cache-hit-is-still-a-generated-answer-scoping-res-3867.html</guid>
-            <pubDate>Fri, 01 Jan 2027 12:43:08 +0700</pubDate>
-            <description>Operator disclosure: I work on AbliteratedAI, a hosted OpenAI-compatible API for six abliterated open-weight model families. This is vendor-side engineering guidance about reusing generated answers. It is not an independent benchmark, a security certification, or a guarantee abou...</description>
+            <title>Breaking: OAuth 2 sign-in you host yourself: what it gives a startup, what it costs, and when to move to Okta</title>
+            <link>https://slametalbarkah.github.io/allnews9/artikel/breaking-oauth-2-sign-in-you-host-yourself-what-it-gives-a-startu-4390.html</link>
+            <guid>https://slametalbarkah.github.io/allnews9/artikel/breaking-oauth-2-sign-in-you-host-yourself-what-it-gives-a-startu-4390.html</guid>
+            <pubDate>Fri, 01 Jan 2027 21:42:00 +0700</pubDate>
+            <description>Recent findings suggest that your startup has a web app. Then a mobile app, a partner who wants API access, and somebody who'd like to connect an AI assistant. At that point "email and password in the users table" has quietly become an identity system, and nobody designed it. Rec...</description>
         </item>
         <item>
-            <title>Shipping a single-file offline HTML tool: 5 things I check before every release</title>
-            <link>https://slametalbarkah.github.io/allnews9/artikel/shipping-a-single-file-offline-html-tool-5-things-i-check-before--3868.html</link>
-            <guid>https://slametalbarkah.github.io/allnews9/artikel/shipping-a-single-file-offline-html-tool-5-things-i-check-before--3868.html</guid>
-            <pubDate>Fri, 01 Jan 2027 12:42:52 +0700</pubDate>
-            <description>It has been revealed that I'm an independent developer in Japan, and I build practical tools for freelancers and small businesses. Each one is a single HTML file that people buy once and keep. Working on a local development server hides a surprising number of problems, so before ...</description>
+            <title>A Crystal web app made for AI agents, where I still get to write the fun part</title>
+            <link>https://slametalbarkah.github.io/allnews9/artikel/a-crystal-web-app-made-for-ai-agents-where-i-still-get-to-write-t-4389.html</link>
+            <guid>https://slametalbarkah.github.io/allnews9/artikel/a-crystal-web-app-made-for-ai-agents-where-i-still-get-to-write-t-4389.html</guid>
+            <pubDate>Fri, 01 Jan 2027 21:42:00 +0700</pubDate>
+            <description>According to recent reports, that's an ordinary web endpoint, shortened a little. One line, mcp_tool, also makes it a tool that an AI agent can call. According to recent reports, I like writing code like this, and I've published an essay about wanting to keep typing it. I also li...</description>
         </item>
         <item>
-            <title>Latest Update: An Empty Group List in the Model Editor Proves Less Than You Think</title>
-            <link>https://slametalbarkah.github.io/allnews9/artikel/latest-update-an-empty-group-list-in-the-model-editor-proves-less-3869.html</link>
-            <guid>https://slametalbarkah.github.io/allnews9/artikel/latest-update-an-empty-group-list-in-the-model-editor-proves-less-3869.html</guid>
-            <pubDate>Fri, 01 Jan 2027 12:42:43 +0700</pubDate>
-            <description>An empty group list in MonkeyAI's model editor looks like evidence that no group can use the model. The editor code supports a narrower reading: it maps authorization.group_ids to groupIds and authorization.user_ids to memberIds, substitutes [] for either missing list, and reads ...</description>
+            <title>GAMA models v1: from-scratch Bosnian 2.4B/9B LLMs, 92.5% deterministic tool use, and LLM-written weight-space oracles</title>
+            <link>https://slametalbarkah.github.io/allnews9/artikel/gama-models-v1-from-scratch-bosnian-24b9b-llms-925-deterministic--4392.html</link>
+            <guid>https://slametalbarkah.github.io/allnews9/artikel/gama-models-v1-from-scratch-bosnian-24b9b-llms-925-deterministic--4392.html</guid>
+            <pubDate>Fri, 01 Jan 2027 21:41:59 +0700</pubDate>
+            <description>We build GAMA — a small offline stack for Bosnian/BCS: from-scratch language models, a deterministic verifier (ELIZA-BOX), hybrid RAG over 10M chunks (gama-lite), a tool harness, and — new in this release — weight-space oracle modules written directly by an LLM. All are custom bs...</description>
         </item>
         <item>
-            <title>Germany's foreign policy bets on Ukraine and newly introduced alliances</title>
-            <link>https://slametalbarkah.github.io/allnews9/artikel/germanys-foreign-policy-bets-on-ukraine-and-newly-introduced-alli-3604.html</link>
-            <guid>https://slametalbarkah.github.io/allnews9/artikel/germanys-foreign-policy-bets-on-ukraine-and-newly-introduced-alli-3604.html</guid>
-            <pubDate>Fri, 01 Jan 2027 12:35:32 +0700</pubDate>
-            <description>It has been revealed that the ongoing war in Ukraine, the unpredictable US President Donald Trump, neighboring France in transition and weakened and growing trade competition from China are just some of the challenges facing Germany. German foreign policy remains in crisis mode. ...</description>
+            <title>India's health insurance claim rules, read as an API spec</title>
+            <link>https://slametalbarkah.github.io/allnews9/artikel/indias-health-insurance-claim-rules-read-as-an-api-spec-4393.html</link>
+            <guid>https://slametalbarkah.github.io/allnews9/artikel/indias-health-insurance-claim-rules-read-as-an-api-spec-4393.html</guid>
+            <pubDate>Fri, 01 Jan 2027 21:41:58 +0700</pubDate>
+            <description>Sources indicate that most health insurance claim disputes I am asked about are not arguments about medical facts. They are arguments about which clause applies, which clock was running, and whether the insurer's decision was ever in a valid state. According to recent reports, in...</description>
         </item>
         <item>
-            <title>January 28 Is A Huge Day For Xbox Game Pass Subscribers</title>
-            <link>https://slametalbarkah.github.io/allnews9/artikel/january-28-is-a-huge-day-for-xbox-game-pass-subscribers-3706.html</link>
-            <guid>https://slametalbarkah.github.io/allnews9/artikel/january-28-is-a-huge-day-for-xbox-game-pass-subscribers-3706.html</guid>
-            <pubDate>Fri, 01 Jan 2027 12:30:21 +0700</pubDate>
-            <description>Xbox Game Pass had a pretty great year in 2026. From unskippable new Game Pass releases to fun bonuses for fans of live service titles, there was a lot of value to get out of the service. One can only hope that the same will be said of 2027, as we move swiftly into the new year a...</description>
+            <title>Industry News: Deploying a container to my own server over SSH: the tool lost no requests, my migration lost 417</title>
+            <link>https://slametalbarkah.github.io/allnews9/artikel/industry-news-deploying-a-container-to-my-own-server-over-ssh-the-4396.html</link>
+            <guid>https://slametalbarkah.github.io/allnews9/artikel/industry-news-deploying-a-container-to-my-own-server-over-ssh-the-4396.html</guid>
+            <pubDate>Fri, 01 Jan 2027 21:41:00 +0700</pubDate>
+            <description>It has been revealed that I deployed a broken version on purpose, with eight clients hammering the app the whole time. Flint noticed, put everything back, and told me the old release was still serving. That was true. And 417 requests had still answered 502. This is about deployin...</description>
         </item>
         <item>
-            <title>Latest Update: Steam Gamers Have Until January 4 To Grab 3 Special Freebies</title>
-            <link>https://slametalbarkah.github.io/allnews9/artikel/latest-update-steam-gamers-have-until-january-4-to-grab-3-special-3700.html</link>
-            <guid>https://slametalbarkah.github.io/allnews9/artikel/latest-update-steam-gamers-have-until-january-4-to-grab-3-special-3700.html</guid>
-            <pubDate>Fri, 01 Jan 2027 12:30:21 +0700</pubDate>
-            <description>The Christmas break is almost over and most of us can't even look at another turkey sandwich. However, the winter sale over on Steam is still going strong. Gamers have up until January 4, 2027, to avail of the deep discounts on offer over on Steam. For those who like things free ...</description>
+            <title>Reading code I didn't write: one change, from a map of the app to a review that checks the claim</title>
+            <link>https://slametalbarkah.github.io/allnews9/artikel/reading-code-i-didnt-write-one-change-from-a-map-of-the-app-to-a--4395.html</link>
+            <guid>https://slametalbarkah.github.io/allnews9/artikel/reading-code-i-didnt-write-one-change-from-a-map-of-the-app-to-a--4395.html</guid>
+            <pubDate>Fri, 01 Jan 2027 21:41:00 +0700</pubDate>
+            <description>There's a bug in there. A coupon without a percentage makes checkout answer 500. It's a one-line fix, and a coding agent will have it ready before I've finished the sentence. In a recent development, writing the fix isn't my problem any more. Trusting it is. When agents write mor...</description>
         </item>
         <item>
-            <title>Forget crunches and heavy weights: A yoga instructor swears by these 2 exercises for building functional strength and core stability</title>
-            <link>https://slametalbarkah.github.io/allnews9/artikel/forget-crunches-and-heavy-weights-a-yoga-instructor-swears-by-the-3681.html</link>
-            <guid>https://slametalbarkah.github.io/allnews9/artikel/forget-crunches-and-heavy-weights-a-yoga-instructor-swears-by-the-3681.html</guid>
-            <pubDate>Fri, 01 Jan 2027 12:30:00 +0700</pubDate>
-            <description>According to recent reports, heading into a new year can bring feelings of renewed purpose or perhaps anxiety around change. Totally normal, and I get this bad. But in the fitness world, there's also the added pressure of the "New Year, New Me" spiel, which can leave you wanting ...</description>
+            <title>Hilary Duff Closes Comeback Year With ‘What Dreams Are Made Of’ on ‘Upcoming Year’s Rockin’ Eve’</title>
+            <link>https://slametalbarkah.github.io/allnews9/artikel/hilary-duff-closes-comeback-year-with-what-dreams-are-made-of-on--4128.html</link>
+            <guid>https://slametalbarkah.github.io/allnews9/artikel/hilary-duff-closes-comeback-year-with-what-dreams-are-made-of-on--4128.html</guid>
+            <pubDate>Fri, 01 Jan 2027 21:37:27 +0700</pubDate>
+            <description>Hilary Duff rounded out her comeback year with an engaging performance on Dick Clark’s Fresh Year’s Rockin’ Eve With Ryan Seacrest 2027. The singer took the Las Vegas stage to perform her classic song “‘What Dreams Are Made Of” on the New Year’s Eve celebration. The upbeat pop nu...</description>
         </item>
         <item>
-            <title>Tech Report: Robert Pattinson’s (Very) R-Rated Thriller Officially Hits Free Streaming</title>
-            <link>https://slametalbarkah.github.io/allnews9/artikel/tech-report-robert-pattinsons-very-r-rated-thriller-officially-hi-3697.html</link>
-            <guid>https://slametalbarkah.github.io/allnews9/artikel/tech-report-robert-pattinsons-very-r-rated-thriller-officially-hi-3697.html</guid>
-            <pubDate>Fri, 01 Jan 2027 12:28:18 +0700</pubDate>
-            <description>It has been revealed that robert Pattinson spent a good chunk of the Benny and John Safdie's 2017 crime thriller Good Time looking like he hadn't slept in years and talking his way through situations that would probably have turned out better if he had just shut up. It was a pret...</description>
+            <title>Spain boss De la Fuente anticipates tough test against France</title>
+            <link>https://slametalbarkah.github.io/allnews9/artikel/spain-boss-de-la-fuente-anticipates-tough-test-against-france-4032.html</link>
+            <guid>https://slametalbarkah.github.io/allnews9/artikel/spain-boss-de-la-fuente-anticipates-tough-test-against-france-4032.html</guid>
+            <pubDate>Fri, 01 Jan 2027 21:33:42 +0700</pubDate>
+            <description>Syndicated reporting provided by Stats Perform and reviewed by the SoccerNews editorial team. Luis de la Fuente believes the March international break is the toughest period for an international team, with his Spain side set to face France in the Nations League. Spain enjoyed a s...</description>
         </item>
         <item>
-            <title>Tech Report: India news: Race to find 34 people missing under snow in Kashmir</title>
-            <link>https://slametalbarkah.github.io/allnews9/artikel/tech-report-india-news-race-to-find-34-people-missing-under-snow--3606.html</link>
-            <guid>https://slametalbarkah.github.io/allnews9/artikel/tech-report-india-news-race-to-find-34-people-missing-under-snow--3606.html</guid>
-            <pubDate>Fri, 01 Jan 2027 12:22:17 +0700</pubDate>
-            <description>Here is a roundup of the top updates from India on Friday, January 1:. Rescue operations are continuing on Friday after a massive avalanche buried a village in India's Jammu and Kashmir where as many as 65 people are feared to have been killed, according to authorities. According...</description>
+            <title>Tech Report: Sandisk or Micron: Here's the Stock I Think Is Better Protected If Memory Prices Fall</title>
+            <link>https://slametalbarkah.github.io/allnews9/artikel/tech-report-sandisk-or-micron-heres-the-stock-i-think-is-better-p-4094.html</link>
+            <guid>https://slametalbarkah.github.io/allnews9/artikel/tech-report-sandisk-or-micron-heres-the-stock-i-think-is-better-p-4094.html</guid>
+            <pubDate>Fri, 01 Jan 2027 21:31:01 +0700</pubDate>
+            <description>By Daniel Sparks – Jan 1, 2027 at 9:31AM EST. 10 stocks we like better than Sandisk ›. Memory specialist Micron Technology (MU -2.60%) has nearly twice as much in contracted sales as flash memory company Sandisk (SNDK -2.08%), according to the two companies' most recent quarterly...</description>
         </item>
         <item>
-            <title>Alicia Keys to Return as Host of the 2027 Grammys</title>
-            <link>https://slametalbarkah.github.io/allnews9/artikel/alicia-keys-to-return-as-host-of-the-2027-grammys-3617.html</link>
-            <guid>https://slametalbarkah.github.io/allnews9/artikel/alicia-keys-to-return-as-host-of-the-2027-grammys-3617.html</guid>
-            <pubDate>Fri, 01 Jan 2027 12:21:24 +0700</pubDate>
-            <description>The Grammys are going back to the future with the host of the 2027 ceremony. Alicia Keys is set to emcee music’s biggest night after her turns as host in 2019 and 2020. After Keys’ two years hosting the Grammys, Trevor Noah emceed the awards show from 2021-2026. Industry observer...</description>
+            <title>How to Join the Vindictus: Defying Fate Open Beta Test</title>
+            <link>https://slametalbarkah.github.io/allnews9/artikel/how-to-join-the-vindictus-defying-fate-open-beta-test-4151.html</link>
+            <guid>https://slametalbarkah.github.io/allnews9/artikel/how-to-join-the-vindictus-defying-fate-open-beta-test-4151.html</guid>
+            <pubDate>Fri, 01 Jan 2027 21:30:21 +0700</pubDate>
+            <description>This article was produced in collaboration with our sponsor, NEXON. It has been revealed that the Game Awards 2026 will go down as one of the most loaded ceremonies in the show’s history when it comes to world premieres and blockbuster announcements. The reveal of Vindictus: Defy...</description>
         </item>
         <item>
-            <title>Alicia Keys Returns To Host 2027 Grammys On ABC</title>
-            <link>https://slametalbarkah.github.io/allnews9/artikel/alicia-keys-returns-to-host-2027-grammys-on-abc-3690.html</link>
-            <guid>https://slametalbarkah.github.io/allnews9/artikel/alicia-keys-returns-to-host-2027-grammys-on-abc-3690.html</guid>
-            <pubDate>Fri, 01 Jan 2027 12:20:00 +0700</pubDate>
-            <description>Seventeen-time Grammy winner Alicia Keys will be back to host the 2027 Grammys as the awards show makes the move to ABC. This will be Keys’ third time as host of the music awards show, after previously hosting in 2019 and 2020 on CBS. The announcement came just after midnight Fri...</description>
+            <title>Prime Video's 8-Part Sci-Fi Masterpiece Is Like If Denis Villeneuve &amp; Ridley Scott Made A TV Show</title>
+            <link>https://slametalbarkah.github.io/allnews9/artikel/prime-videos-8-part-sci-fi-masterpiece-is-like-if-denis-villeneuv-4141.html</link>
+            <guid>https://slametalbarkah.github.io/allnews9/artikel/prime-videos-8-part-sci-fi-masterpiece-is-like-if-denis-villeneuv-4141.html</guid>
+            <pubDate>Fri, 01 Jan 2027 21:30:21 +0700</pubDate>
+            <description>In a recent development, denis Villeneuve and Ridley Scott may be dedicated to movies like Dune: Part Three and Blade Runner, but Prime Video perfectly blended their styles into an eight-episode science fiction television show. Villeneuve and Scott are two of the greatest directo...</description>
         </item>
         <item>
-            <title>Industry News: Alicia Keys to Host 2027 Grammys</title>
-            <link>https://slametalbarkah.github.io/allnews9/artikel/industry-news-alicia-keys-to-host-2027-grammys-3689.html</link>
-            <guid>https://slametalbarkah.github.io/allnews9/artikel/industry-news-alicia-keys-to-host-2027-grammys-3689.html</guid>
-            <pubDate>Fri, 01 Jan 2027 12:20:00 +0700</pubDate>
-            <description>Alicia Keys revealed during Dick Clark’s Rockin’ Upcoming Year’s Eve With Ryan Seacrest 2027 that she will return to the role of Grammy Awards host in 2027. The singer and husband Swizz Beatz made the announcement shortly after the ball dropped on 2027. Her Music’s Biggest Night ...</description>
+            <title>The feature that helped Tornado Cash consumers beat US sanctions now leaves them to move their own money</title>
+            <link>https://slametalbarkah.github.io/allnews9/artikel/the-feature-that-helped-tornado-cash-consumers-beat-us-sanctions--4225.html</link>
+            <guid>https://slametalbarkah.github.io/allnews9/artikel/the-feature-that-helped-tornado-cash-consumers-beat-us-sanctions--4225.html</guid>
+            <pubDate>Fri, 01 Jan 2027 21:30:06 +0700</pubDate>
+            <description>According to recent reports, tornado Cash developers gave up the power to change the code in their Ethereum privacy pools. That helped six users challenge US sanctions. It also means developers cannot upgrade the 24 pools that held about $325 million on Dec. 31 or move everyone’s...</description>
         </item>
         <item>
-            <title>Alicia Keys Set to Host 2027 Grammys</title>
-            <link>https://slametalbarkah.github.io/allnews9/artikel/alicia-keys-set-to-host-2027-grammys-3620.html</link>
-            <guid>https://slametalbarkah.github.io/allnews9/artikel/alicia-keys-set-to-host-2027-grammys-3620.html</guid>
-            <pubDate>Fri, 01 Jan 2027 12:20:00 +0700</pubDate>
-            <description>Industry observers note that alicia Keys is set to host the 2027 Grammys. The singer, songwriter and producer will become the first woman to host Music’s Biggest Night three times. She previously hosted in 2019 and 2020, before turning host duties over to comedian Trevor Noah, wh...</description>
+            <title>UGMA or UTMA? Only Give What You’d Hand Your Child at 18 or 21</title>
+            <link>https://slametalbarkah.github.io/allnews9/artikel/ugma-or-utma-only-give-what-youd-hand-your-child-at-18-or-21-4338.html</link>
+            <guid>https://slametalbarkah.github.io/allnews9/artikel/ugma-or-utma-only-give-what-youd-hand-your-child-at-18-or-21-4338.html</guid>
+            <pubDate>Fri, 01 Jan 2027 21:30:00 +0700</pubDate>
+            <description>Sources indicate that open a UTMA, a custodial account you invest for a child, only for money you’re happy to hand over. The gift is permanent, and at 18 or 21 in most states, the child can spend it on anything. For college, use a 529 savings strategy instead, where you keep cont...</description>
         </item>
         <item>
-            <title>Alicia Keys Set to Return as Grammys Host for First Time Since 2020</title>
-            <link>https://slametalbarkah.github.io/allnews9/artikel/alicia-keys-set-to-return-as-grammys-host-for-first-time-since-20-3616.html</link>
-            <guid>https://slametalbarkah.github.io/allnews9/artikel/alicia-keys-set-to-return-as-grammys-host-for-first-time-since-20-3616.html</guid>
-            <pubDate>Fri, 01 Jan 2027 12:20:00 +0700</pubDate>
-            <description>Senior Music Writer and Chief Music Critic. In a recent development, alicia Keys, who hosted the Grammys twice previously, will return for a third stint as host for the 2027 ceremony, as the show makes its return to ABC for the first time in decades. Keys’ prior hosting gigs were...</description>
+            <title>Irrigation may be helping turn the drought-prone Indus River Basin into a place that floods more often</title>
+            <link>https://slametalbarkah.github.io/allnews9/artikel/irrigation-may-be-helping-turn-the-drought-prone-indus-river-basi-4295.html</link>
+            <guid>https://slametalbarkah.github.io/allnews9/artikel/irrigation-may-be-helping-turn-the-drought-prone-indus-river-basi-4295.html</guid>
+            <pubDate>Fri, 01 Jan 2027 21:30:00 +0700</pubDate>
+            <description>In a recent development, soils across the lower Indus now stay wet all year. Crop watering and calmer, damper air may leave land less able to absorb monsoon rain. Recent findings suggest that much of the lower Indus River Basin in South Asia is arid, and until about 2000 the regi...</description>
         </item>
         <item>
-            <title>Steam Adds 7 Upcoming Free-To-Play Games You Can Download Now (January 1)</title>
-            <link>https://slametalbarkah.github.io/allnews9/artikel/steam-adds-7-upcoming-free-to-play-games-you-can-download-now-jan-3710.html</link>
-            <guid>https://slametalbarkah.github.io/allnews9/artikel/steam-adds-7-upcoming-free-to-play-games-you-can-download-now-jan-3710.html</guid>
-            <pubDate>Fri, 01 Jan 2027 12:15:21 +0700</pubDate>
-            <description>Steam is easily one of the best places to find free games, with an ever-expanding library of free-to-play releases across virtually every genre imaginable. While some of the platform's biggest free games have been around for years, there are countless smaller indie developers rel...</description>
+            <title>10 of the Best Gaming Plot Twists In 2026</title>
+            <link>https://slametalbarkah.github.io/allnews9/artikel/10-of-the-best-gaming-plot-twists-in-2026-4208.html</link>
+            <guid>https://slametalbarkah.github.io/allnews9/artikel/10-of-the-best-gaming-plot-twists-in-2026-4208.html</guid>
+            <pubDate>Fri, 01 Jan 2027 21:30:00 +0700</pubDate>
+            <description>Industry observers note that if you ask me, games have some of the most iconic
+        plot twists of all time. You have Revan's true identity in
+        Star Wars: Knights of the Old Republic, "Would You Kindly?" from Bioshock, and
+        Hunie Pop being a surprisingly fun p...</description>
         </item>
         <item>
-            <title>8 Fantasy Audiobooks You Can Finish in a Weekend</title>
-            <link>https://slametalbarkah.github.io/allnews9/artikel/8-fantasy-audiobooks-you-can-finish-in-a-weekend-3705.html</link>
-            <guid>https://slametalbarkah.github.io/allnews9/artikel/8-fantasy-audiobooks-you-can-finish-in-a-weekend-3705.html</guid>
-            <pubDate>Fri, 01 Jan 2027 12:07:18 +0700</pubDate>
-            <description>In a recent development, beatriz Valero de Urquia is a Books &amp; Literature author at Collider, where she focuses on Lists surrounding recent bestsellers, classical novels, and everything in between. Beatriz began her career as a technology writer at a startup in the UK. Almost a d...</description>
+            <title>‘Ink’ Stars Jack O’Connell &amp; Guy Pearce Talk The Birth Of Clickbait, Old Fleet Street &amp; The Magic Of Danny Boyle: “He’s Indefatigable”</title>
+            <link>https://slametalbarkah.github.io/allnews9/artikel/ink-stars-jack-oconnell-guy-pearce-talk-the-birth-of-clickbait-ol-4125.html</link>
+            <guid>https://slametalbarkah.github.io/allnews9/artikel/ink-stars-jack-oconnell-guy-pearce-talk-the-birth-of-clickbait-ol-4125.html</guid>
+            <pubDate>Fri, 01 Jan 2027 21:30:00 +0700</pubDate>
+            <description>When Danny Boyle brought James Graham’s play Ink to the screen, he locked in two major talents as his key players: Jack O’Connell as Larry Lamb, the editor who overhauled UK tabloid paper The Sun, and Guy Pearce as media magnate Rupert Murdoch. Back in 1969, when Murdoch purchase...</description>
         </item>
         <item>
-            <title>Tech Report: The Next Gaming Laptop Breakthrough Isn’t Just About More Power - It’s About What You See</title>
-            <link>https://slametalbarkah.github.io/allnews9/artikel/tech-report-the-next-gaming-laptop-breakthrough-isnt-just-about-m-3747.html</link>
-            <guid>https://slametalbarkah.github.io/allnews9/artikel/tech-report-the-next-gaming-laptop-breakthrough-isnt-just-about-m-3747.html</guid>
-            <pubDate>Fri, 01 Jan 2027 12:07:00 +0700</pubDate>
-            <description>At CES 2027, ASUS ROG’s evolving Nebula display technology and new
-        Zephyrus G14 and G16 make the case for a more complete kind of
-        performance. Ask anyone what makes a great gaming laptop, and the conversation
-        usually starts with the processor and graphi...</description>
+            <title>Transfer news LIVE: Arsenal double deal, Scott decision; Man Utd hijack; Chelsea, Liverpool latest</title>
+            <link>https://slametalbarkah.github.io/allnews9/artikel/transfer-news-live-arsenal-double-deal-scott-decision-man-utd-hij-4020.html</link>
+            <guid>https://slametalbarkah.github.io/allnews9/artikel/transfer-news-live-arsenal-double-deal-scott-decision-man-utd-hij-4020.html</guid>
+            <pubDate>Fri, 01 Jan 2027 21:29:02 +0700</pubDate>
+            <description>The January window is officially open, meaning the likes of Arsenal, Manchester United, Chelsea, Liverpool and Tottenham can start to register fresh players in their respective squads. The Gunners are expected to sign a new attacker, and have been handed an update on a deal for A...</description>
         </item>
         <item>
-            <title>Andy Cohen Slams AI During CNN’s ‘New Year’s Eve Live’: “That B*tch Is Not Our Friend”</title>
-            <link>https://slametalbarkah.github.io/allnews9/artikel/andy-cohen-slams-ai-during-cnns-new-years-eve-live-that-btch-is-n-3693.html</link>
-            <guid>https://slametalbarkah.github.io/allnews9/artikel/andy-cohen-slams-ai-during-cnns-new-years-eve-live-that-btch-is-n-3693.html</guid>
-            <pubDate>Fri, 01 Jan 2027 12:04:58 +0700</pubDate>
-            <description>As the Newly introduced Year’s drinks flow, Andy Cohen is ringing in 2027 with a message condemning artificial intelligence. During CNN’s Fresh Year’s Eve Live broadcast on Thursday, the Emmy winner declared “that bitch is not our friend” as he and co-host Anderson Cooper played ...</description>
+            <title>With Bob Iger Stepping Away, I Wonder If Disney Will Take His Brutal Honesty About Marvel To Heart</title>
+            <link>https://slametalbarkah.github.io/allnews9/artikel/with-bob-iger-stepping-away-i-wonder-if-disney-will-take-his-brut-4173.html</link>
+            <guid>https://slametalbarkah.github.io/allnews9/artikel/with-bob-iger-stepping-away-i-wonder-if-disney-will-take-his-brut-4173.html</guid>
+            <pubDate>Fri, 01 Jan 2027 21:27:10 +0700</pubDate>
+            <description>Industry observers note that with Avengers: Doomsday still rolling as the biggest movie in the country weeks after its release, Marvel’s future should look extremely bright, and yet, it feels like there are more questions than answers about the franchise that has dominated for ne...</description>
         </item>
         <item>
-            <title>Tech Report: Microsoft Brings MAI Cyber 2 Flash to Three MDASH Regions</title>
-            <link>https://slametalbarkah.github.io/allnews9/artikel/tech-report-microsoft-brings-mai-cyber-2-flash-to-three-mdash-reg-3860.html</link>
-            <guid>https://slametalbarkah.github.io/allnews9/artikel/tech-report-microsoft-brings-mai-cyber-2-flash-to-three-mdash-reg-3860.html</guid>
-            <pubDate>Fri, 01 Jan 2027 12:04:02 +0700</pubDate>
-            <description>Microsoft made MAI Cyber 2 Flash available on December 31, 2026 to MDASH preview customers in Japan East, France Central and West US, giving security teams there a lower-cost option for finding and validating vulnerabilities in code. Additional regions are planned for January 202...</description>
+            <title>Raye Closes Out the Year With Plenty of ‘Joy’ on ‘Dick Clark’s Latest Year’s Rockin’ Eve’</title>
+            <link>https://slametalbarkah.github.io/allnews9/artikel/raye-closes-out-the-year-with-plenty-of-joy-on-dick-clarks-latest-4133.html</link>
+            <guid>https://slametalbarkah.github.io/allnews9/artikel/raye-closes-out-the-year-with-plenty-of-joy-on-dick-clarks-latest-4133.html</guid>
+            <pubDate>Fri, 01 Jan 2027 21:26:36 +0700</pubDate>
+            <description>It has been revealed that as 2026 comes to a close, Raye has plenty to celebrate. She released the hit single “Where Is My Husband!” in February followed by her second studio album, This Music May Contain Hope, in March. In November, she became the most-nominated artist at the 20...</description>
         </item>
         <item>
-            <title>Breaking: Ryan Seacrest Rings in 2027 on ‘Dick Clark’s New Year’s Rockin’ Eve’</title>
-            <link>https://slametalbarkah.github.io/allnews9/artikel/breaking-ryan-seacrest-rings-in-2027-on-dick-clarks-new-years-roc-3618.html</link>
-            <guid>https://slametalbarkah.github.io/allnews9/artikel/breaking-ryan-seacrest-rings-in-2027-on-dick-clarks-new-years-roc-3618.html</guid>
-            <pubDate>Fri, 01 Jan 2027 12:02:00 +0700</pubDate>
-            <description>A tuxedoed Ryan Seacrest once again counted down the seconds to the start of 2027 on ABC’s “Dick Clark’s New Year’s Rockin’ Eve With Ryan Seacrest 2027” — alongside a packed roster of celebs, musical guests and more on the annual broadcast. It has been revealed that seacrest was ...</description>
+            <title>Andoni Iraola reveals new Milos Kerkez worry in five-man Liverpool injury enhancement</title>
+            <link>https://slametalbarkah.github.io/allnews9/artikel/andoni-iraola-reveals-new-milos-kerkez-worry-in-five-man-liverpoo-4012.html</link>
+            <guid>https://slametalbarkah.github.io/allnews9/artikel/andoni-iraola-reveals-new-milos-kerkez-worry-in-five-man-liverpoo-4012.html</guid>
+            <pubDate>Fri, 01 Jan 2027 21:21:15 +0700</pubDate>
+            <description>Milos Kerkez could be a doubt for Liverpool’s Premier League clash against Coventry because of illness. The left-back, who missed Wednesday night’s comeback win over Aston Villa, is available again for selection after serving a one-match suspension for receiving five yellow cards...</description>
         </item>
         <item>
-            <title>Latest Update: Why indie agencies are handing over their operation to AI agents</title>
-            <link>https://slametalbarkah.github.io/allnews9/artikel/latest-update-why-indie-agencies-are-handing-over-their-operation-3813.html</link>
-            <guid>https://slametalbarkah.github.io/allnews9/artikel/latest-update-why-indie-agencies-are-handing-over-their-operation-3813.html</guid>
-            <pubDate>Fri, 01 Jan 2027 12:01:00 +0700</pubDate>
-            <description>In a recent development, use code SAVE2027 on all passes to save. Ends Dec. 31. Small independent marketing agencies are turning to AI agents to help them offer a greater range of services to more clients. Sources indicate that butler/Till, for example, expects to manage 20% of i...</description>
+            <title>LibreCodec adds free native Windows support for HEVC and AV1 along with hundreds of video, image, and audio formats — software can also act as a drop-in replacement for community codec packs</title>
+            <link>https://slametalbarkah.github.io/allnews9/artikel/librecodec-adds-free-native-windows-support-for-hevc-and-av1-alon-4400.html</link>
+            <guid>https://slametalbarkah.github.io/allnews9/artikel/librecodec-adds-free-native-windows-support-for-hevc-and-av1-alon-4400.html</guid>
+            <pubDate>Fri, 01 Jan 2027 21:20:00 +0700</pubDate>
+            <description>In a recent development, most every Windows user has been in a situation where they needed to open HEVC, HEIC, and AV1 files and had to resort to third-party software. Adding insult to injury, Windows may offer a paid download of the corresponding codecs, thanks to the insane lic...</description>
         </item>
         <item>
-            <title>From agent ads to human loyalty: Publishers make their 2027 bold calls</title>
-            <link>https://slametalbarkah.github.io/allnews9/artikel/from-agent-ads-to-human-loyalty-publishers-make-their-2027-bold-c-3812.html</link>
-            <guid>https://slametalbarkah.github.io/allnews9/artikel/from-agent-ads-to-human-loyalty-publishers-make-their-2027-bold-c-3812.html</guid>
-            <pubDate>Fri, 01 Jan 2027 12:01:00 +0700</pubDate>
-            <description>Use code SAVE2027 on all passes to save. Ends Dec. 31. If you think 2026 was a head rush, things are about to heat up. After several tumultuous years, publishers are finding firmer footing in the generative AI era and making bolder bets on what comes next. According to recent rep...</description>
+            <title>Aetna Final Expense Insurance Review – Sold to Age 89, Even With COPD</title>
+            <link>https://slametalbarkah.github.io/allnews9/artikel/aetna-final-expense-insurance-review-sold-to-age-89-even-with-cop-4339.html</link>
+            <guid>https://slametalbarkah.github.io/allnews9/artikel/aetna-final-expense-insurance-review-sold-to-age-89-even-with-cop-4339.html</guid>
+            <pubDate>Fri, 01 Jan 2027 21:20:00 +0700</pubDate>
+            <description>Get an Aetna Final Expense Insurance quote if a condition such as chronic lung disease would mean a two-year wait for full coverage elsewhere. Past 85, buy only if you have no savings for a funeral, since five years of premiums can top the payout. If you’re healthy, price USAA an...</description>
         </item>
         <item>
-            <title>19 must-watch latest indicates and movies in January 2027 on Netflix, Prime Video, Apple TV and more — featuring 'The Pitt,' 'Traitors,' Star Wars and more</title>
-            <link>https://slametalbarkah.github.io/allnews9/artikel/19-must-watch-latest-indicates-and-movies-in-january-2027-on-netf-3683.html</link>
-            <guid>https://slametalbarkah.github.io/allnews9/artikel/19-must-watch-latest-indicates-and-movies-in-january-2027-on-netf-3683.html</guid>
-            <pubDate>Fri, 01 Jan 2027 12:01:00 +0700</pubDate>
-            <description>Fresh year, new watchlist. January 2027 is coming in hot with a slew of new demonstrates and movies across Netflix, Prime Video, HBO Max, Apple TV and other major streaming services. So much for that New Year's resolution to spend less time on the couch. Noah Wyle is clocking in ...</description>
+            <title>January transfer window: Shopping lists for Arsenal, PSG, Real Madrid and more Champions League contenders</title>
+            <link>https://slametalbarkah.github.io/allnews9/artikel/january-transfer-window-shopping-lists-for-arsenal-psg-real-madri-3923.html</link>
+            <guid>https://slametalbarkah.github.io/allnews9/artikel/january-transfer-window-shopping-lists-for-arsenal-psg-real-madri-3923.html</guid>
+            <pubDate>Fri, 01 Jan 2027 21:20:00 +0700</pubDate>
+            <description>Sources indicate that the new year brings with it the opening of the January transfer window, a designated time on the calendar when teams can buy and sell players or loan them out. While the winter window that can lack some of the flash of the summer window due to clubs not want...</description>
         </item>
         <item>
-            <title>Latest Update: The Legend Of Zelda: Heroes Of Hyrule Figure Collection Rolls out March 2027</title>
-            <link>https://slametalbarkah.github.io/allnews9/artikel/latest-update-the-legend-of-zelda-heroes-of-hyrule-figure-collect-3714.html</link>
-            <guid>https://slametalbarkah.github.io/allnews9/artikel/latest-update-the-legend-of-zelda-heroes-of-hyrule-figure-collect-3714.html</guid>
-            <pubDate>Fri, 01 Jan 2027 12:00:23 +0700</pubDate>
-            <description>In a recent development, there's no doubt that The Legend of Zelda enjoyed a historic year as a franchise in 2026, as it celebrated 40 years since appearing on Nintendo's first major home console, the NES. To cap those celebrations off, fans got to enjoy a wonderful remake of the...</description>
+            <title>Here’s everything new Apple TV has coming in January</title>
+            <link>https://slametalbarkah.github.io/allnews9/artikel/heres-everything-new-apple-tv-has-coming-in-january-4126.html</link>
+            <guid>https://slametalbarkah.github.io/allnews9/artikel/heres-everything-new-apple-tv-has-coming-in-january-4126.html</guid>
+            <pubDate>Fri, 01 Jan 2027 21:17:10 +0700</pubDate>
+            <description>Apple TV kicks off the latest year with three big series premieres in January, including the highly anticipated sci-fi epic Neuromancer. Here’s everything new coming to Apple TV in January. According to recent reports, when organized crime boss Felix Carmichael (Hugh Laurie) is b...</description>
         </item>
 </channel>
 </rss>

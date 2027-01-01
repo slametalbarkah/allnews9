@@ -1,0 +1,275 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="content-language" content="en">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Reading code I didn't write: one change, from a map of the app to a review that checks the claim</title>
+    <meta name="description" content="There's a bug in there. A coupon without a percentage makes checkout answer 500. It's a one-line fix, and a coding agent will have it ready before I've fin">
+    <meta name="keywords" content="reading, code, didn, write, change, review">
+    <link rel="canonical" href="https://slametalbarkah.github.io/allnews9/artikel/reading-code-i-didnt-write-one-change-from-a-map-of-the-app-to-a--4395.html">
+    <meta property="og:locale" content="en_US">
+    <meta property="og:title" content="Reading code I didn't write: one change, from a map of the app to a review that checks the claim">
+    <meta property="og:description" content="There's a bug in there. A coupon without a percentage makes checkout answer 500. It's a one-line fix, and a coding agent will have it ready before I've fin">
+    <meta property="og:image" content="https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fimf0ys1joxxflezxf7lk.png">
+    <meta property="og:url" content="https://slametalbarkah.github.io/allnews9/artikel/reading-code-i-didnt-write-one-change-from-a-map-of-the-app-to-a--4395.html">
+    <meta property="og:type" content="article">
+    <meta property="og:updated_time" content="2027-01-01T21:43:17+07:00">
+    <meta name="pubdate" content="2027-01-01T21:41:00+07:00">
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "NewsArticle", "headline": "Reading code I didn't write: one change, from a map of the app to a review that checks the claim", "image": ["https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fimf0ys1joxxflezxf7lk.png"], "datePublished": "2027-01-01T21:41:00+07:00", "dateModified": "2027-01-01T21:43:17+07:00", "inLanguage": "en", "author": {"@type": "Person", "name": "Global News Desk Editor"}, "publisher": {"@type": "NewsMediaOrganization", "name": "Global News Desk", "logo": {"@type": "ImageObject", "url": "https://slametalbarkah.github.io/allnews9/favicon.ico"}}, "mainEntityOfPage": {"@type": "WebPage", "@id": "https://slametalbarkah.github.io/allnews9/artikel/reading-code-i-didnt-write-one-change-from-a-map-of-the-app-to-a--4395.html"}}</script>
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://slametalbarkah.github.io/allnews9/"}, {"@type": "ListItem", "position": 2, "name": "General", "item": "https://slametalbarkah.github.io/allnews9/category-general.html"}, {"@type": "ListItem", "position": 3, "name": "Reading code I didn't write: one change, from a map of the app to a review that checks the claim", "item": "https://slametalbarkah.github.io/allnews9/artikel/reading-code-i-didnt-write-one-change-from-a-map-of-the-app-to-a--4395.html"}]}</script>
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "What is the main update regarding Reading code I didn't write: one change, from a map of the app to a review that ?", "acceptedAnswer": {"@type": "Answer", "text": "There's a bug in there. A coupon without a percentage makes checkout answer 500. It's a one-line fix, and a coding agent will have it ready before I've finished the sentence."}}, {"@type": "Question", "name": "What are the key details about Reading code I didn't write: one change, from a map of the app to a review that ?", "acceptedAnswer": {"@type": "Answer", "text": "In a recent development, writing the fix isn't my problem any more. Trusting it is. When agents write more of the code, reading becomes the slow part. So I've been putting tools for reading into Azu, the Crystal web framework I build, and into Vintage, a code review tool that goes with it."}}]}</script>
+    <meta property="article:section" content="General">
+    <meta property="article:published_time" content="2027-01-01T21:41:00+07:00">
+    <meta property="article:modified_time" content="2027-01-01T21:43:17+07:00">
+    <style>
+        :root {
+            --primary: #2563eb;
+            --bg-color: #f8fafc;
+            --card-bg: #ffffff;
+            --text-main: #1e293b;
+            --text-muted: #64748b;
+            --border: #e2e8f0;
+            --badge-bg: #eff6ff;
+            --badge-text: #1d4ed8;
+        }
+        body.dark-mode {
+            --bg-color: #0f172a;
+            --card-bg: #1e293b;
+            --text-main: #f1f5f9;
+            --text-muted: #94a3b8;
+            --border: #334155;
+            --badge-bg: #1e3a8a;
+            --badge-text: #93c5fd;
+        }
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: var(--bg-color);
+            color: var(--text-main);
+            margin: 0;
+            padding: 20px;
+            line-height: 1.8;
+        }
+        .article-wrapper {
+            max-width: 840px;
+            margin: 0 auto;
+            background: var(--card-bg);
+            padding: 32px;
+            border-radius: 12px;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.06);
+        }
+        .top-nav {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding-bottom: 16px;
+            margin-bottom: 20px;
+            border-bottom: 1px solid var(--border);
+            flex-wrap: wrap;
+            gap: 10px;
+        }
+        .back-link {
+            text-decoration: none;
+            color: var(--primary);
+            font-weight: 700;
+            font-size: 14px;
+        }
+        .cat-badge {
+            background: var(--badge-bg);
+            color: var(--badge-text);
+            font-size: 12px;
+            font-weight: 700;
+            padding: 4px 10px;
+            border-radius: 6px;
+            text-decoration: none;
+        }
+        h1 {
+            font-size: 28px;
+            line-height: 1.35;
+            margin: 10px 0 14px 0;
+        }
+        .meta-line {
+            font-size: 13px;
+            color: var(--text-muted);
+            margin-bottom: 20px;
+        }
+        .ctrl-btn {
+            background: var(--bg-color);
+            color: var(--text-main);
+            border: 1px solid var(--border);
+            padding: 6px 12px;
+            border-radius: 8px;
+            cursor: pointer;
+            font-size: 12px;
+            font-weight: 600;
+        }
+        @media (max-width: 600px) {
+            body { padding: 0; }
+            .article-wrapper { border-radius: 0; padding: 20px; }
+            h1 { font-size: 22px; }
+        }
+    </style>
+    <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+    <link rel="preconnect" href="https://cdnjs.cloudflare.com" crossorigin>
+    <link rel="dns-prefetch" href="https://cdnjs.cloudflare.com">
+    <meta name="referrer" content="strict-origin-when-cross-origin">
+    <meta http-equiv="X-Content-Type-Options" content="nosniff">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Reading code I didn't write: one change, from a map of the app to a review that checks the claim">
+    <meta name="twitter:description" content="There's a bug in there. A coupon without a percentage makes checkout answer 500. It's a one-line fix, and a coding agent will have it ready before I've fin">
+    <meta name="twitter:image" content="https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fimf0ys1joxxflezxf7lk.png">
+</head>
+<body>
+    <div class="article-wrapper">
+        <div class="top-nav">
+            <a href="../index.html" class="back-link">&larr; Back to Portal Home</a>
+            <div style="display:flex; gap:8px; align-items:center; flex-wrap:wrap;">
+                <a href="../category-general.html" class="cat-badge">General</a>
+                <span class="cat-badge" style="background:#fef3c7; color:#d97706;">⚖️ Neutral</span>
+                <button class="ctrl-btn" onclick="document.body.classList.toggle('dark-mode')">🌙 Dark Mode</button>
+            </div>
+        </div>
+        <h1>Reading code I didn't write: one change, from a map of the app to a review that checks the claim</h1>
+        <div class="meta-line">🌐 Source: <strong>Dev</strong> &bull; 📅 <time datetime="2027-01-01T21:41:00+07:00">01 Jan 2027, 21:41 (3 mins ago)</time> &bull; ⏱️ 4 min read (819 words, 📚 Deep Dive, 🟢 Easy)</div>
+        <div style="display:flex; gap:8px; flex-wrap:wrap; margin-bottom:18px;">
+            <a href="https://api.whatsapp.com/send?text=Reading code I didn't write: one change, from a map of the app to a review that checks the claim%20https://slametalbarkah.github.io/allnews9/artikel/reading-code-i-didnt-write-one-change-from-a-map-of-the-app-to-a--4395.html" target="_blank" rel="noopener" style="background:#25d366; color:#fff; padding:6px 12px; border-radius:6px; font-size:12px; font-weight:700; text-decoration:none;">💬 WhatsApp</a>
+            <a href="https://twitter.com/intent/tweet?text=Reading code I didn't write: one change, from a map of the app to a review that checks the claim&url=https://slametalbarkah.github.io/allnews9/artikel/reading-code-i-didnt-write-one-change-from-a-map-of-the-app-to-a--4395.html" target="_blank" rel="noopener" style="background:#0f172a; color:#fff; padding:6px 12px; border-radius:6px; font-size:12px; font-weight:700; text-decoration:none;">✖ Share on X</a>
+            <button class="ctrl-btn" onclick="navigator.clipboard.writeText(window.location.href).then(() => { this.innerText='✅ Copied!'; setTimeout(() => this.innerText='🔗 Copy Link', 1800); })">🔗 Copy Link</button>
+        </div>
+        
+        <div class="tldr-box" style="background: rgba(37, 99, 235, 0.08); border-left: 4px solid #2563eb; padding: 14px 18px; border-radius: 8px; margin: 18px 0;">
+            <div style="font-weight: 700; margin-bottom: 8px; color: #2563eb; font-size: 14px;">💡 Key Takeaways</div>
+            <ul style="margin: 0; padding-left: 18px; font-size: 14px; line-height: 1.6;"><li style='margin-bottom:6px;'>A coupon without a percentage makes checkout answer 500.</li><li style='margin-bottom:6px;'>In a recent development, writing the fix isn't my problem any more.</li><li style='margin-bottom:6px;'>Recent findings suggest that here's one change, followed from start to finish on a small shop, with azu 1.44.0 and Vintage's main branch of December 31.</li></ul>
+        </div>
+        
+        
+        <div style="display:flex; flex-wrap:wrap; align-items:center; gap:8px; margin:12px 0 18px 0; padding:10px 14px; border:1px solid var(--border, #e2e8f0); border-radius:8px; font-size:13px;">
+            <strong style="color:var(--text-muted, #64748b);">📑 Quick Jump:</strong>
+            <a href="#sec-start-4395"  style="color:var(--primary, #2563eb); text-decoration:none; font-weight:600;">1. Overview</a>
+            <span style="color:var(--text-muted, #64748b);">•</span>
+            <a href="#sec-mid-4395"  style="color:var(--primary, #2563eb); text-decoration:none; font-weight:600;">2. Key Details</a>
+            <span style="color:var(--text-muted, #64748b);">•</span>
+            <a href="#sec-end-4395"  style="color:var(--primary, #2563eb); text-decoration:none; font-weight:600;">3. Closing Notes</a>
+        </div>
+        
+<div style="text-align:center; margin-bottom:20px;"><img decoding="async" alt="Reading code I didn't write: one change, from a map of the app to a review that checks the claim" loading="lazy" src="https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fimf0ys1joxxflezxf7lk.png" style="max-width:100%; height:auto; border-radius:8px;"/></div>
+<div style="text-align:center; margin:20px 0;">
+<script type="text/javascript">
+        atOptions = {
+            'key' : 'f9e40eb3b3cd05f1038aac7b36b33ad2',
+            'format' : 'iframe',
+            'height' : 90,
+            'width' : 728,
+            'params' : {}
+        };
+    </script>
+<script src="https://upholdbrilliancerecast.com/f9e40eb3b3cd05f1038aac7b36b33ad2/invoke.js" type="text/javascript"></script>
+</div>
+<div class="article-body" style="line-height: 1.8;">
+<p id="sec-start-4395">There's a bug in there. A coupon without a percentage makes checkout answer 500. It's a one-line fix, and a coding agent will have it ready before I've finished the sentence.</p>
+<p>In a recent development, writing the fix isn't my problem any more. Trusting it is. When agents write more of the code, reading becomes the slow part. So I've been putting tools for reading into Azu, the Crystal web framework I build, and into Vintage, a code review tool that goes with it.</p>
+<p>Recent findings suggest that here's one change, followed from start to finish on a small shop, with azu 1.44.0 and Vintage's main branch of December 31. I ran the Vintage part inside its own test setup, with local repositories in place of GitHub and azu verify as the CI.</p>
+<p>In a recent development, the bug report indicates checkout. Before I look at anybody's fix, I want to know what else is standing next to it.</p>
+<p>Recent findings suggest that azu's development dashboard draws a map of the running app: services, tables, jobs, mailers, and the lines between them. Solid lines are declared in the code, like foreign keys. Dashed ones were seen happening since the app started. Open the box coupons, and it states:.</p>
+<p>According to recent reports, quotes. That's the price in the cart, before anybody pays, and the bug report didn't mention it. It uses the same function, so it has the same bug, and a fix in the checkout endpoint alone would leave the cart broken.</p>
+<p>That took one click. Searching for Discount.apply finds it too, if you think of searching. The box can also be copied as text, so I can give it to the agent together with the bug report and both of us start from the same picture.</p>
+<p>The agent's fix goes where I'd want it, in the shared function:.</p>
+<p>Recent findings suggest that it brings a test, and it runs azu verify before it notes it's done. That's format, compile, the promises the app makes, its access rules, lint and specs. It's the same command for the agent, for CI and for me. While that's red, there's nothing to review.</p>
+<p>Green means the code agrees with itself. It notes nothing about whether the change does what its title says. That's the next step.</p>
+<p>In Vintage, the author of a change indicates what it is, and may offer a proof. There are two kinds:.</p>
+<p>Vintage calls a change "Proved" when that holds. I sent it four changes as an agent would.</p>
+<p id="sec-mid-4395">According to recent reports, I want to read that sentence before I read any code. The test catches the bug, and the change fixes it.</p>
+<p>Recent findings suggest that the same fix, with a lazy test. It checks that a normal coupon still works. It's green, and it would pass most reviews.</p>
+<p>According to recent reports, "Fix a typo in the coupon comment", offered as a refactor. It does fix a comment. It also rewrites the line under it:.</p>
+<p>Sources indicate that every test still passes, so Vintage marks it "Proved". But next to that it says:.</p>
+<p>Nobody has to be dishonest for that to happen. Agents tidy things on their way past, and so do people.</p>
+<p>The same rewrite, called "Simplify the discount calculation". The description promises the same result. All tests pass, so this one is "Proved" too, and no warning comes with it.</p>
+<p>And it's wrong. The old line rounds the discount down, and the newly introduced one rounds the price down. With 10% off, an order of $9.99 used to cost $9.00. Now it costs $8.99.</p>
+<p>Two of those four were proved and wrong. So read the word the way the tool means it: the tests that exist still pass. Nobody had written one with an odd price, so nothing objected.</p>
+<p>I still find it useful. The lazy test was caught, the typo was caught, and the fourth came labelled as a change to logic, in a function that two parts of the shop depend on. That leaves me with one line to think about instead of four changes to read from the top. The tools answer what a machine can answer: does it compile, does the test catch the bug, does the title match the diff. Whether the discount may round the other way is still my question.</p>
+<p>It also gave me the next test to write, with a price of $9.99.</p>
+<p>Sources indicate that one setting deserves care because of it. Vintage can let an agent that has earned trust land proved changes without an approval. With that on, number four could have gone in with nobody looking. For code that touches money I'd always ask for a person, and that's one rule in the policy file.</p>
+<p>Azu and Vintage are open source: azutoolkit/azu and azutoolkit/vintage.</p>
+<p id="sec-end-4395">I wrote this with help from Claude, which also ran the tests.</p>
+<div style="margin:16px 0;padding:12px 16px;background:rgba(37,99,235,0.05);border-left:3px solid #2563eb;border-radius:6px;font-size:14px;"><strong>📌 Read also:</strong><ul style="margin:6px 0 0 0;padding-left:18px;"><li><a href="i-gave-an-ai-agent-a-map-of-the-lichess-app-it-didnt-help-3866.html" style="color:var(--primary,#2563eb);font-weight:600;text-decoration:none;">I gave an AI agent a map of the Lichess app. It didn&#x27;t help.</a></li><li><a href="openais-codex-app-sent-consumers-unfinished-code-even-with-analyt-4170.html" style="color:var(--primary,#2563eb);font-weight:600;text-decoration:none;">OpenAI’s Codex app sent consumers’ unfinished code even with analytics off</a></li></ul></div>
+<p style="margin-top: 25px;">
+<a href="https://dev.to/eliasjpr/reading-code-i-didnt-write-one-change-from-a-map-of-the-app-to-a-review-that-checks-the-claim-3kie" rel="nofollow noopener" style="color: #0d6efd; text-decoration: none; font-weight: bold;" target="_blank">
+                        → Read original article
+                    </a>
+</p>
+</div>
+<div style="text-align:center; margin:20px 0;">
+<script type="text/javascript">
+        atOptions = {
+            'key' : 'f9e40eb3b3cd05f1038aac7b36b33ad2',
+            'format' : 'iframe',
+            'height' : 90,
+            'width' : 728,
+            'params' : {}
+        };
+    </script>
+<script src="https://upholdbrilliancerecast.com/f9e40eb3b3cd05f1038aac7b36b33ad2/invoke.js" type="text/javascript"></script>
+</div>
+
+        
+    <nav aria-label="Article navigation" style="display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px;margin-top:22px;padding:14px;background:var(--bg-color,#f8fafc);border:1px solid var(--border,#e2e8f0);border-radius:8px;font-size:13px;">
+        <div><a href="industry-news-deploying-a-container-to-my-own-server-over-ssh-the-4396.html" style="color:var(--primary,#2563eb);text-decoration:none;font-weight:600;">&larr; Newer: #4396. Industry News: Deploying a container to my own server o</a></div>
+        <div><a href="hilary-duff-closes-comeback-year-with-what-dreams-are-made-of-on--4128.html" style="color:var(--primary,#2563eb);text-decoration:none;font-weight:600;">Older: #4128. Hilary Duff Closes Comeback Year With ‘What Dreams Are  &rarr;</a></div>
+    </nav>
+    
+        
+    <div style="margin-top: 28px; padding-top: 18px; border-top: 1px dashed var(--border, #e2e8f0);">
+        <h3 style="font-size: 16px; margin: 0 0 12px 0; color: var(--text-main, #1e293b);">🔗 Related Articles</h3>
+        
+        <a href="i-gave-an-ai-agent-a-map-of-the-lichess-app-it-didnt-help-3866.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #3866. I gave an AI agent a map of the Lichess app. It didn't help.
+        </a>
+        
+        <a href="a-crystal-web-app-made-for-ai-agents-where-i-still-get-to-write-t-4389.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #4389. A Crystal web app made for AI agents, where I still get to write the fun part
+        </a>
+        
+        <a href="5-reasons-to-write-a-memoireven-if-no-one-reads-it-4211.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #4211. 5 Reasons to Write a Memoir—Even if No One Reads It
+        </a>
+        
+        <a href="openais-codex-app-sent-consumers-unfinished-code-even-with-analyt-4170.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #4170. OpenAI’s Codex app sent consumers’ unfinished code even with analytics off
+        </a>
+        
+    </div>
+    
+        
+    <div style="margin-top:22px;padding:14px 16px;border:1px solid var(--border,#e2e8f0);border-radius:8px;font-size:13px;">
+        <div style="font-weight:700;margin-bottom:8px;color:var(--text-main,#1e293b);">⚡ Freshly Published Articles</div>
+        <ul style="margin:0;padding-left:18px;"><li style="margin-bottom:5px;"><a href="latest-update-how-to-get-xiaohongshu-rednote-note-comments-with-p-4379.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #4379. Latest Update: How to get Xiaohongshu (RedNote) note comments with Python</a></li><li style="margin-bottom:5px;"><a href="send-an-image-to-the-claude-api-in-python-and-work-out-what-it-co-4381.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #4381. Send an image to the Claude API in Python and work out what it costs</a></li><li style="margin-bottom:5px;"><a href="inspect-platform-event-webhook-delivery-attempts-credentials-and--4383.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #4383. Inspect Platform Event Webhook Delivery Attempts — Credentials and Retry Spending Limits</a></li><li style="margin-bottom:5px;"><a href="breaking-why-installing-40-ai-agent-skills-breaks-security-and-co-4384.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #4384. Breaking: Why Installing 40+ AI Agent Skills Breaks Security and Context — Building an Offline Rust Auditor</a></li><li style="margin-bottom:5px;"><a href="testing-spreadsheet-formulas-before-handing-the-workbook-to-someo-4386.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #4386. Testing Spreadsheet Formulas Before Handing the Workbook to Someone Else</a></li><li style="margin-bottom:5px;"><a href="youtube-died-after-exactly-60-seconds-i-blamed-my-dns-resolver-th-4388.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #4388. YouTube Died After Exactly 60 Seconds. I Blamed My DNS Resolver. The Fix Was an Extension I Wrote Myself</a></li><li style="margin-bottom:5px;"><a href="breaking-oauth-2-sign-in-you-host-yourself-what-it-gives-a-startu-4390.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #4390. Breaking: OAuth 2 sign-in you host yourself: what it gives a startup, what it costs, and when to move to Okta</a></li><li style="margin-bottom:5px;"><a href="a-crystal-web-app-made-for-ai-agents-where-i-still-get-to-write-t-4389.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #4389. A Crystal web app made for AI agents, where I still get to write the fun part</a></li><li style="margin-bottom:5px;"><a href="gama-models-v1-from-scratch-bosnian-24b9b-llms-925-deterministic--4392.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #4392. GAMA models v1: from-scratch Bosnian 2.4B/9B LLMs, 92.5% deterministic tool use, and LLM-written weight-space oracles</a></li><li style="margin-bottom:5px;"><a href="indias-health-insurance-claim-rules-read-as-an-api-spec-4393.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #4393. India&#x27;s health insurance claim rules, read as an API spec</a></li><li style="margin-bottom:5px;"><a href="industry-news-deploying-a-container-to-my-own-server-over-ssh-the-4396.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #4396. Industry News: Deploying a container to my own server over SSH: the tool lost no requests, my migration lost 417</a></li><li style="margin-bottom:5px;"><a href="reading-code-i-didnt-write-one-change-from-a-map-of-the-app-to-a--4395.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #4395. Reading code I didn&#x27;t write: one change, from a map of the app to a review that checks the claim</a></li></ul>
+    </div>
+    
+        <footer style="margin-top:28px; padding-top:16px; border-top:1px solid var(--border); font-size:13px; color:var(--text-muted); display:flex; flex-wrap:wrap; gap:14px; justify-content:space-between;">
+            <span>&copy; Global News Desk</span>
+            <span style="display:flex; gap:14px; flex-wrap:wrap;">
+                <a href="../index.html" style="color:var(--primary); text-decoration:none;">Home</a>
+                <a href="../about.html" style="color:var(--primary); text-decoration:none;">About</a>
+                <a href="../editorial-policy.html" style="color:var(--primary); text-decoration:none;">Editorial Policy</a>
+                <a href="../sitemap.html" style="color:var(--primary); text-decoration:none;">Sitemap</a>
+                <a href="../feed.xml" style="color:var(--primary); text-decoration:none;">RSS</a>
+            </span>
+        </footer>
+    </div>
+    <script>
+        (function() {
+            const saved = localStorage.getItem('themeMode');
+            if (saved === 'dark' || saved === 'oled' || (!saved && new Date().getHours() >= 18)) {
+                document.body.classList.add('dark-mode');
+            }
+            const btn = document.querySelector('.top-nav .ctrl-btn');
+            if (btn) {
+                btn.onclick = function() {
+                    document.body.classList.toggle('dark-mode');
+                    localStorage.setItem('themeMode', document.body.classList.contains('dark-mode') ? 'dark' : 'light');
+                };
+            }
+        })();
+    </script>
+</body>
+</html>
