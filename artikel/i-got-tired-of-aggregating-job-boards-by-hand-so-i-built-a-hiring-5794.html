@@ -1,0 +1,263 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="content-language" content="en">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>I got tired of aggregating job boards by hand, so I built a hiring-signal report</title>
+    <meta name="description" content="Disclosure: I built and publish the Apify Actor mentioned below. In a recent development, last month I was building a target-account list and kept doing th">
+    <meta name="keywords" content="tired, aggregating, boards, hand, built, hiring">
+    <link rel="canonical" href="https://slametalbarkah.github.io/allnews9/artikel/i-got-tired-of-aggregating-job-boards-by-hand-so-i-built-a-hiring-5794.html">
+    <meta property="og:locale" content="en_US">
+    <meta property="og:title" content="I got tired of aggregating job boards by hand, so I built a hiring-signal report">
+    <meta property="og:description" content="Disclosure: I built and publish the Apify Actor mentioned below. In a recent development, last month I was building a target-account list and kept doing th">
+    <meta property="og:image" content="https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fbghvugjprogn7xi1ggs9.png">
+    <meta property="og:url" content="https://slametalbarkah.github.io/allnews9/artikel/i-got-tired-of-aggregating-job-boards-by-hand-so-i-built-a-hiring-5794.html">
+    <meta property="og:type" content="article">
+    <meta property="og:updated_time" content="2027-01-02T20:16:20+07:00">
+    <meta name="pubdate" content="2027-01-02T20:12:04+07:00">
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "NewsArticle", "headline": "I got tired of aggregating job boards by hand, so I built a hiring-signal report", "image": ["https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fbghvugjprogn7xi1ggs9.png"], "datePublished": "2027-01-02T20:12:04+07:00", "dateModified": "2027-01-02T20:16:20+07:00", "inLanguage": "en", "author": {"@type": "Person", "name": "Global News Desk Editor"}, "publisher": {"@type": "NewsMediaOrganization", "name": "Global News Desk", "logo": {"@type": "ImageObject", "url": "https://slametalbarkah.github.io/allnews9/favicon.ico"}}, "mainEntityOfPage": {"@type": "WebPage", "@id": "https://slametalbarkah.github.io/allnews9/artikel/i-got-tired-of-aggregating-job-boards-by-hand-so-i-built-a-hiring-5794.html"}}</script>
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://slametalbarkah.github.io/allnews9/"}, {"@type": "ListItem", "position": 2, "name": "General", "item": "https://slametalbarkah.github.io/allnews9/category-general.html"}, {"@type": "ListItem", "position": 3, "name": "I got tired of aggregating job boards by hand, so I built a hiring-signal report", "item": "https://slametalbarkah.github.io/allnews9/artikel/i-got-tired-of-aggregating-job-boards-by-hand-so-i-built-a-hiring-5794.html"}]}</script>
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "What is the main update regarding I got tired of aggregating job boards by hand, so I built a hiring-signal report?", "acceptedAnswer": {"@type": "Answer", "text": "Disclosure: I built and publish the Apify Actor mentioned below."}}, {"@type": "Question", "name": "What are the key details about I got tired of aggregating job boards by hand, so I built a hiring-signal report?", "acceptedAnswer": {"@type": "Answer", "text": "In a recent development, last month I was building a target-account list and kept doing the same boring step: open a tech giant's job board, count the roles, guess which departments were growing, write it in a spreadsheet, repeat. The raw job rows weren't the useful part. The aggregation was."}}]}</script>
+    <meta property="article:section" content="General">
+    <meta property="article:published_time" content="2027-01-02T20:12:04+07:00">
+    <meta property="article:modified_time" content="2027-01-02T20:16:20+07:00">
+    <style>
+        :root {
+            --primary: #2563eb;
+            --bg-color: #f8fafc;
+            --card-bg: #ffffff;
+            --text-main: #1e293b;
+            --text-muted: #64748b;
+            --border: #e2e8f0;
+            --badge-bg: #eff6ff;
+            --badge-text: #1d4ed8;
+        }
+        body.dark-mode {
+            --bg-color: #0f172a;
+            --card-bg: #1e293b;
+            --text-main: #f1f5f9;
+            --text-muted: #94a3b8;
+            --border: #334155;
+            --badge-bg: #1e3a8a;
+            --badge-text: #93c5fd;
+        }
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: var(--bg-color);
+            color: var(--text-main);
+            margin: 0;
+            padding: 20px;
+            line-height: 1.8;
+        }
+        .article-wrapper {
+            max-width: 840px;
+            margin: 0 auto;
+            background: var(--card-bg);
+            padding: 32px;
+            border-radius: 12px;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.06);
+        }
+        .top-nav {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding-bottom: 16px;
+            margin-bottom: 20px;
+            border-bottom: 1px solid var(--border);
+            flex-wrap: wrap;
+            gap: 10px;
+        }
+        .back-link {
+            text-decoration: none;
+            color: var(--primary);
+            font-weight: 700;
+            font-size: 14px;
+        }
+        .cat-badge {
+            background: var(--badge-bg);
+            color: var(--badge-text);
+            font-size: 12px;
+            font-weight: 700;
+            padding: 4px 10px;
+            border-radius: 6px;
+            text-decoration: none;
+        }
+        h1 {
+            font-size: 28px;
+            line-height: 1.35;
+            margin: 10px 0 14px 0;
+        }
+        .meta-line {
+            font-size: 13px;
+            color: var(--text-muted);
+            margin-bottom: 20px;
+        }
+        .ctrl-btn {
+            background: var(--bg-color);
+            color: var(--text-main);
+            border: 1px solid var(--border);
+            padding: 6px 12px;
+            border-radius: 8px;
+            cursor: pointer;
+            font-size: 12px;
+            font-weight: 600;
+        }
+        @media (max-width: 600px) {
+            body { padding: 0; }
+            .article-wrapper { border-radius: 0; padding: 20px; }
+            h1 { font-size: 22px; }
+        }
+    </style>
+    <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+    <link rel="preconnect" href="https://cdnjs.cloudflare.com" crossorigin>
+    <link rel="dns-prefetch" href="https://cdnjs.cloudflare.com">
+    <meta name="referrer" content="strict-origin-when-cross-origin">
+    <meta http-equiv="X-Content-Type-Options" content="nosniff">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="I got tired of aggregating job boards by hand, so I built a hiring-signal report">
+    <meta name="twitter:description" content="Disclosure: I built and publish the Apify Actor mentioned below. In a recent development, last month I was building a target-account list and kept doing th">
+    <meta name="twitter:image" content="https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fbghvugjprogn7xi1ggs9.png">
+</head>
+<body>
+    <div class="article-wrapper">
+        <div class="top-nav">
+            <a href="../index.html" class="back-link">&larr; Back to Portal Home</a>
+            <div style="display:flex; gap:8px; align-items:center; flex-wrap:wrap;">
+                <a href="../category-general.html" class="cat-badge">General</a>
+                <span class="cat-badge" style="background:#fef3c7; color:#d97706;">⚖️ Neutral</span>
+                <button class="ctrl-btn" onclick="document.body.classList.toggle('dark-mode')">🌙 Dark Mode</button>
+            </div>
+        </div>
+        <h1>I got tired of aggregating job boards by hand, so I built a hiring-signal report</h1>
+        <div class="meta-line">🌐 Source: <strong>Dev</strong> &bull; 📅 <time datetime="2027-01-02T20:12:04+07:00">02 Jan 2027, 20:12 (5 mins ago)</time> &bull; ⏱️ 2 min read (417 words, 📖 Standard, 🟡 Moderate)</div>
+        <div style="display:flex; gap:8px; flex-wrap:wrap; margin-bottom:18px;">
+            <a href="https://api.whatsapp.com/send?text=I got tired of aggregating job boards by hand, so I built a hiring-signal report%20https://slametalbarkah.github.io/allnews9/artikel/i-got-tired-of-aggregating-job-boards-by-hand-so-i-built-a-hiring-5794.html" target="_blank" rel="noopener" style="background:#25d366; color:#fff; padding:6px 12px; border-radius:6px; font-size:12px; font-weight:700; text-decoration:none;">💬 WhatsApp</a>
+            <a href="https://twitter.com/intent/tweet?text=I got tired of aggregating job boards by hand, so I built a hiring-signal report&url=https://slametalbarkah.github.io/allnews9/artikel/i-got-tired-of-aggregating-job-boards-by-hand-so-i-built-a-hiring-5794.html" target="_blank" rel="noopener" style="background:#0f172a; color:#fff; padding:6px 12px; border-radius:6px; font-size:12px; font-weight:700; text-decoration:none;">✖ Share on X</a>
+            <button class="ctrl-btn" onclick="navigator.clipboard.writeText(window.location.href).then(() => { this.innerText='✅ Copied!'; setTimeout(() => this.innerText='🔗 Copy Link', 1800); })">🔗 Copy Link</button>
+        </div>
+        
+        <div class="tldr-box" style="background: rgba(37, 99, 235, 0.08); border-left: 4px solid #2563eb; padding: 14px 18px; border-radius: 8px; margin: 18px 0;">
+            <div style="font-weight: 700; margin-bottom: 8px; color: #2563eb; font-size: 14px;">💡 Key Takeaways</div>
+            <ul style="margin: 0; padding-left: 18px; font-size: 14px; line-height: 1.6;"><li style='margin-bottom:6px;'>Disclosure: I built and publish the Apify Actor mentioned below.</li><li style='margin-bottom:6px;'>In a recent development, last month I was building a target-account list and kept doing the same boring step: open a tech giant's job board, count the roles, guess which departments were growing, write it in a spreadsheet, repeat.</li><li style='margin-bottom:6px;'>Sources indicate that so I built a small Actor that does just that aggregation for public Greenhouse, Lever, and Ashby boards.</li></ul>
+        </div>
+        
+        
+        <div style="display:flex; flex-wrap:wrap; align-items:center; gap:8px; margin:12px 0 18px 0; padding:10px 14px; border:1px solid var(--border, #e2e8f0); border-radius:8px; font-size:13px;">
+            <strong style="color:var(--text-muted, #64748b);">📑 Quick Jump:</strong>
+            <a href="#sec-start-5794"  style="color:var(--primary, #2563eb); text-decoration:none; font-weight:600;">1. Overview</a>
+            <span style="color:var(--text-muted, #64748b);">•</span>
+            <a href="#sec-mid-5794"  style="color:var(--primary, #2563eb); text-decoration:none; font-weight:600;">2. Key Details</a>
+            <span style="color:var(--text-muted, #64748b);">•</span>
+            <a href="#sec-end-5794"  style="color:var(--primary, #2563eb); text-decoration:none; font-weight:600;">3. Closing Notes</a>
+        </div>
+        
+<div style="text-align:center; margin-bottom:20px;"><img decoding="async" alt="I got tired of aggregating job boards by hand, so I built a hiring-signal report" loading="lazy" src="https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fbghvugjprogn7xi1ggs9.png" style="max-width:100%; height:auto; border-radius:8px;"/></div>
+<div style="text-align:center; margin:20px 0;">
+<script type="text/javascript">
+        atOptions = {
+            'key' : 'f9e40eb3b3cd05f1038aac7b36b33ad2',
+            'format' : 'iframe',
+            'height' : 90,
+            'width' : 728,
+            'params' : {}
+        };
+    </script>
+<script src="https://upholdbrilliancerecast.com/f9e40eb3b3cd05f1038aac7b36b33ad2/invoke.js" type="text/javascript"></script>
+</div>
+<div class="article-body" style="line-height: 1.8;">
+<p id="sec-start-5794">Disclosure: I built and publish the Apify Actor mentioned below.</p>
+<p>In a recent development, last month I was building a target-account list and kept doing the same boring step: open a tech giant's job board, count the roles, guess which departments were growing, write it in a spreadsheet, repeat. The raw job rows weren't the useful part. The aggregation was.</p>
+<p>Sources indicate that so I built a small Actor that does just that aggregation for public Greenhouse, Lever, and Ashby boards. Those three all expose public, unauthenticated job-board APIs, which helped — no scraping career pages, no login walls.</p>
+<p>You give it a list of companies with their ATS board slug:.</p>
+<p>According to recent reports, bare slugs get auto-detected across the three ATSs. One thing I learned the hard way: this is not a organization-name search. If you don't know a company's board slug, you have to find it first — usually it's in their careers-page URL.</p>
+<p>I ran the example input on January 2, 2027 before writing this, so these are real numbers, not placeholders:.</p>
+<p id="sec-mid-5794">Each report also includes department mix, seniority split, disclosed salary bands, and tech-stack keywords pulled from the postings. Salary bands only show up where the employer actually discloses them — plenty don't, and I'd rather return nothing than guess.</p>
+<p>The expansion score is the part I sort by. It's a simple 0–100 blend of role volume, department breadth, how recent the postings are, leadership roles, and growth signals. It's not magic; it's just a consistent way to rank "who looks like they're actually expanding this month.".</p>
+<p>It has been revealed that it's pay-per-event: $0.02 per company report, only when the company actually has open jobs. No open roles or no public board means a free no-signal report. I set it up that way because charging for empty results felt wrong — if you run 1,000 target accounts, you should only pay for the ones that are hiring.</p>
+<p>Export target accounts, run the Actor weekly on a schedule, sort by expansion score and new roles in the lookback window, then push the top movers into outreach that week. That's it. No dashboard, no new tool to learn.</p>
+<p>Industry observers note that only public Greenhouse/Lever/Ashby boards. You supply the slug. Salary data is spotty because disclosure is spotty.</p>
+<p>If you want to try it on your own account list: ATS Hiring Signal Report on Apify.</p>
+<p id="sec-end-5794">Feedback welcome — especially if the score weighting looks off for your use case.</p>
+<div style="margin:16px 0;padding:12px 16px;background:rgba(37,99,235,0.05);border-left:3px solid #2563eb;border-radius:6px;font-size:14px;"><strong>📌 Read also:</strong><ul style="margin:6px 0 0 0;padding-left:18px;"><li><a href="break-in-at-hiring-platform-icims-takes-190000-job-ads-offline-4135.html" style="color:var(--primary,#2563eb);font-weight:600;text-decoration:none;">Break-in at hiring platform iCIMS takes 190,000 job ads offline</a></li><li><a href="bite-their-hand-off-tottenham-urged-to-sell-first-team-star-5289.html" style="color:var(--primary,#2563eb);font-weight:600;text-decoration:none;">“Bite their hand off” – Tottenham urged to sell first-team star</a></li></ul></div>
+<p style="margin-top: 25px;">
+<a href="https://dev.to/taydmpqzvnrf/i-got-tired-of-aggregating-job-boards-by-hand-so-i-built-a-hiring-signal-report-2n7l" rel="nofollow noopener" style="color: #0d6efd; text-decoration: none; font-weight: bold;" target="_blank">
+                        → Read original article
+                    </a>
+</p>
+</div>
+<div style="text-align:center; margin:20px 0;">
+<script type="text/javascript">
+        atOptions = {
+            'key' : 'f9e40eb3b3cd05f1038aac7b36b33ad2',
+            'format' : 'iframe',
+            'height' : 90,
+            'width' : 728,
+            'params' : {}
+        };
+    </script>
+<script src="https://upholdbrilliancerecast.com/f9e40eb3b3cd05f1038aac7b36b33ad2/invoke.js" type="text/javascript"></script>
+</div>
+
+        
+    <nav aria-label="Article navigation" style="display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px;margin-top:22px;padding:14px;background:var(--bg-color,#f8fafc);border:1px solid var(--border,#e2e8f0);border-radius:8px;font-size:13px;">
+        <div><a href="nv-uefi-unlocker-hits-1-on-github-after-unlocking-pascal-gpus-wit-5791.html" style="color:var(--primary,#2563eb);text-decoration:none;font-weight:600;">&larr; Newer: #5791. nv-uefi-unlocker Hits #1 on GitHub After Unlocking Pasc</a></div>
+        <div><a href="ai-made-building-cheap-it-didnt-make-distribution-cheap-5795.html" style="color:var(--primary,#2563eb);text-decoration:none;font-weight:600;">Older: #5795. AI Made Building Cheap. It Didn&#x27;t Make Distribution Che &rarr;</a></div>
+    </nav>
+    
+        
+    <div style="margin-top: 28px; padding-top: 18px; border-top: 1px dashed var(--border, #e2e8f0);">
+        <h3 style="font-size: 16px; margin: 0 0 12px 0; color: var(--text-main, #1e293b);">🔗 Related Articles</h3>
+        
+        <a href="break-in-at-hiring-platform-icims-takes-190000-job-ads-offline-4135.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #4135. Break-in at hiring platform iCIMS takes 190,000 job ads offline
+        </a>
+        
+        <a href="latest-update-outgoing-lawmaker-from-upended-gop-stronghold-revea-5735.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #5735. Latest Update: Outgoing lawmaker from upended GOP stronghold reveals what one red state got right: ‘Never noted this publicly’
+        </a>
+        
+        <a href="i-asked-gemini-and-chatgpt-to-help-me-improve-my-bench-press-one--5611.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #5611. I asked Gemini and ChatGPT to help me improve my bench press one-rep max — and one did a much better job
+        </a>
+        
+        <a href="how-to-back-up-and-recover-your-windows-pc-for-free-9-built-in-to-5582.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #5582. How to back up and recover your Windows PC for free: 9 built-in tools to try
+        </a>
+        
+    </div>
+    
+        
+    <div style="margin-top:22px;padding:14px 16px;border:1px solid var(--border,#e2e8f0);border-radius:8px;font-size:13px;">
+        <div style="font-weight:700;margin-bottom:8px;color:var(--text-main,#1e293b);">⚡ Freshly Published Articles</div>
+        <ul style="margin:0;padding-left:18px;"><li style="margin-bottom:5px;"><a href="when-llm-cost-trackers-count-audio-tokens-but-miss-their-price-5785.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #5785. When LLM Cost Trackers Count Audio Tokens but Miss Their Price</a></li><li style="margin-bottom:5px;"><a href="why-new-memories-leak-into-old-questions-5786.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #5786. Why New Memories Leak Into Old Questions</a></li><li style="margin-bottom:5px;"><a href="the-dark-web-this-week-in-france-8-victims-claimed-by-7-groups-go-5787.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #5787. The dark web this week in France: 8 victims claimed by 7 groups, government services in turmoil</a></li><li style="margin-bottom:5px;"><a href="why-html5-canvas-exports-fail-300-dpi-checks-and-how-to-fix-jpeg--5788.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #5788. Why HTML5 Canvas Exports Fail 300 DPI Checks (and How to Fix JPEG JFIF &amp; PNG pHYs in Pure JS)</a></li><li style="margin-bottom:5px;"><a href="nv-uefi-unlocker-hits-1-on-github-after-unlocking-pascal-gpus-wit-5791.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #5791. nv-uefi-unlocker Hits #1 on GitHub After Unlocking Pascal GPUs Without Flashing VBIOS</a></li><li style="margin-bottom:5px;"><a href="i-got-tired-of-aggregating-job-boards-by-hand-so-i-built-a-hiring-5794.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #5794. I got tired of aggregating job boards by hand, so I built a hiring-signal report</a></li><li style="margin-bottom:5px;"><a href="ai-made-building-cheap-it-didnt-make-distribution-cheap-5795.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #5795. AI Made Building Cheap. It Didn&#x27;t Make Distribution Cheap.</a></li><li style="margin-bottom:5px;"><a href="latest-update-saint-lawrence-eyes-extended-season-and-stronger-ho-5751.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #5751. Latest Update: Saint Lawrence Eyes Extended Season and Stronger Homeporting in 2027</a></li><li style="margin-bottom:5px;"><a href="only-about-1-in-8-families-has-claimed-their-kids-free-spacex-sha-5546.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #5546. Only About 1 in 8 Families Has Claimed Their Kids&#x27; Free SpaceX Shares. Here&#x27;s What 2 Shares Could Be Worth in 18 Years.</a></li><li style="margin-bottom:5px;"><a href="arsenal-vs-ipswich-live-premier-league-match-stream-latest-team-n-5368.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #5368. Arsenal vs Ipswich LIVE: Premier League match stream, latest team news, lineups, TV, prediction</a></li><li style="margin-bottom:5px;"><a href="brighton-v-man-united-live-nervy-visitors-seek-response-after-nig-5195.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #5195. Brighton v Man United LIVE: Nervy visitors seek response after nightmare start in Premier League</a></li><li style="margin-bottom:5px;"><a href="latest-update-a-simple-compound-reveals-a-hidden-one-dimensional--5760.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #5760. Latest Update: A Simple Compound Reveals a Hidden One-Dimensional Quantum World</a></li></ul>
+    </div>
+    
+        <footer style="margin-top:28px; padding-top:16px; border-top:1px solid var(--border); font-size:13px; color:var(--text-muted); display:flex; flex-wrap:wrap; gap:14px; justify-content:space-between;">
+            <span>&copy; Global News Desk</span>
+            <span style="display:flex; gap:14px; flex-wrap:wrap;">
+                <a href="../index.html" style="color:var(--primary); text-decoration:none;">Home</a>
+                <a href="../about.html" style="color:var(--primary); text-decoration:none;">About</a>
+                <a href="../editorial-policy.html" style="color:var(--primary); text-decoration:none;">Editorial Policy</a>
+                <a href="../sitemap.html" style="color:var(--primary); text-decoration:none;">Sitemap</a>
+                <a href="../feed.xml" style="color:var(--primary); text-decoration:none;">RSS</a>
+            </span>
+        </footer>
+    </div>
+    <script>
+        (function() {
+            const saved = localStorage.getItem('themeMode');
+            if (saved === 'dark' || saved === 'oled' || (!saved && new Date().getHours() >= 18)) {
+                document.body.classList.add('dark-mode');
+            }
+            const btn = document.querySelector('.top-nav .ctrl-btn');
+            if (btn) {
+                btn.onclick = function() {
+                    document.body.classList.toggle('dark-mode');
+                    localStorage.setItem('themeMode', document.body.classList.contains('dark-mode') ? 'dark' : 'light');
+                };
+            }
+        })();
+    </script>
+</body>
+</html>

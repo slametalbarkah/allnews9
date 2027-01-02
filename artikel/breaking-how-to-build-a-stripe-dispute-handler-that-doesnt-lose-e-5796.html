@@ -1,0 +1,286 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="content-language" content="en">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Breaking: How to Build a Stripe Dispute Handler That Doesn’t Lose Events</title>
+    <meta name="description" content="Stay up to date with AI tools, model releases, and developer workflows that matter. According to recent reports, weekly. Free. One click to leave. In a rec">
+    <meta name="keywords" content="build, stripe, dispute, handler, doesn, lose">
+    <link rel="canonical" href="https://slametalbarkah.github.io/allnews9/artikel/breaking-how-to-build-a-stripe-dispute-handler-that-doesnt-lose-e-5796.html">
+    <meta property="og:locale" content="en_US">
+    <meta property="og:title" content="Breaking: How to Build a Stripe Dispute Handler That Doesn’t Lose Events">
+    <meta property="og:description" content="Stay up to date with AI tools, model releases, and developer workflows that matter. According to recent reports, weekly. Free. One click to leave. In a rec">
+    <meta property="og:image" content="https://uploads.sitepoint.com/wp-content/uploads/medium_stripe_disputes_featured_cff3f0fd07.png">
+    <meta property="og:url" content="https://slametalbarkah.github.io/allnews9/artikel/breaking-how-to-build-a-stripe-dispute-handler-that-doesnt-lose-e-5796.html">
+    <meta property="og:type" content="article">
+    <meta property="og:updated_time" content="2027-01-02T20:16:21+07:00">
+    <meta name="pubdate" content="2026-12-30T22:48:00+07:00">
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "NewsArticle", "headline": "Breaking: How to Build a Stripe Dispute Handler That Doesn’t Lose Events", "image": ["https://uploads.sitepoint.com/wp-content/uploads/medium_stripe_disputes_featured_cff3f0fd07.png"], "datePublished": "2026-12-30T22:48:00+07:00", "dateModified": "2027-01-02T20:16:21+07:00", "inLanguage": "en", "author": {"@type": "Person", "name": "Global News Desk Editor"}, "publisher": {"@type": "NewsMediaOrganization", "name": "Global News Desk", "logo": {"@type": "ImageObject", "url": "https://slametalbarkah.github.io/allnews9/favicon.ico"}}, "mainEntityOfPage": {"@type": "WebPage", "@id": "https://slametalbarkah.github.io/allnews9/artikel/breaking-how-to-build-a-stripe-dispute-handler-that-doesnt-lose-e-5796.html"}}</script>
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://slametalbarkah.github.io/allnews9/"}, {"@type": "ListItem", "position": 2, "name": "General", "item": "https://slametalbarkah.github.io/allnews9/category-general.html"}, {"@type": "ListItem", "position": 3, "name": "Breaking: How to Build a Stripe Dispute Handler That Doesn’t Lose Events", "item": "https://slametalbarkah.github.io/allnews9/artikel/breaking-how-to-build-a-stripe-dispute-handler-that-doesnt-lose-e-5796.html"}]}</script>
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "What is the main update regarding Breaking: How to Build a Stripe Dispute Handler That Doesn’t Lose Events?", "acceptedAnswer": {"@type": "Answer", "text": "Stay up to date with AI tools, model releases, and developer workflows that matter."}}, {"@type": "Question", "name": "What are the key details about Breaking: How to Build a Stripe Dispute Handler That Doesn’t Lose Events?", "acceptedAnswer": {"@type": "Answer", "text": "According to recent reports, weekly. Free. One click to leave."}}]}</script>
+    <meta property="article:section" content="General">
+    <meta property="article:published_time" content="2026-12-30T22:48:00+07:00">
+    <meta property="article:modified_time" content="2027-01-02T20:16:21+07:00">
+    <style>
+        :root {
+            --primary: #2563eb;
+            --bg-color: #f8fafc;
+            --card-bg: #ffffff;
+            --text-main: #1e293b;
+            --text-muted: #64748b;
+            --border: #e2e8f0;
+            --badge-bg: #eff6ff;
+            --badge-text: #1d4ed8;
+        }
+        body.dark-mode {
+            --bg-color: #0f172a;
+            --card-bg: #1e293b;
+            --text-main: #f1f5f9;
+            --text-muted: #94a3b8;
+            --border: #334155;
+            --badge-bg: #1e3a8a;
+            --badge-text: #93c5fd;
+        }
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: var(--bg-color);
+            color: var(--text-main);
+            margin: 0;
+            padding: 20px;
+            line-height: 1.8;
+        }
+        .article-wrapper {
+            max-width: 840px;
+            margin: 0 auto;
+            background: var(--card-bg);
+            padding: 32px;
+            border-radius: 12px;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.06);
+        }
+        .top-nav {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding-bottom: 16px;
+            margin-bottom: 20px;
+            border-bottom: 1px solid var(--border);
+            flex-wrap: wrap;
+            gap: 10px;
+        }
+        .back-link {
+            text-decoration: none;
+            color: var(--primary);
+            font-weight: 700;
+            font-size: 14px;
+        }
+        .cat-badge {
+            background: var(--badge-bg);
+            color: var(--badge-text);
+            font-size: 12px;
+            font-weight: 700;
+            padding: 4px 10px;
+            border-radius: 6px;
+            text-decoration: none;
+        }
+        h1 {
+            font-size: 28px;
+            line-height: 1.35;
+            margin: 10px 0 14px 0;
+        }
+        .meta-line {
+            font-size: 13px;
+            color: var(--text-muted);
+            margin-bottom: 20px;
+        }
+        .ctrl-btn {
+            background: var(--bg-color);
+            color: var(--text-main);
+            border: 1px solid var(--border);
+            padding: 6px 12px;
+            border-radius: 8px;
+            cursor: pointer;
+            font-size: 12px;
+            font-weight: 600;
+        }
+        @media (max-width: 600px) {
+            body { padding: 0; }
+            .article-wrapper { border-radius: 0; padding: 20px; }
+            h1 { font-size: 22px; }
+        }
+    </style>
+    <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+    <link rel="preconnect" href="https://cdnjs.cloudflare.com" crossorigin>
+    <link rel="dns-prefetch" href="https://cdnjs.cloudflare.com">
+    <meta name="referrer" content="strict-origin-when-cross-origin">
+    <meta http-equiv="X-Content-Type-Options" content="nosniff">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Breaking: How to Build a Stripe Dispute Handler That Doesn’t Lose Events">
+    <meta name="twitter:description" content="Stay up to date with AI tools, model releases, and developer workflows that matter. According to recent reports, weekly. Free. One click to leave. In a rec">
+    <meta name="twitter:image" content="https://uploads.sitepoint.com/wp-content/uploads/medium_stripe_disputes_featured_cff3f0fd07.png">
+</head>
+<body>
+    <div class="article-wrapper">
+        <div class="top-nav">
+            <a href="../index.html" class="back-link">&larr; Back to Portal Home</a>
+            <div style="display:flex; gap:8px; align-items:center; flex-wrap:wrap;">
+                <a href="../category-general.html" class="cat-badge">General</a>
+                <span class="cat-badge" style="background:#fef3c7; color:#d97706;">⚖️ Neutral</span>
+                <button class="ctrl-btn" onclick="document.body.classList.toggle('dark-mode')">🌙 Dark Mode</button>
+            </div>
+        </div>
+        <h1>Breaking: How to Build a Stripe Dispute Handler That Doesn’t Lose Events</h1>
+        <div class="meta-line">🌐 Source: <strong>Sitepoint</strong> &bull; 📅 <time datetime="2026-12-30T22:48:00+07:00">30 Dec 2026, 22:48 (2 days ago)</time> &bull; ⏱️ 6 min read (1169 words, 📚 Deep Dive, 🟢 Easy)</div>
+        <div style="display:flex; gap:8px; flex-wrap:wrap; margin-bottom:18px;">
+            <a href="https://api.whatsapp.com/send?text=Breaking: How to Build a Stripe Dispute Handler That Doesn’t Lose Events%20https://slametalbarkah.github.io/allnews9/artikel/breaking-how-to-build-a-stripe-dispute-handler-that-doesnt-lose-e-5796.html" target="_blank" rel="noopener" style="background:#25d366; color:#fff; padding:6px 12px; border-radius:6px; font-size:12px; font-weight:700; text-decoration:none;">💬 WhatsApp</a>
+            <a href="https://twitter.com/intent/tweet?text=Breaking: How to Build a Stripe Dispute Handler That Doesn’t Lose Events&url=https://slametalbarkah.github.io/allnews9/artikel/breaking-how-to-build-a-stripe-dispute-handler-that-doesnt-lose-e-5796.html" target="_blank" rel="noopener" style="background:#0f172a; color:#fff; padding:6px 12px; border-radius:6px; font-size:12px; font-weight:700; text-decoration:none;">✖ Share on X</a>
+            <button class="ctrl-btn" onclick="navigator.clipboard.writeText(window.location.href).then(() => { this.innerText='✅ Copied!'; setTimeout(() => this.innerText='🔗 Copy Link', 1800); })">🔗 Copy Link</button>
+        </div>
+        
+        <div class="tldr-box" style="background: rgba(37, 99, 235, 0.08); border-left: 4px solid #2563eb; padding: 14px 18px; border-radius: 8px; margin: 18px 0;">
+            <div style="font-weight: 700; margin-bottom: 8px; color: #2563eb; font-size: 14px;">💡 Key Takeaways</div>
+            <ul style="margin: 0; padding-left: 18px; font-size: 14px; line-height: 1.6;"><li style='margin-bottom:6px;'>Stay up to date with AI tools, model releases, and developer workflows that matter.</li><li style='margin-bottom:6px;'>According to recent reports, weekly.</li><li style='margin-bottom:6px;'>In a recent development, 7 Day Free Trial.</li></ul>
+        </div>
+        
+        
+        <div style="display:flex; flex-wrap:wrap; align-items:center; gap:8px; margin:12px 0 18px 0; padding:10px 14px; border:1px solid var(--border, #e2e8f0); border-radius:8px; font-size:13px;">
+            <strong style="color:var(--text-muted, #64748b);">📑 Quick Jump:</strong>
+            <a href="#sec-start-5796"  style="color:var(--primary, #2563eb); text-decoration:none; font-weight:600;">1. Overview</a>
+            <span style="color:var(--text-muted, #64748b);">•</span>
+            <a href="#sec-mid-5796"  style="color:var(--primary, #2563eb); text-decoration:none; font-weight:600;">2. Key Details</a>
+            <span style="color:var(--text-muted, #64748b);">•</span>
+            <a href="#sec-end-5796"  style="color:var(--primary, #2563eb); text-decoration:none; font-weight:600;">3. Closing Notes</a>
+        </div>
+        
+<div style="text-align:center; margin-bottom:20px;"><img decoding="async" alt="Breaking: How to Build a Stripe Dispute Handler That Doesn’t Lose Events" loading="lazy" src="https://uploads.sitepoint.com/wp-content/uploads/medium_stripe_disputes_featured_cff3f0fd07.png" style="max-width:100%; height:auto; border-radius:8px;"/></div>
+<div style="text-align:center; margin:20px 0;">
+<script type="text/javascript">
+        atOptions = {
+            'key' : 'f9e40eb3b3cd05f1038aac7b36b33ad2',
+            'format' : 'iframe',
+            'height' : 90,
+            'width' : 728,
+            'params' : {}
+        };
+    </script>
+<script src="https://upholdbrilliancerecast.com/f9e40eb3b3cd05f1038aac7b36b33ad2/invoke.js" type="text/javascript"></script>
+</div>
+<div class="article-body" style="line-height: 1.8;">
+<p id="sec-start-5796">Stay up to date with AI tools, model releases, and developer workflows that matter.</p>
+<p>According to recent reports, weekly. Free. One click to leave.</p>
+<p>In a recent development, 7 Day Free Trial. Cancel Anytime.</p>
+<p>A Stripe dispute has a deadline. If your code misses the event, nobody collects the evidence, and you can lose the money without ever answering.</p>
+<p>Industry observers note that missing an event is easier than it sounds. A common webhook handler answers Stripe with a 200 straight away and then does the work. If the database is down at that moment, the work fails, but Stripe has already marked the event as delivered and won’t send it again.</p>
+<p>In this tutorial, you’ll build a small Node.js service that avoids this. It will:.</p>
+<p>SitePoint’s guide to friendly fraud prevention gives a wider view of what to log and block at checkout. Here we go deep on one part: making sure the Stripe side never drops a dispute.</p>
+<p>You’ll need Node.js 20 or later, PostgreSQL, a Stripe sandbox, and the Stripe CLI. Install the packages with npm i express pg stripe, and set "type": "module" in package.json.</p>
+<p>Sources indicate that start with two tables. The first one holds events that are waiting to be handled:.</p>
+<p>Put the shared clients in one file:.</p>
+<p>The webhook route has three jobs: check the signature, save the event, and answer.</p>
+<p>If the event can’t be saved, Stripe gets a 500. In live mode, it then keeps retrying for up to three days, so a short database outage no longer costs you a dispute.</p>
+<p>Stripe can also deliver the same event twice. The primary key and ON CONFLICT DO NOTHING take care of that, even if both copies arrive at the same moment.</p>
+<p>A separate process takes one event at a time, runs the right handler, and marks the event as done:.</p>
+<p>Sources indicate that FOR PATCH SKIP LOCKED locks the event while it’s being handled and tells other workers to take a different one. If the process crashes, PostgreSQL releases the lock and the event is picked up again.</p>
+<p>It has been revealed that A failed event waits 2 minutes, then 4, then 8, and so on. After eight attempts, about four hours in total, the service stops and tells the team, so a person can take over while there’s still time.</p>
+<p>It has been revealed that holding a database connection during API calls is fine for a few disputes an hour. If you handle thousands of events, move to a dedicated queue.</p>
+<p>Industry observers note that one rule follows from this design: a handler can run more than once for the same event. The next two steps are written with that in mind.</p>
+<p id="sec-mid-5796">Industry observers note that when a card issuer reports a payment as fraudulent, Stripe sends radar.early_fraud_warning.created. A dispute may follow, but it hasn’t been filed yet, so a full refund can still prevent it.</p>
+<p>That doesn’t mean every warning deserves a refund. Stripe’s own analysis indicates a refund at this stage pays off most when the payment is no larger than the dispute fee. A partial refund doesn’t stop a dispute. The handler refunds small amounts and leaves the rest to a person:.</p>
+<p>Industry observers note that the limit is set per currency. A single number like 1500 means 15 dollars in USD but 1,500 yen in JPY, which has no smaller unit. Any currency you haven’t listed goes to a person.</p>
+<p>It has been revealed that the idempotency key protects against a second refund if the first request succeeded but the answer got lost. When a large payment was authenticated with 3D Secure, check whether liability has shifted to the issuer before you give the money back.</p>
+<p>Recent findings suggest that stripe’s warning isn’t the only early signal. Some issuers contact merchants through alert networks run by Visa and Mastercard before a dispute is filed. This overview explains how chargeback alerts work, and Mastercard describes its own network on the Ethoca Alerts page. If you connect one later, save its messages in the same events table and reuse the same refund rule.</p>
+<p>It has been revealed that when a dispute arrives, the handler finds the order, fills in Stripe’s evidence fields, and saves them as a draft. submit: false matters here, because evidence that has gone to the bank can’t be taken back.</p>
+<p>Sources indicate that the staged_at mark is saved in the same request as the evidence. If the notification fails and the handler runs again, it sends the message but leaves the draft alone. In rare cases the team may get the same message twice, which is better than not getting it at all.</p>
+<p>According to recent reports, for some Visa fraud disputes, you can show that the same customer paid you before without complaining. Stripe’s rules for Compelling Evidence 3.0 ask for two undisputed payments made with the same payment method, 120 to 365 days before the dispute. All three payments must also match on certain details, such as the IP address and the email.</p>
+<p>The payment method is easy to forget. A search by customer alone can return orders paid with a different card. Stripe gives every card a fingerprint, so save it with the order and search by it:.</p>
+<p>The regular evidence fields stay filled too. Stripe uses them if the CE 3.0 part isn’t accepted.</p>
+<p>Recent findings suggest that the reviewer can add files, such as a delivery confirmation or a chat screenshot, in the Dashboard. Stripe’s guidelines limit all files together to 4.5 MB, and Mastercard disputes to 19 pages.</p>
+<p>Industry observers note that start the listener in one terminal. It prints a secret that begins with whsec_. Use it as STRIPE_WEBHOOK_SECRET when you start the server and the worker in two others:.</p>
+<p>Industry observers note that the dispute message will say that no order was found, because the test payment isn’t in your orders table. That’s still a useful test: the event was received, saved, and handled. For the full path, pay with Stripe’s CE 3.0 test card, 4000 0004 0400 0038, and save that payment as an order first. If you’d like a permanent address for test webhooks, SitePoint highlights how to set up Cloudflare Tunnels with Docker Compose.</p>
+<p>In a recent development, the happy path isn’t the interesting part, though. I also tested the code against PostgreSQL 16 with Stripe’s API calls replaced by stubs:.</p>
+<p>Repeat at least the first one yourself. Stop the database, trigger an event, and check that the listener indicates a 500.</p>
+<p>Sources indicate that the service can only use what you’ve stored. Most of this is easy to save at checkout and hard to recover later:.</p>
+<p>Once the service is running, watch two numbers: events with the status failed, and disputes whose deadline is less than three days away. If the first is zero and somebody looks at the second every day, a dispute won’t slip through because of your code.</p>
+<p id="sec-end-5796">7 Day Free Trial. Cancel Anytime.</p>
+<div style="margin:16px 0;padding:12px 16px;background:rgba(37,99,235,0.05);border-left:3px solid #2563eb;border-radius:6px;font-size:14px;"><strong>📌 Read also:</strong><ul style="margin:6px 0 0 0;padding-left:18px;"><li><a href="bstrongbuild-strength-and-lose-weight-in-4-weeks-with-this-beginn-4215.html" style="color:var(--primary,#2563eb);font-weight:600;text-decoration:none;">&lt;b&gt;&lt;strong&gt;Build Strength and Lose Weight in 4 Weeks With This Beginner-Friendly Plan&lt;/strong&gt;&lt;/b&gt;</a></li><li><a href="divers-are-still-pulling-tires-from-the-atlantic-decades-after-mo-4840.html" style="color:var(--primary,#2563eb);font-weight:600;text-decoration:none;">Divers are still pulling tires from the Atlantic decades after more than a million were sunk to build a reef</a></li></ul></div>
+<p style="margin-top: 25px;">
+<a href="https://www.sitepoint.com/how-to-build-a-stripe-dispute-handler-that-doesn-t-lose-events/" rel="nofollow noopener" style="color: #0d6efd; text-decoration: none; font-weight: bold;" target="_blank">
+                        → Read original article
+                    </a>
+</p>
+</div>
+<div style="text-align:center; margin:20px 0;">
+<script type="text/javascript">
+        atOptions = {
+            'key' : 'f9e40eb3b3cd05f1038aac7b36b33ad2',
+            'format' : 'iframe',
+            'height' : 90,
+            'width' : 728,
+            'params' : {}
+        };
+    </script>
+<script src="https://upholdbrilliancerecast.com/f9e40eb3b3cd05f1038aac7b36b33ad2/invoke.js" type="text/javascript"></script>
+</div>
+
+        
+    <nav aria-label="Article navigation" style="display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px;margin-top:22px;padding:14px;background:var(--bg-color,#f8fafc);border:1px solid var(--border,#e2e8f0);border-radius:8px;font-size:13px;">
+        <div><a href="latest-update-life-on-mars-could-be-hiding-just-millimeters-benea-5157.html" style="color:var(--primary,#2563eb);text-decoration:none;font-weight:600;">&larr; Newer: #5157. Latest Update: Life on Mars could be hiding just millim</a></div>
+        <div><a href="engineering-manager-chessable-at-chesscom-1837.html" style="color:var(--primary,#2563eb);text-decoration:none;font-weight:600;">Older: #1837. Engineering Manager, Chessable at Chess.com &rarr;</a></div>
+    </nav>
+    
+        
+    <div style="margin-top: 28px; padding-top: 18px; border-top: 1px dashed var(--border, #e2e8f0);">
+        <h3 style="font-size: 16px; margin: 0 0 12px 0; color: var(--text-main, #1e293b);">🔗 Related Articles</h3>
+        
+        <a href="bstrongbuild-strength-and-lose-weight-in-4-weeks-with-this-beginn-4215.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #4215. <b><strong>Build Strength and Lose Weight in 4 Weeks With This Beginner-Friendly Plan</strong></b>
+        </a>
+        
+        <a href="industry-news-ai-will-get-cheaper-to-use-and-pricier-to-build-in--5715.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #5715. Industry News: AI will get cheaper to use, and pricier to build, in 2027
+        </a>
+        
+        <a href="lose-our-heads-sheffield-united-boss-chris-wilder-laments-poor-de-5366.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #5366. ‘Lose our heads’ - Sheffield United boss Chris Wilder laments ‘poor decisions’ after 4-2 loss to Burnley
+        </a>
+        
+        <a href="beijing-promised-to-fight-back-over-taiwan-leaders-us-visit-but-t-5259.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #5259. Beijing promised to 'fight back' over Taiwan leader's US visit. But this time it has more to lose
+        </a>
+        
+    </div>
+    
+        
+    <div style="margin-top:22px;padding:14px 16px;border:1px solid var(--border,#e2e8f0);border-radius:8px;font-size:13px;">
+        <div style="font-weight:700;margin-bottom:8px;color:var(--text-main,#1e293b);">⚡ Freshly Published Articles</div>
+        <ul style="margin:0;padding-left:18px;"><li style="margin-bottom:5px;"><a href="when-llm-cost-trackers-count-audio-tokens-but-miss-their-price-5785.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #5785. When LLM Cost Trackers Count Audio Tokens but Miss Their Price</a></li><li style="margin-bottom:5px;"><a href="why-new-memories-leak-into-old-questions-5786.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #5786. Why New Memories Leak Into Old Questions</a></li><li style="margin-bottom:5px;"><a href="the-dark-web-this-week-in-france-8-victims-claimed-by-7-groups-go-5787.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #5787. The dark web this week in France: 8 victims claimed by 7 groups, government services in turmoil</a></li><li style="margin-bottom:5px;"><a href="why-html5-canvas-exports-fail-300-dpi-checks-and-how-to-fix-jpeg--5788.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #5788. Why HTML5 Canvas Exports Fail 300 DPI Checks (and How to Fix JPEG JFIF &amp; PNG pHYs in Pure JS)</a></li><li style="margin-bottom:5px;"><a href="nv-uefi-unlocker-hits-1-on-github-after-unlocking-pascal-gpus-wit-5791.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #5791. nv-uefi-unlocker Hits #1 on GitHub After Unlocking Pascal GPUs Without Flashing VBIOS</a></li><li style="margin-bottom:5px;"><a href="i-got-tired-of-aggregating-job-boards-by-hand-so-i-built-a-hiring-5794.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #5794. I got tired of aggregating job boards by hand, so I built a hiring-signal report</a></li><li style="margin-bottom:5px;"><a href="ai-made-building-cheap-it-didnt-make-distribution-cheap-5795.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #5795. AI Made Building Cheap. It Didn&#x27;t Make Distribution Cheap.</a></li><li style="margin-bottom:5px;"><a href="latest-update-saint-lawrence-eyes-extended-season-and-stronger-ho-5751.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #5751. Latest Update: Saint Lawrence Eyes Extended Season and Stronger Homeporting in 2027</a></li><li style="margin-bottom:5px;"><a href="only-about-1-in-8-families-has-claimed-their-kids-free-spacex-sha-5546.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #5546. Only About 1 in 8 Families Has Claimed Their Kids&#x27; Free SpaceX Shares. Here&#x27;s What 2 Shares Could Be Worth in 18 Years.</a></li><li style="margin-bottom:5px;"><a href="arsenal-vs-ipswich-live-premier-league-match-stream-latest-team-n-5368.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #5368. Arsenal vs Ipswich LIVE: Premier League match stream, latest team news, lineups, TV, prediction</a></li><li style="margin-bottom:5px;"><a href="brighton-v-man-united-live-nervy-visitors-seek-response-after-nig-5195.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #5195. Brighton v Man United LIVE: Nervy visitors seek response after nightmare start in Premier League</a></li><li style="margin-bottom:5px;"><a href="latest-update-a-simple-compound-reveals-a-hidden-one-dimensional--5760.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #5760. Latest Update: A Simple Compound Reveals a Hidden One-Dimensional Quantum World</a></li></ul>
+    </div>
+    
+        <footer style="margin-top:28px; padding-top:16px; border-top:1px solid var(--border); font-size:13px; color:var(--text-muted); display:flex; flex-wrap:wrap; gap:14px; justify-content:space-between;">
+            <span>&copy; Global News Desk</span>
+            <span style="display:flex; gap:14px; flex-wrap:wrap;">
+                <a href="../index.html" style="color:var(--primary); text-decoration:none;">Home</a>
+                <a href="../about.html" style="color:var(--primary); text-decoration:none;">About</a>
+                <a href="../editorial-policy.html" style="color:var(--primary); text-decoration:none;">Editorial Policy</a>
+                <a href="../sitemap.html" style="color:var(--primary); text-decoration:none;">Sitemap</a>
+                <a href="../feed.xml" style="color:var(--primary); text-decoration:none;">RSS</a>
+            </span>
+        </footer>
+    </div>
+    <script>
+        (function() {
+            const saved = localStorage.getItem('themeMode');
+            if (saved === 'dark' || saved === 'oled' || (!saved && new Date().getHours() >= 18)) {
+                document.body.classList.add('dark-mode');
+            }
+            const btn = document.querySelector('.top-nav .ctrl-btn');
+            if (btn) {
+                btn.onclick = function() {
+                    document.body.classList.toggle('dark-mode');
+                    localStorage.setItem('themeMode', document.body.classList.contains('dark-mode') ? 'dark' : 'light');
+                };
+            }
+        })();
+    </script>
+</body>
+</html>

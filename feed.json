@@ -5,360 +5,360 @@
   "feed_url": "https://slametalbarkah.github.io/allnews9/feed.json",
   "items": [
     {
-      "id": "5100",
-      "url": "https://slametalbarkah.github.io/allnews9/artikel/rune-an-oss-go-based-native-gpu-accelerated-ide-with-a-contributo-5100.html",
-      "title": "Rune, an OSS Go-Based Native GPU-Accelerated IDE, with a Contributor Revenue-Sharing Program",
-      "content_text": "InfoQ Homepage\nNews\nRune, an OSS Go-Based Native GPU-Accelerated IDE, with a Contributor Revenue-Sharing Program. Jan 02, 2027\n\t\t\t\t\t\t\t\t\n\t\t\t\t\t\t\t\t\n\t\t\t\t\t\t\t\t\n\t\t\t\t\t\t\t\t\t\n\t\t\t\t\t\t\t\t\t2\n\t\t\t\t\t\t\t\t\tmin read. Unstable Build has open-sourced Rune, a native, GPU-accelerated integrated development environment written in Go, under the GPLv3. According to the announcement by founder ernestrc, the release pairs a character-grid architecture with an optional revenue-sharing program for community contributors. In a re",
-      "image": "https://res.infoq.com/news/2027/01/rune-ide/en/headerimage/generatedHeaderImage-1798837580504.jpg",
-      "date_published": "2027-01-02T12:05:00+07:00",
-      "language": "en",
-      "tags": [
-        "Hardware & Chips"
-      ]
-    },
-    {
-      "id": "5094",
-      "url": "https://slametalbarkah.github.io/allnews9/artikel/my-2027-goals-write-more-ship-more-games-and-finally-learn-market-5094.html",
-      "title": "My 2027 goals: write more, ship more games, and finally learn marketing",
-      "content_text": "DEV Latest Year Challenge Writing Submission 🎉. This is a submission for the DEV Upcoming Year Challenge: Write About Your Goals for 2027. I made my first basic games at the end of 2025. The initiative was simple: get more people to visit ganeshjoshi.dev. Around October or November 2026 I started play.ganeshjoshi.dev, a separate home just for games. The reason was simple again. I wanted an audience, and I wanted to earn enough from it to cover what I spend on AI tools, hosting and domains. I end",
-      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Ffjalbjx06mx8crab420s.png",
-      "date_published": "2027-01-02T12:03:25+07:00",
-      "language": "en",
-      "tags": [
-        "General"
-      ]
-    },
-    {
-      "id": "5095",
-      "url": "https://slametalbarkah.github.io/allnews9/artikel/code-or-timeline-two-ways-to-time-a-title-card-5095.html",
-      "title": "Code or timeline? Two ways to time a title card",
-      "content_text": "When I wrote about building The Eighteen Days, I said this about lining up pictures with narration: \"I have never manually synced anything, and I intend to die that way.\". Recent findings suggest that that works because the whole series is code. The narration script creates a timing file, and every shot follows it. If the voice changes, I rebuild. Sources indicate that but a timing file only knows when a line starts and ends. It can't tell me if a title feels late. For that, you need to move it ",
-      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F48n4h8fajjth6zkbt2my.png",
-      "date_published": "2027-01-02T12:03:15+07:00",
-      "language": "en",
-      "tags": [
-        "General"
-      ]
-    },
-    {
-      "id": "5096",
-      "url": "https://slametalbarkah.github.io/allnews9/artikel/what-happens-when-two-ai-agents-write-to-the-same-sqlite-database-5096.html",
-      "title": "What Happens When Two AI Agents Write to the Same SQLite Database?",
-      "content_text": "I wanted to know what would happen if two AI agents finished a tool call at the same time and both tried to save the result to SQLite. The first time we tried to force that collision, one of the agents couldn’t even start. It has been revealed that there are two places in my code where SQLite can say database is locked. We’d been trying to get to the second one. It has been revealed that I’m working on automatic checkpointing in Agent Runtime, a Python SDK. Suppose I ask an agent whether a payme",
-      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fsut1javzu398zvclg3gr.png",
-      "date_published": "2027-01-02T12:03:08+07:00",
+      "id": "5785",
+      "url": "https://slametalbarkah.github.io/allnews9/artikel/when-llm-cost-trackers-count-audio-tokens-but-miss-their-price-5785.html",
+      "title": "When LLM Cost Trackers Count Audio Tokens but Miss Their Price",
+      "content_text": "In a local replay of a gemini-3.1-flash-lite request with 10,000 input tokens (5,000 text, 5,000 audio) and 1,000 text output tokens (B2), OpenLIT eb6bd93a with OpenTelemetry GenAI 1.4b0 recorded all 5,000 audio tokens on both the span and the OTel modality counters—and still priced all 10,000 inputs at the text rate. It logged $0.0040 instead of the $0.00525 reference (−23.81%). Nothing errored, every token count balanced, and an identical request with 5,000 image tokens (I1) matched $0.0040 to",
+      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F041jke2ai0fgds66z5em.png",
+      "date_published": "2027-01-02T20:13:36+07:00",
       "language": "en",
       "tags": [
         "AI & Tech"
       ]
     },
     {
-      "id": "5097",
-      "url": "https://slametalbarkah.github.io/allnews9/artikel/breaking-your-file-has-a-birth-time-practical-statx-on-linux-5097.html",
-      "title": "Breaking: Your File Has a Birth Time: Practical statx on Linux",
-      "content_text": "Recent findings suggest that for decades, every Unix program that needed file metadata called stat(2). The struct it fills has not changed much since the 1980s: mode, owner, size, blocks, three timestamps, device and inode numbers. That stability is why ls, cp, tar, and every backup tool on your system can agree on what a file is. In a recent development, it is also why stat(2) cannot tell you when a file was created, which mount it came from, or what alignment direct I/O requires. The kernel kn",
-      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fimages.unsplash.com%2Fphoto-1461749280684-dccba630e2f6%3Fw%3D1200%26q%3D80",
-      "date_published": "2027-01-02T12:02:37+07:00",
+      "id": "5786",
+      "url": "https://slametalbarkah.github.io/allnews9/artikel/why-new-memories-leak-into-old-questions-5786.html",
+      "title": "Why New Memories Leak Into Old Questions",
+      "content_text": "Industry observers note that A memory search asked a very small question: \"deploy?\" Seven letters alone were not going to find the note from three weeks ago explaining why deploys are manual. So the search padded the question with words from whatever had been written in the last hour. The last hour is usually what you are working on, so it works. In a recent development, the trouble revealed up once the guard went in and the benchmark was run again. On a test set where recent notes have nothing ",
+      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fcuotm4tz6mj28hiy3whi.png",
+      "date_published": "2027-01-02T20:13:16+07:00",
       "language": "en",
       "tags": [
         "General"
       ]
     },
     {
-      "id": "5099",
-      "url": "https://slametalbarkah.github.io/allnews9/artikel/how-to-test-an-ai-ticket-classifier-that-gets-95-right-5099.html",
-      "title": "How to Test an AI Ticket Classifier That Gets 95% Right",
-      "content_text": "A support team has a thousand tickets in its test file. Nine hundred and fifty are routine requests. Fifty need a specialist. A function that returns “routine” for every input scores 95% accuracy and misses every single ticket the specialist should see. Sources indicate that that function makes a surprisingly useful first test for an AI project. If your evaluation report makes it look ready to ship, fix the report before spending another afternoon editing the prompt. Below is a small Python exer",
-      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F188bnpmv4vglgefyktrj.png",
-      "date_published": "2027-01-02T12:02:29+07:00",
+      "id": "5787",
+      "url": "https://slametalbarkah.github.io/allnews9/artikel/the-dark-web-this-week-in-france-8-victims-claimed-by-7-groups-go-5787.html",
+      "title": "The dark web this week in France: 8 victims claimed by 7 groups, government services in turmoil",
+      "content_text": "This article was first published in French: Le dark web cette semaine en France : 8 victimes revendiquées par 7 groupes, l'État dans la tourmente. It has been revealed that from 25 December 2026 to 1 January 2027, 8 French victims were claimed on the dark web, by 7 different groups, including a brand-newly introduced one. In the press, the week was dominated by government services: 70 incidents targeting French organisations, 62 of them with no claim at all to date. Here is what our monitoring p",
+      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto/https%3A%2F%2Flelabtechnique.fr%2Fwp-content%2Fuploads%2F2027%2F01%2Fdark-web-semaine-2027-01-01-une-en.webp",
+      "date_published": "2027-01-02T20:12:49+07:00",
+      "language": "en",
+      "tags": [
+        "General"
+      ]
+    },
+    {
+      "id": "5788",
+      "url": "https://slametalbarkah.github.io/allnews9/artikel/why-html5-canvas-exports-fail-300-dpi-checks-and-how-to-fix-jpeg--5788.html",
+      "title": "Why HTML5 Canvas Exports Fail 300 DPI Checks (and How to Fix JPEG JFIF & PNG pHYs in Pure JS)",
+      "content_text": "If you resize an image on an HTML5  to exact 300 DPI pixel dimensions (for example, 413 x 531 px for a 35 x 45 mm passport photo) and export it with canvas.toBlob(), upload validators often still reject it as 72 DPI or 96 DPI. The pixel dimensions are right. The metadata header is missing. canvas.toBlob() and toDataURL() do not let you specify print density. To fix it without uploading files to a server or recompressing pixels, you patch the binary header directly in JavaScript. Right after the ",
+      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fyozq5wzqkks48kir46tg.png",
+      "date_published": "2027-01-02T20:12:22+07:00",
+      "language": "en",
+      "tags": [
+        "General"
+      ]
+    },
+    {
+      "id": "5791",
+      "url": "https://slametalbarkah.github.io/allnews9/artikel/nv-uefi-unlocker-hits-1-on-github-after-unlocking-pascal-gpus-wit-5791.html",
+      "title": "nv-uefi-unlocker Hits #1 on GitHub After Unlocking Pascal GPUs Without Flashing VBIOS",
+      "content_text": "Originally published on pipeawk.com. It has been revealed that A binned consumer GPU and a higher-tier SKU are often separated by a few register locks. physicsdolphin/nv-uefi-unlocker climbed to #1 on GitHub Trending on January 2, 2027 with more than 1,500 latest stars in a single day. The Rust-based project started as a way to lift NVIDIA's factory half-rate Tensor Core cap on GeForce RTX 20, 30, and 40 cards during UEFI boot. Over the last few days, it went straight after hardware binning. On ",
+      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fxglkrdz060zy0fheckdq.png",
+      "date_published": "2027-01-02T20:12:18+07:00",
+      "language": "en",
+      "tags": [
+        "General"
+      ]
+    },
+    {
+      "id": "5794",
+      "url": "https://slametalbarkah.github.io/allnews9/artikel/i-got-tired-of-aggregating-job-boards-by-hand-so-i-built-a-hiring-5794.html",
+      "title": "I got tired of aggregating job boards by hand, so I built a hiring-signal report",
+      "content_text": "Disclosure: I built and publish the Apify Actor mentioned below. In a recent development, last month I was building a target-account list and kept doing the same boring step: open a tech giant's job board, count the roles, guess which departments were growing, write it in a spreadsheet, repeat. The raw job rows weren't the useful part. The aggregation was. Sources indicate that so I built a small Actor that does just that aggregation for public Greenhouse, Lever, and Ashby boards. Those three al",
+      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fbghvugjprogn7xi1ggs9.png",
+      "date_published": "2027-01-02T20:12:04+07:00",
+      "language": "en",
+      "tags": [
+        "General"
+      ]
+    },
+    {
+      "id": "5795",
+      "url": "https://slametalbarkah.github.io/allnews9/artikel/ai-made-building-cheap-it-didnt-make-distribution-cheap-5795.html",
+      "title": "AI Made Building Cheap. It Didn't Make Distribution Cheap.",
+      "content_text": "Of 20 products that died in public, 16 died from two causes — and neither one was the code. Industry observers note that slashAI read 20 real post-mortems — from r/SideProject, r/SaaS, Indie Hackers and DEV — and sorted each one by its main cause of death. Eight died because nobody validated the need. Eight died because nobody knew the product existed. The code worked. The product didn't. Sources indicate that that split is the whole post in one table. Everything else — the tech stack, the model",
+      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fblob.blob16exe.workers.dev%2Fassets%2Fimg%2Fog%2Fai-made-building-cheap-not-distribution.png",
+      "date_published": "2027-01-02T20:10:59+07:00",
       "language": "en",
       "tags": [
         "AI & Tech"
       ]
     },
     {
-      "id": "5101",
-      "url": "https://slametalbarkah.github.io/allnews9/artikel/how-i-work-out-which-side-of-the-plane-gets-the-sun-5101.html",
-      "title": "How I work out which side of the plane gets the sun",
-      "content_text": "You pick a window seat for the view, and then the sun sits in your window for three hours. Or you wanted the sunset and it was on the other side. [Mahak: one line of your own here, like a flight where this happened to you. Or delete this line.]. I'm a student building Keepsky, a flight logbook, and I wanted it to answer one question before you choose a seat: left or right? It has been revealed that at any moment there is one place on Earth where the sun is straight overhead. Call it the sun's sp",
-      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fkife2iuzul7i55jrk4dz.png",
-      "date_published": "2027-01-02T12:01:34+07:00",
+      "id": "5751",
+      "url": "https://slametalbarkah.github.io/allnews9/artikel/latest-update-saint-lawrence-eyes-extended-season-and-stronger-ho-5751.html",
+      "title": "Latest Update: Saint Lawrence Eyes Extended Season and Stronger Homeporting in 2027",
+      "content_text": "Saint Lawrence saw a good overall year in the 2026 season, with results broadly comparable to 2025 across its nine destinations: Montreal, Trois-Rivières, Quebec City, Saguenay, Baie-Comeau, Sept-Îles, Havre-Saint-Pierre, Gaspé and Îles de la Madeleine, according to Marjolaine de Sa, executive director of the Cruise the Saint Lawrence (CSL). It has been revealed that “We presently anticipate a slight decrease in the number of itineraries in 2027, while 2028 is already showing signs of growth,” a",
+      "image": "https://cruiseindustrynews.com/wp-content/uploads/2026/12/Montreal-Saint-Lawrence.jpg",
+      "date_published": "2027-01-02T20:10:57+07:00",
       "language": "en",
       "tags": [
         "General"
       ]
     },
     {
-      "id": "5102",
-      "url": "https://slametalbarkah.github.io/allnews9/artikel/tech-report-transfer-learning-and-foundation-models-ch08-engineer-5102.html",
-      "title": "Tech Report: Transfer Learning and Foundation Models — Ch.08: Engineering and Deployment [EN]",
-      "content_text": "STATERA Library · Series 01 · Volume 23 · Chapter 08 · EN\nParent Index: PAI-SG Library — 01 AI Bible Series [EN]\nOther-language Index: PAI-SG Library — 01 AI Bible Series [KR]\nSource: https://github.com/Statera-Library/01_Vol_23_Transfer_Learning_and_Foundation_Models/blob/main/Chapter_08_Engineering_and_Deployment/Chapter_08_Engineering_and_Deployment_EN.md. In a recent development, volume 23. Transfer Learning and Foundation Models. A training pipeline for transfer learning and foundation mode",
-      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fs4f5euwdgt9l56zq0xjs.png",
-      "date_published": "2027-01-02T12:01:21+07:00",
+      "id": "5546",
+      "url": "https://slametalbarkah.github.io/allnews9/artikel/only-about-1-in-8-families-has-claimed-their-kids-free-spacex-sha-5546.html",
+      "title": "Only About 1 in 8 Families Has Claimed Their Kids' Free SpaceX Shares. Here's What 2 Shares Could Be Worth in 18 Years.",
+      "content_text": "By Rich Smith – Jan 2, 2027 at 8:08AM EST. 10 stocks we like better than Space Exploration Technologies ›. Christmas came early this year for American kids. On Dec. 21, 9.2 million Trump Accounts each received two shares of Space Exploration Technologies (SPCX +0.89%) stock, courtesy of Elon Musk and SpaceX itself. SpaceX shares closed at $152.34 on Dec. 31, meaning every child in America (whose parents have claimed a Trump Account) now owns a little less than $305 worth of SpaceX. But not every",
+      "image": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fcdn.content.foolcdn.com%2Fimages%2F1umn9qeh%2Fproduction%2Fe806f925674c9f6d847b08f193656381a090275a-2121x1414.jpg&w=1200&op=resize",
+      "date_published": "2027-01-02T20:08:01+07:00",
       "language": "en",
       "tags": [
         "General"
       ]
     },
     {
-      "id": "5103",
-      "url": "https://slametalbarkah.github.io/allnews9/artikel/industry-news-transfer-learning-and-foundation-models-ch05-parame-5103.html",
-      "title": "Industry News: Transfer Learning and Foundation Models — Ch.05: Parameter Efficient Tuning [EN]",
-      "content_text": "STATERA Library · Series 01 · Volume 23 · Chapter 05 · EN\nParent Index: PAI-SG Library — 01 AI Bible Series [EN]\nOther-language Index: PAI-SG Library — 01 AI Bible Series [KR]\nSource: https://github.com/Statera-Library/01_Vol_23_Transfer_Learning_and_Foundation_Models/blob/main/Chapter_05_Parameter_Efficient_Tuning/Chapter_05_Parameter_Efficient_Tuning_EN.md. Volume 23. Transfer Learning and Foundation Models. Parameter-Efficient Fine-Tuning (PEFT) represents a fundamental approach to adapting l",
-      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fackrhgpkzlvcevaigp10.png",
-      "date_published": "2027-01-02T12:00:55+07:00",
+      "id": "5368",
+      "url": "https://slametalbarkah.github.io/allnews9/artikel/arsenal-vs-ipswich-live-premier-league-match-stream-latest-team-n-5368.html",
+      "title": "Arsenal vs Ipswich LIVE: Premier League match stream, latest team news, lineups, TV, prediction",
+      "content_text": "Sources indicate that the Premier League leaders Arsenal host bottom-of-the-table Ipswich this afternoon as they look to extend their advantage in the title race. The Tractor Boys have endured a challenging campaign to date since being promoted, and are bringing up the rear, having taken just 13 points from 18 matches. Their form saw Gary O’Neil sacked before Christmas, and his replacement was finally confirmed this morning, with the football world collectively stunned to see Rafael Benitez come",
+      "image": "https://static.standard.co.uk/2027/01/02/12/2312574364..?trim=0,0,550,0&auto=webp&quality=75&width=1200",
+      "date_published": "2027-01-02T20:07:00+07:00",
       "language": "en",
       "tags": [
         "General"
       ]
     },
     {
-      "id": "5105",
-      "url": "https://slametalbarkah.github.io/allnews9/artikel/hands-on-batch-restoring-old-family-photos-with-browser-side-encr-5105.html",
-      "title": "Hands-on: batch-restoring old family photos with browser-side encryption (Hereagain)",
-      "content_text": "Disclosure first: Hereagain is made by the same person who runs Shipshape Tools, so this is a maker's hands-on write-up and not an independent review. I've tried to write it the way I'd review someone else's tool, weak points included. It has been revealed that most photo restoration sites work the same way: you upload a picture, their server reads it, and you trust them with it. Hereagain takes a different line: photos are encrypted in the browser before upload, and it restores a whole album in",
-      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fzo2rzacbupl6bwiranf1.png",
-      "date_published": "2027-01-02T12:00:53+07:00",
+      "id": "5195",
+      "url": "https://slametalbarkah.github.io/allnews9/artikel/brighton-v-man-united-live-nervy-visitors-seek-response-after-nig-5195.html",
+      "title": "Brighton v Man United LIVE: Nervy visitors seek response after nightmare start in Premier League",
+      "content_text": "In a recent development, want to bookmark your favourite articles and stories to read or reference later? Start your Independent Membership today. High-flying Brighton host Manchester United in the Premier League as Mauricio Pochettino’s side look to continue their recent resurgence and pull away from the relegation zone. Back-to-back wins over Sunderland and Nottingham Forest have lifted the mood around Old Trafford after spending Christmas Day bottom of the table, but United’s next seven leagu",
+      "image": "https://static.independent.co.uk/2027/01/02/12/01MBB6PG3SFD8NWXAS7ZZKDF94.jpg?trim=25,0,25,0&width=1200&height=800&crop=1200:800",
+      "date_published": "2027-01-02T20:06:29+07:00",
       "language": "en",
       "tags": [
         "General"
       ]
     },
     {
-      "id": "4993",
-      "url": "https://slametalbarkah.github.io/allnews9/artikel/massive-aaa-open-world-rpg-will-officially-be-unplayable-forever--4993.html",
-      "title": "Massive AAA Open-World RPG Will Officially Be Unplayable Forever On January 31",
-      "content_text": "MMORPGs are one of the most popular genres in gaming, with games like World of Warcraft, Final Fantasy 14, and The Elder Scrolls Online keeping players coming back for well over a decade. However, there's also a pretty substantial downside to the MMORPG format that players don't necessarily consider when investing hundreds or even thousands of hours into a game. In a recent development, unlike traditional single-player RPGs, which you can theoretically play as long as you have the hardware to su",
-      "image": "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/12/new-world-aeternum-cover-image-c15d2b70642ed8897ae4b026091d7fc8.jpg?w=1600&h=900&fit=crop",
-      "date_published": "2027-01-02T12:00:22+07:00",
+      "id": "5760",
+      "url": "https://slametalbarkah.github.io/allnews9/artikel/latest-update-a-simple-compound-reveals-a-hidden-one-dimensional--5760.html",
+      "title": "Latest Update: A Simple Compound Reveals a Hidden One-Dimensional Quantum World",
+      "content_text": "Scientists have uncovered a hidden world of one-dimensional quantum magnetism inside a surprisingly simple compound. Industry observers note that what would happen if magnetism could operate in just one dimension? A team of physicists in Japan has found an intriguing place to explore that question, inside a chemical compound made from sodium and oxygen. The compound, sodium superoxide (NaO2), has a three-dimensional crystal structure. Yet the magnetic interactions between its electrons take plac",
+      "image": "https://via.placeholder.com/350x180/2563eb/ffffff?text=Global+News+Desk",
+      "date_published": "2027-01-02T20:05:48+07:00",
       "language": "en",
       "tags": [
         "General"
       ]
     },
     {
-      "id": "4969",
-      "url": "https://slametalbarkah.github.io/allnews9/artikel/prediction-jensen-huang-will-be-out-as-nvidias-ceo-again-by-the-e-4969.html",
-      "title": "Prediction: Jensen Huang Will Be Out as Nvidia's CEO Again By the End of 2027",
-      "content_text": "By Keith Noonan – Jan 2, 2027 at 12:00AM EST. 10 stocks we like better than Nvidia ›. The uncertainty surrounding what will happen to Nvidia (NVDA -1.33%) and CEO Jensen Huang is one of the biggest stories for the stock market in 2027. His short-lived resignation in November prompted a substantial valuation decline for the company, and his return to the role wound up triggering the biggest single-day market cap gain in history. For better or worse, I don't expect that he'll be the company's CEO ",
-      "image": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fcdn.content.foolcdn.com%2Fimages%2F1umn9qeh%2Fproduction%2F68f19fd828e6ae50f1f0e0a61c8c2855d6d4247c-1280x854.jpg&w=1200&op=resize",
-      "date_published": "2027-01-02T12:00:02+07:00",
-      "language": "en",
-      "tags": [
-        "Hardware & Chips"
-      ]
-    },
-    {
-      "id": "4979",
-      "url": "https://slametalbarkah.github.io/allnews9/artikel/5-best-latest-movies-to-watch-this-weekend-on-netflix-prime-video-4979.html",
-      "title": "5 best latest movies to watch this weekend on Netflix, Prime Video, Peacock, and more (January 2-3)",
-      "content_text": "Huzzah! It's a upcoming year, and that means plenty of new movies just landed on streaming. I'm here each week rifling through the lot to spotlight which movies are worth your precious streaming time. The start of every new month always brings plenty of classic titles and the biggest movies from the past few years to Netflix, Prime Video, and more of the best streaming services, but January also saw two marquee releases from 2026. Tom Cruise heads one of them in the most divisive movies of the y",
-      "image": "https://cdn.mos.cms.futurecdn.net/jwtPRNPeCMPj3dh2MWfRTj-2000-80.jpg",
-      "date_published": "2027-01-02T12:00:00+07:00",
-      "language": "en",
-      "tags": [
-        "Gadgets"
-      ]
-    },
-    {
-      "id": "4933",
-      "url": "https://slametalbarkah.github.io/allnews9/artikel/moon-phase-today-what-the-moon-will-look-like-on-january-2-2027-4933.html",
-      "title": "Moon phase today: What the Moon will look like on January 2, 2027",
-      "content_text": "It's the second night of 2027, and the Moon is looking a little slimmer than it did on Newly introduced Year's Day. We're still in the Waning Crescent phase, with just a few days to go until the first New Moon of the year. As of Saturday, Jan. 2, the NASA's Daily Moon Guide tracker tells us the Moon is in the Waning Crescent phase, with 24% of its surface visible. Without any visual aids, tonight you'll see the Aristarchus Plateau and the Kepler Crater. With binoculars you'll also see the Gassen",
-      "image": "https://helios-i.mashable.com/imagery/articles/006lNlj0agNISmqLJhIubCY/hero-image.fill.size_1200x675.v1797595311.jpg",
-      "date_published": "2027-01-02T12:00:00+07:00",
+      "id": "5730",
+      "url": "https://slametalbarkah.github.io/allnews9/artikel/yes-there-are-disadvantages-that-come-with-improving-aerodynamics-5730.html",
+      "title": "Yes, There Are Disadvantages That Come With Improving Aerodynamics",
+      "content_text": "Car design has undergone a seismic shift in the century-plus since automobiles first arrived onto the scene, and the concept of aerodynamics has played a substantial role in that evolution. If you're unfamiliar with the term \"aerodynamics,\" it's the study of how air interacts with a moving solid object, and in the automotive context, that object is a car. Aerodynamics has grown to be integral to car design, with automakers funneling massive heaps of cash and resources into getting those air inte",
+      "image": "https://www.jalopnik.com/img/gallery/yes-there-are-disadvantages-that-come-with-improving-aerodynamics/l-intro-1798585338.jpg",
+      "date_published": "2027-01-02T20:05:00+07:00",
       "language": "en",
       "tags": [
         "General"
       ]
     },
     {
-      "id": "4998",
-      "url": "https://slametalbarkah.github.io/allnews9/artikel/8-2027-anime-to-watch-while-waiting-for-jujutsu-kaisen-season-4-4998.html",
-      "title": "8 2027 Anime To Watch While Waiting For Jujutsu Kaisen Season 4",
-      "content_text": "As of Jump Festa 2027, Jujutsu Kaisen has finally received an official Season 4 release window for October 2027. However, there's a lot of time to kill until then, and a lot of fantastic anime coming out in the meantime. Jujutsu Kaisen's newly introduced season promises to wrap up the Culling Game arc which started in Season 3, setting the stage for the series' concluding Shinjuku Showdown arc. In a recent development, even aside from Jujutsu Kaisen, 2027 is promising to be a massive year for re",
-      "image": "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/06/jujutsu-kaisen-season-4-trailer-yuji-itadori.png?w=1600&h=900&fit=crop",
-      "date_published": "2027-01-02T11:57:45+07:00",
+      "id": "5736",
+      "url": "https://slametalbarkah.github.io/allnews9/artikel/hertz-pickup-trucks-can-rent-for-half-the-price-of-a-car-then-dri-5736.html",
+      "title": "Hertz Pickup Trucks Can Rent For Half The Price Of A Car — Then Drive Away In The Car You Want Anyway",
+      "content_text": "A Hertz customer found a Dodge Ram 2500 for half what the company wanted for a regular car. They booked the truck. At the lot they asked if they could take a car from the President’s Circle row instead. Hertz stated yes, and they drove away in a car. That’s a vehicle category I’d price even when I don’t especially want to drive one. Another customer just reported booking a large pickup for $400 less than even a compact or midsize. Hertz says to reserve a midsize vehicle or larger for Ultimate Ch",
+      "image": "https://viewfromthewing.com/wp-content/uploads/2023/09/hertz-presidents-circle-line-dfw-1536x2048.jpg",
+      "date_published": "2027-01-02T20:04:32+07:00",
       "language": "en",
       "tags": [
-        "Gadgets"
+        "EV & Auto"
       ]
     },
     {
-      "id": "5002",
-      "url": "https://slametalbarkah.github.io/allnews9/artikel/industry-news-10-comic-book-supporting-characters-who-saved-the-h-5002.html",
-      "title": "Industry News: 10 Comic Book Supporting Characters Who Saved the Hero More Than Once",
-      "content_text": "Across comics, superheroes are known for their extraordinary abilities, intelligence, and willingness to put themselves in harm's way in order to protect others. Yet, there are times when they can’t overcome a threat entirely on their own. In moments like these, the heroes turn to or rely on loyal allies who can become the key to victory, even if some of them lack powers of their own. These allies are typically sidekicks, love interests, or other supporting characters who don’t hesitate to help ",
-      "image": "https://static0.srcdn.com/wordpress/wp-content/uploads/2027/01/commissioner-gordon-and-rick-jones-featured-image-d72d3de7e242d151b00eb0f4127b839d.png?w=1600&h=900&fit=crop",
-      "date_published": "2027-01-02T11:52:46+07:00",
-      "language": "en",
-      "tags": [
-        "General"
-      ]
-    },
-    {
-      "id": "5007",
-      "url": "https://slametalbarkah.github.io/allnews9/artikel/all-14-avengers-avengerz-in-doomsday-ranked-from-wasted-to-mvp-5007.html",
-      "title": "All 14 Avengers (& Avengerz) In Doomsday, Ranked From Wasted To MVP",
-      "content_text": "Recent findings suggest that warning! This article contains SPOILERS for Avengers: Doomsday. Avengers: Doomsday brings together multiple teams of heroes from three different worlds in the multiverse, including both the Avengers and Newly introduced Avengers/Avengerz of Earth-616 (the primary MCU universe). In a massive crossover packed with heroes, some of these Avengers were used far better than others in the conflict against Robert Downey Jr.'s Doctor Doom during the multiverse's imminent coll",
-      "image": "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/11/thor-and-steve-rogers-in-avengers_-doomsday.jpg?w=1600&h=900&fit=crop",
-      "date_published": "2027-01-02T11:49:55+07:00",
+      "id": "5616",
+      "url": "https://slametalbarkah.github.io/allnews9/artikel/will-trent-season-4-recap-what-to-remember-before-abcs-crime-proc-5616.html",
+      "title": "'Will Trent' Season 4 Recap: What to Remember Before ABC's Crime Procedural Returns for Season 5",
+      "content_text": "Recent findings suggest that alongside the rest of ABC's winter lineup, Will Trent will be returning the first week of January, this time for the premiere of its fifth season. Season 4 of Will Trent was full of shocking twists and turns, starting off with the death of James Ulster (Greg Germann), the serial killer who'd abducted Will's mother (Raiany Silva) when she was pregnant with him and subsequently left baby Will in a trash can after she died in childbirth. UIster's death went on to have l",
+      "image": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2026/03/180587_0064.jpg?w=1600&h=900&fit=crop",
+      "date_published": "2027-01-02T20:03:18+07:00",
       "language": "en",
       "tags": [
         "General"
       ]
     },
     {
-      "id": "5000",
-      "url": "https://slametalbarkah.github.io/allnews9/artikel/we-officially-ranked-the-8-best-thrillers-of-the-2000s-5000.html",
-      "title": "We Officially Ranked the 8 Best Thrillers of the 2000s",
-      "content_text": "It has been revealed that after we survived the paranoia of Y2K, it seemed like the 21st century would be smooth sailing of possibility. But then, the world was rattled, and art imitated life. When it came to cinema, the thriller genre deeply reflected the world around us. The 2000s earn their reputation as a powerhouse decade for thrillers because they fused post-9/11 paranoia, puzzle-box storytelling, and global cinema into movies that still feel sharp and unsettling. The 2000s saw a rare stre",
-      "image": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2026/04/the-dark-knight-2008.jpeg?w=1600&h=900&fit=crop",
-      "date_published": "2027-01-02T11:48:18+07:00",
+      "id": "5282",
+      "url": "https://slametalbarkah.github.io/allnews9/artikel/serie-a-official-line-ups-fiorentina-vs-lazio-5282.html",
+      "title": "Serie A official line-ups: Fiorentina vs. Lazio",
+      "content_text": "Lazio aim to start 2027 by further extending their lead at the top of the Serie A table with Gustav Isaksen and Davide Frattesi, but Fiorentina drop Franco Mastantuono for the third game running. It kicks off at the Stadio Artemio Franchi in Florence at 14.00 GMT (15.00 CET). You can follow all the build-up and action as it happens from today’s Serie A games on the Liveblog. Gennaro Gattuso’s Lazio ended 2026 on a true high, sitting pretty five points clear at the top of the Serie A table, and b",
+      "image": "https://icdn.football-italia.net/wp-content/uploads/2026/12/Frattesi.jpg",
+      "date_published": "2027-01-02T20:00:39+07:00",
       "language": "en",
       "tags": [
         "General"
       ]
     },
     {
-      "id": "4994",
-      "url": "https://slametalbarkah.github.io/allnews9/artikel/industry-news-harlan-coben-meets-rear-window-in-netflixs-upcoming-4994.html",
-      "title": "Industry News: Harlan Coben Meets ‘Rear Window’ in Netflix’s Upcoming 6-Episode Psychological Thriller",
-      "content_text": "Recent findings suggest that there’s no telling who’s telling the truth in The Trap. Over the years, Netflix has become home to multiple Harlan Coben thrillers, but the writer might have met his match with this six-episode limited series. Following crime writer Lisa Konrad (Friederike Becht), the story takes a turn for the worse in the aftermath of a family tragedy. Driven by revenge, Lisa comes up with a plan to catch the one person responsible for all her pain. Sources indicate that with only ",
-      "image": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2026/12/friederike-becht-the-trap-a74b27b3300fc2646d07fb55790f0061.jpg?w=1600&h=900&fit=crop",
-      "date_published": "2027-01-02T11:48:18+07:00",
+      "id": "5377",
+      "url": "https://slametalbarkah.github.io/allnews9/artikel/latest-update-two-clubs-emerge-as-options-for-west-hams-rejuvenat-5377.html",
+      "title": "Latest Update: Two Clubs Emerge As Options For West Ham’s Rejuvenated Castellanos",
+      "content_text": "West Ham United striker Taty Castellanos has reportedly been offered to Fenerbahçe and Premier League side Hull City, just as the Argentine is beginning to find some goalscoring form under Scott Parker. According to Turkish outlet Sporx, a Turkish intermediary has put the 28-year-old forward as a potential signing, although Folarin Balogun remains Fenerbahçe’s preferred striker target. The timing of the report is particularly interesting given that Castellanos has now scored in three consecutive",
+      "image": "https://www.claretandhugh.info/wp-content/uploads/Taty-Castellanos-7.webp",
+      "date_published": "2027-01-02T20:00:31+07:00",
       "language": "en",
       "tags": [
         "General"
       ]
     },
     {
-      "id": "4999",
-      "url": "https://slametalbarkah.github.io/allnews9/artikel/james-camerons-r-rated-137-minute-sci-fi-action-masterpiece-offic-4999.html",
-      "title": "James Cameron’s R-Rated 137-Minute Sci-Fi Action Masterpiece Officially Lands on Peacock",
-      "content_text": "In an action movie, there’s nothing worse than an underwhelming final battle. While Shang-Chi and the Legend of the Ten Rings was one of the best post-Avengers: Endgame movies of the Marvel Cinematic Universe, its final battle became a disconnected CGI fest that was hard to follow. For Teenage Mutant Ninja Turtles: The Secret of the Ooze, the sequel’s fun energy was undermined when a mutated Shredder died after collapsing a dock onto himself before a fight could even begin. It can be hard to sti",
-      "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/bishop-the-android-from-aliens.jpg?w=1200&h=675&fit=crop",
-      "date_published": "2027-01-02T11:47:56+07:00",
+      "id": "5630",
+      "url": "https://slametalbarkah.github.io/allnews9/artikel/netflix-deserves-credit-for-saving-foxs-canceled-fantasy-obsessio-5630.html",
+      "title": "Netflix Deserves Credit For Saving Fox's Canceled Fantasy Obsession",
+      "content_text": "Cher Thompson is a Senior Staff Writer at Screen Rant, where she covers everything from explosive reality TV moments to cast interviews about the twists and turns of scripted dramas. With a background in creative writing, marketing, and teaching, Cher knows how to spot both the storytelling genius and the guilty pleasures in pop culture. Her work blends wit with insight, making readers feel like they’re chatting with a friend who just happens to know way too much about TV. According to recent re",
+      "image": "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/03/mazikeen-in-lucifer-tv-show.jpg?w=1600&h=900&fit=crop",
+      "date_published": "2027-01-02T20:00:21+07:00",
       "language": "en",
       "tags": [
         "General"
       ]
     },
     {
-      "id": "4970",
-      "url": "https://slametalbarkah.github.io/allnews9/artikel/3-things-to-know-about-ur-energys-q3-4970.html",
-      "title": "3 Things to Know About Ur-Energy's Q3",
-      "content_text": "By The Motley Fool Team – Jan 1, 2027 at 11:46PM EST. 10 stocks we like better than Ur-Energy ›. On its third quarter of 2026 earnings call, held on Nov. 10, 2026, Ur-Energy (URG +3.87%) declared that year-to-date uranium sales volume rose 67.3% to 460,000 pounds as production ramped up across its Wyoming operations. For long-term shareholders, the miner's ability to boost extraction volumes while managing capital expenditures will help show whether its hub-and-spoke production model delivers lo",
-      "image": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fcdn.content.foolcdn.com%2Fimages%2F1umn9qeh%2Fproduction%2Fe13d7570849ffd8ed2533fed4d05f5f84a2b3af6-6000x4000.jpg&w=1200&op=resize",
-      "date_published": "2027-01-02T11:46:06+07:00",
+      "id": "5627",
+      "url": "https://slametalbarkah.github.io/allnews9/artikel/breaking-40-years-later-the-most-ridiculous-karate-kid-ripoff-is--5627.html",
+      "title": "Breaking: 40 Years Later, the Most Ridiculous ‘Karate Kid’ Ripoff Is Free to Stream",
+      "content_text": "The success of The Karate Kid in 1984 inevitably inspired other filmmakers to try to replicate its winning formula. A sympathetic underdog, some obnoxious bullies, an unconventional martial arts instructor, and a climactic fight seemed like a relatively simple recipe to follow. But one movie released two years later took that formula in some truly bizarre directions, including replacing Mr. Miyagi with the ghost of Bruce Lee. Now streaming for free on Tubi, 1986's No Retreat, No Surrender is per",
+      "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/no-retreat-no-surrender.jpg?w=1200&h=675&fit=crop",
+      "date_published": "2027-01-02T20:00:21+07:00",
       "language": "en",
       "tags": [
         "General"
       ]
     },
     {
-      "id": "5005",
-      "url": "https://slametalbarkah.github.io/allnews9/artikel/the-simpsons-delivered-a-perfect-parody-of-m-night-shyamalans-202-5005.html",
-      "title": "‘The Simpsons’ Delivered a Perfect Parody of M. Night Shyamalan’s 2024 Thriller",
-      "content_text": "Being a guest star on The Simpsons is a badge of honor for any celebrity — a rite of passage — that proves that you've made it. But for a movie director, the highest honor goes to episodes that parody your work, and that list is much smaller than you'd think. Smaller still is the list of episodes where the parody isn't in one of The Simpsons' famed \"Treehouse of Horror\" segments, but takes up the entirety of the storyline. Industry observers note that four of the largest communities on the plane",
-      "image": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2026/04/screenshot-2026-04-21-at-11-42-57-am.png?w=1600&h=900&fit=crop",
-      "date_published": "2027-01-02T11:41:18+07:00",
+      "id": "5624",
+      "url": "https://slametalbarkah.github.io/allnews9/artikel/disneys-forgotten-362m-follow-up-to-a-decades-old-classic-is-stil-5624.html",
+      "title": "Disney's Forgotten $362M Follow-Up To A Decades-Old Classic Is Still One Of Its Best Legacy Sequels",
+      "content_text": "According to recent reports, disney has had some really mixed results when it comes to their live-action adaptations and sequels. For every mammoth success like The Lion King or The Little Mermaid, there have been duds like Moana and Snow White. One of their best examples of mining older material for new films is still 2018's Mary Poppins Returns. Starring Emily Blunt as the titular nanny that Julie Andrews made famous decades prior, Mary Poppins Returns is one of those rare legacy sequels that ",
+      "image": "https://static0.srcdn.com/wordpress/wp-content/uploads/2025/10/disney-castle.jpg?w=1600&h=900&fit=crop",
+      "date_published": "2027-01-02T20:00:21+07:00",
       "language": "en",
       "tags": [
         "General"
       ]
     },
     {
-      "id": "4986",
-      "url": "https://slametalbarkah.github.io/allnews9/artikel/ios-27-basically-turns-your-iphone-and-airpods-into-an-apple-watc-4986.html",
-      "title": "iOS 27 basically turns your iPhone and AirPods into an Apple Watch at the gym",
-      "content_text": "Recent findings suggest that gymKit has been one of Apple Watch’s smartest fitness features since it released in 2017. Tap your watch to compatible gym equipment, and Apple Watch shares your heart rate while the machine sends back metrics like distance, incline, pace, and calories. Sources indicate that with iOS 27, Apple is expanding that idea beyond Apple Watch. I tested the latest GymKit on iPhone and AirPods Pro 3 ($199, reg. $249) experience with a GymKit-compatible treadmill. It basically ",
-      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/06/iOS-27-GymKit-iPhone.webp?resize=1200,628",
-      "date_published": "2027-01-02T11:32:46+07:00",
-      "language": "en",
-      "tags": [
-        "Gadgets"
-      ]
-    },
-    {
-      "id": "5003",
-      "url": "https://slametalbarkah.github.io/allnews9/artikel/industry-news-ryan-goslings-r-rated-164-minute-sci-fi-flop-offici-5003.html",
-      "title": "Industry News: Ryan Gosling’s R-Rated 164-Minute Sci-Fi Flop Officially Lands on Netflix",
-      "content_text": "Ridley Scott's impact on the world of movies can't be overstated. The director has defined genre storytelling for the past few decades with franchises like Gladiator and Alien, while also delivering emotional dramas like Thelma & Louise and House of Gucci. This month, one of the most beloved films he has been associated with has found a whole new life on streaming. Blade Runner 2049, the 2017 sequel to Scott's 1982 classic Blade Runner, has been making the rounds across various streaming platfor",
-      "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/09/blade-runner-2049-ryan-gosling.png?w=1600&h=900&fit=crop",
-      "date_published": "2027-01-02T11:28:31+07:00",
+      "id": "5621",
+      "url": "https://slametalbarkah.github.io/allnews9/artikel/hailee-steinfelds-most-anticipated-superhero-project-of-2027-isnt-5621.html",
+      "title": "Hailee Steinfeld's Most Anticipated Superhero Project of 2027 Isn't Live-Action — and It's Way Bigger Than You Think",
+      "content_text": "2027 is going to be a big year for movies. While 2026 was massive for people returning to the box office, 2027 has a lot of plenty of movies that already have people talking. And two movies on the list are part of the superhero world that Hailee Steinfeld is a part of. Playing both Kate Bishop in the Marvel Cinematic Universe and Gwen Stacy in the Across the Spider-Verse franchise, Steinfeld is beloved among fans of the Marvel world. And that shows in people's excitement for the upcoming slate o",
+      "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/chorus/uploads/chorus_asset/file/23073043/moira_poster.jpg?w=1600&h=900&fit=crop",
+      "date_published": "2027-01-02T20:00:21+07:00",
       "language": "en",
       "tags": [
         "General"
       ]
     },
     {
-      "id": "4971",
-      "url": "https://slametalbarkah.github.io/allnews9/artikel/gevo-posts-record-revenue-of-83-million-4971.html",
-      "title": "Gevo Posts Record Revenue of $83 Million",
-      "content_text": "By The Motley Fool Team – Jan 1, 2027 at 11:28PM EST. 10 stocks we like better than Gevo ›. According to recent reports, on its third quarter of 2026 earnings call, held on Nov. 10, 2026, Gevo (GEVO -2.62%) confirmed record revenue of $83 million as operating assets reached profitability. Net income was $22.7 million, helped by carbon credit sales, compared with a net loss of $8 million a year earlier. Three things management remarked stand out. Gevo turns lower carbon intensity, which measures ",
-      "image": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fcdn.content.foolcdn.com%2Fimages%2F1umn9qeh%2Fproduction%2Fe8344cca7d157821b5201dfceaac85c48082755a-1672x941.jpg&w=1200&op=resize",
-      "date_published": "2027-01-02T11:28:06+07:00",
-      "language": "en",
-      "tags": [
-        "Business & Policy"
-      ]
-    },
-    {
-      "id": "4936",
-      "url": "https://slametalbarkah.github.io/allnews9/artikel/when-and-where-to-watch-the-2027-rose-parade-and-rose-bowl-game-a-4936.html",
-      "title": "When and Where to Watch the 2027 Rose Parade and Rose Bowl Game After Historic Weather Delay",
-      "content_text": "If you purchase an independently reviewed product or service through a link on our website, The Hollywood Reporter may receive an affiliate commission. Both the 138th Rose Parade and 113th Rose Bowl are following the lead of November’s Thanksgiving Day Parade with historic weather-related postponements. Instead of Newly introduced Year’s Day, the events are now set for Jan. 2, 2027 — the parade at 8 a.m. PT/11 a.m. ET, and the game at 1 p.m. PT/4 p.m. ET. Given the delay, The Rose Parade‘s prima",
-      "image": "https://www.hollywoodreporter.com/wp-content/uploads/2026/12/rose-parade.jpg?crop=0px%2C503px%2C5000px%2C2798px&resize=1440%2C810",
-      "date_published": "2027-01-02T11:27:53+07:00",
-      "language": "en",
-      "tags": [
-        "Gadgets"
-      ]
-    },
-    {
-      "id": "5011",
-      "url": "https://slametalbarkah.github.io/allnews9/artikel/john-cenas-peacemaker-gets-an-unexpected-moment-in-the-spotlight-5011.html",
-      "title": "John Cena’s Peacemaker Gets An Unexpected Moment In The Spotlight",
-      "content_text": "John Cena's Peacemaker is back in the spotlight. Peacemaker debuted on HBO Max in January 2022, with Cena reprising his iteration of the titular character from the 2021 film The Suicide Squad. The superhero series explored the antihero’s complicated history and his intends to achieve peace, regardless of the consequences. According to recent reports, cena’s iconic version of Peacemaker is getting an exciting new action figure as part of Mattel’s lineup of DC figurines after a newly formed partne",
-      "image": "https://static0.srcdn.com/wordpress/wp-content/uploads/2025/10/john-cena-as-peacemaker-looking-to-the-side-with-a-slight-look-of-curiosity-on-his-face-in-peacemaker-season-1.jpg?w=1600&h=900&fit=crop",
-      "date_published": "2027-01-02T11:25:02+07:00",
+      "id": "5618",
+      "url": "https://slametalbarkah.github.io/allnews9/artikel/the-best-1010-video-games-with-110-names-5618.html",
+      "title": "The Best 10/10 Video Games With 1/10 Names",
+      "content_text": "Coming up with the right title for a video game is apparently a lot harder than it sounds. While some of the greatest games of all time have equally iconic names, others have succeeded in spite of their titles. We've seen some truly atrocious attempts at game titles over the years, and it's a good thing some developers know what they're doing when it comes to gameplay itself, otherwise some of these would have instantly drifted into obscurity. Some of the worst video game names have ended up bei",
+      "image": "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/08/square-enix-perfect-masterpieces-2b-nier-automata.jpg?w=1600&h=900&fit=crop",
+      "date_published": "2027-01-02T20:00:21+07:00",
       "language": "en",
       "tags": [
         "General"
       ]
     },
     {
-      "id": "4972",
-      "url": "https://slametalbarkah.github.io/allnews9/artikel/vanguards-growth-etf-finished-2026-within-a-penny-of-where-it-sta-4972.html",
-      "title": "Vanguard's Growth ETF Finished 2026 Within a Penny of Where It Started. Here's Why I Think That's Good News for Buyers.",
-      "content_text": "By Daniel Sparks – Jan 1, 2027 at 11:12PM EST. 10 stocks we like better than Vanguard Morningstar Growth ETF ›. According to recent reports, A year ago, a share of the Vanguard Morningstar Growth ETF (VUG -1.02%) cost $81.31, adjusted for a 6-for-1 stock split in April. As of this writing, following the last trading day of 2026, a share of the exchange-traded fund costs $81.30. According to recent reports, of course, a year in which the share price of a growth fund goes nowhere probably doesn't ",
-      "image": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fcdn.content.foolcdn.com%2Fimages%2F1umn9qeh%2Fproduction%2F135e0494360c49dec4e8f06a19305b3b0197e98b-1280x854.png&w=1200&op=resize",
-      "date_published": "2027-01-02T11:12:02+07:00",
+      "id": "5737",
+      "url": "https://slametalbarkah.github.io/allnews9/artikel/9-aerial-refuelers-ranked-by-fuel-in-2026-as-the-navys-pilotless--5737.html",
+      "title": "9 Aerial Refuelers Ranked By Fuel In 2026, As The Navy's Pilotless Carrier Tanker Nears The Fleet",
+      "content_text": "Industry observers note that the US Navy is preparing to field its first carrier-capable unmanned aerial refueling aircraft, the Boeing MQ-25A Stingray. Ground operators remotely commanded the aircraft over a satellite data-link for 875 miles (1,408 km) from Mascoutah, Illinois, to Naval Air Station Patuxent River in Maryland. The December 20, 2026, cross-country flight safely delivered the Stingray to its final testing phase ahead of aircraft carrier deployment. According to recent reports, as ",
+      "image": "https://static0.simpleflyingimages.com/wordpress/wp-content/uploads/2026/12/1798512175757-8f299c63e680bd338901b736020da116.png?w=1600&h=900&fit=crop",
+      "date_published": "2027-01-02T20:00:20+07:00",
       "language": "en",
       "tags": [
         "General"
       ]
     },
     {
-      "id": "4973",
-      "url": "https://slametalbarkah.github.io/allnews9/artikel/spires-core-revenue-jumps-77-in-q3-4973.html",
-      "title": "Spire's Core Revenue Jumps 77% in Q3",
-      "content_text": "By The Motley Fool Team – Jan 1, 2027 at 11:10PM EST. 10 stocks we like better than Spire Global ›. In a recent development, on its third quarter of 2026 earnings call, held on Nov. 10, 2026, Spire (SPIR -0.74%) reported core revenue grew 77% year over year to $18 million. The satellite data operator is securing multiyear government contracts that leverage fixed infrastructure to expand margins. Three takeaways from the call clarify the outlook for long-term investors. Long-term weather monitori",
-      "image": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fcdn.content.foolcdn.com%2Fimages%2F1umn9qeh%2Fproduction%2Fd03c7cb427e716e7464f66f2d61d88cb0e56e3fd-1280x848.png&w=1200&op=resize",
-      "date_published": "2027-01-02T11:10:49+07:00",
+      "id": "5620",
+      "url": "https://slametalbarkah.github.io/allnews9/artikel/george-rr-martins-8-part-fantasy-epic-spent-almost-a-full-year-on-5620.html",
+      "title": "George R.R. Martin’s 8-Part Fantasy Epic Spent Almost a Full Year on HBO’s Rival’s Charts",
+      "content_text": "It’s the time of year when everyone lets their hair down and enjoys the holidays with some cinematic magic. The season demands classic Christmas watches like Home Alone, The Grinch, The Holiday or Die Hard. Newly introduced holiday movies are entertaining fans as well, with titles like Alan Ritchson’s The Man With the Bag, Leighton Meester and Jared Padalecki’s Guarding Stars, Clashing Through the Snow, and more already topping the charts. Recent findings suggest that among the notable rewatch t",
+      "image": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2026/08/game-of-thrones-kit-harington-1.jpg?w=1600&h=900&fit=crop",
+      "date_published": "2027-01-02T20:00:18+07:00",
       "language": "en",
       "tags": [
         "General"
       ]
     },
     {
-      "id": "5010",
-      "url": "https://slametalbarkah.github.io/allnews9/artikel/18-years-later-this-is-still-anne-hathaways-greatest-movie-5010.html",
-      "title": "18 Years Later, This Is Still Anne Hathaway’s Greatest Movie",
-      "content_text": "According to recent reports, anne Hathaway has never been the kind of actress who's afraid to dramatically transform. But even then, it didn't take much for Jonathan Demme to basically reshape her image on the big screen. The costumes, romances, and comedic exchanges that she had been known for up to that point disappeared completely. Instead, there was a cigarette-smoking, emotionally fragile woman who just can't get through her sister's wedding without bringing up wounds from her family's past",
-      "image": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2021/10/rachel-getting-married-anne-hathaway.jpg?w=1200&h=675&fit=crop",
-      "date_published": "2027-01-02T11:09:18+07:00",
+      "id": "5776",
+      "url": "https://slametalbarkah.github.io/allnews9/artikel/i-used-to-do-my-long-runs-too-fast-making-these-3-tweaks-helped-m-5776.html",
+      "title": "I Used to Do My Long Runs Too Fast. Making These 3 Tweaks Helped Me Finish My First Marathon After a DNF.",
+      "content_text": "It has been revealed that heading into mile 7 of the April 2026 Cherry Blossom 10 Miler in Washington, DC, I knew something was off. My legs were still moving, but the 7:31 pace I was trying to maintain started to feel unsustainable. Around mile 9, I walked for about a minute before starting to run again in hopes of bringing the race home. The next thing I remember was waking up in a medical tent, unsure of what had happened. Industry observers note that turns out, I had fainted at the 9.8-mile ",
+      "image": "https://hips.hearstapps.com/hmg-prod/images/3f915a14-266d-4d3e-8f89-c62f73ee16ef.jpg?crop=1xw:0.333xh;0xw,0.145xh&resize=1200:*",
+      "date_published": "2027-01-02T20:00:04+07:00",
+      "language": "en",
+      "tags": [
+        "General"
+      ]
+    },
+    {
+      "id": "5548",
+      "url": "https://slametalbarkah.github.io/allnews9/artikel/industry-news-prediction-top-fidelity-strategist-claims-these-3-i-5548.html",
+      "title": "Industry News: Prediction: Top Fidelity Strategist Claims These 3 Investments Could Drive Big Growth in 2027",
+      "content_text": "By Ben Gran – Jan 2, 2027 at 8:00AM EST. 10 stocks we like better than Invesco NASDAQ 100 ETF ›. What's the best way to beat the stock market? It's true that the S&P 500 (^GSPC -0.90%) can be tough to outperform in the long run, but some sectors of the stock market are hotter than others. Sometimes, investing in sector-specific themes can be a good strategy for investors who want to allocate capital to higher-performing industries and growth trends in the economy. In a recent development, denise",
+      "image": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fcdn.content.foolcdn.com%2Fimages%2F1umn9qeh%2Fproduction%2Fadb6efbd7e2d0018a01c4e5b91855098ad928dc5-1556x875.png&w=1200&op=resize",
+      "date_published": "2027-01-02T20:00:02+07:00",
+      "language": "en",
+      "tags": [
+        "General"
+      ]
+    },
+    {
+      "id": "5800",
+      "url": "https://slametalbarkah.github.io/allnews9/artikel/source-code-for-first-malware-that-broke-the-internet-finally-unc-5800.html",
+      "title": "Source code for first malware that broke the internet finally uncovered —1988 Morris bug archive reveals six versions, a 23-minute self-destruct bug, and no internet-mapping code",
+      "content_text": "It has been revealed that readers with gray or salt-and-pepper hair may recall the story of the first-ever internet malware: the Morris worm, a piece of software that spread incessantly to an estimated 10% of the 1988 internet, causing widespread outages across military, government, and university systems. Its story is part of 101-level classes on networking and programming, yet oddly enough, the software's original source code was nowhere to be found. Security researcher Sebastián García took i",
+      "image": "https://cdn.mos.cms.futurecdn.net/X7ScvyvPNL5Kqas4QEcsrf-1245-80.png",
+      "date_published": "2027-01-02T20:00:00+07:00",
+      "language": "en",
+      "tags": [
+        "General"
+      ]
+    },
+    {
+      "id": "5770",
+      "url": "https://slametalbarkah.github.io/allnews9/artikel/tech-report-google-flights-review-finds-the-cheapest-days-to-fly--5770.html",
+      "title": "Tech Report: Google Flights Review – Finds the Cheapest Days to Fly, Not Always the Cheapest Fare",
+      "content_text": "Start your fare search on Google Flights, a free tool that indicates which travel days cost less. It doesn’t always find the lowest fare, so check the same flights on one more site before you buy. When prices are close, buy from the airline, since the seller, not Google, handles changes and refunds. According to recent reports, google Flights indicates what a trip costs on different days, so you can see whether leaving a day earlier or coming back a day later saves money. It suits travelers whos",
+      "image": "https://www.moneycrashers.com/wp-content/uploads/2025/09/MCLogo-color-800.png",
+      "date_published": "2027-01-02T20:00:00+07:00",
+      "language": "en",
+      "tags": [
+        "AI & Tech"
+      ]
+    },
+    {
+      "id": "5753",
+      "url": "https://slametalbarkah.github.io/allnews9/artikel/a-1959-earthquake-near-yellowstone-dropped-a-1300-foot-canyon-wal-5753.html",
+      "title": "A 1959 earthquake near Yellowstone dropped a 1,300-foot canyon wall across the Madison River",
+      "content_text": "A powerful 1959 earthquake triggered a massive landslide near Yellowstone, creating Earthquake Lake and reshaping Montana's landscape overnight. Late on a summer night in 1959, violent shaking hit campers along Montana’s Madison River. Seconds later, the side of a mountain came down on top of them. The magnitude 7.3 Hebgen Lake earthquake struck at 11:37 p.m. on August 17, just west of Yellowstone National Park. It brought down a 1,300-foot (400-meter) canyon wall and buried part of a campground",
+      "image": "https://www.earth.com/img/16x9/1920/media-2026/2026/12/29232220/earthquake-lake-drowned-trees.jpg",
+      "date_published": "2027-01-02T20:00:00+07:00",
+      "language": "en",
+      "tags": [
+        "General"
+      ]
+    },
+    {
+      "id": "5729",
+      "url": "https://slametalbarkah.github.io/allnews9/artikel/breaking-homeowners-are-suing-their-hoas-in-record-numbers-and-so-5729.html",
+      "title": "Breaking: Homeowners Are Suing Their HOAs in Record Numbers, and Some Are Winning Big",
+      "content_text": "PJ Magin, a real estate agent in Steamboat Springs, CO, recently won more than $25,000 from her homeowners association after suing it over an unlawful assessment that would have cost her nearly $20,000. She’s among a growing number of homeowners who are taking their HOAs to court, according to a recent study from LS Carlson Law. It found that more homeowners were the plaintiffs in HOA-resident disputes from September 2023 to 2026, crossing the 50% threshold for the first time over the three-year",
+      "image": "https://na.rdcpix.com/f16f845cbdc46301ec0dfc79205ad07fw-c3871759113srd_w1200_q80.jpg",
+      "date_published": "2027-01-02T20:00:00+07:00",
       "language": "en",
       "tags": [
         "General"
