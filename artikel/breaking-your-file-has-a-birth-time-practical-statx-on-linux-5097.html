@@ -1,0 +1,280 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="content-language" content="en">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Breaking: Your File Has a Birth Time: Practical statx on Linux</title>
+    <meta name="description" content="Recent findings suggest that for decades, every Unix program that needed file metadata called stat(2). The struct it fills has not changed much since the 1">
+    <meta name="keywords" content="file, birth, time, practical, statx, linux">
+    <link rel="canonical" href="https://slametalbarkah.github.io/allnews9/artikel/breaking-your-file-has-a-birth-time-practical-statx-on-linux-5097.html">
+    <meta property="og:locale" content="en_US">
+    <meta property="og:title" content="Breaking: Your File Has a Birth Time: Practical statx on Linux">
+    <meta property="og:description" content="Recent findings suggest that for decades, every Unix program that needed file metadata called stat(2). The struct it fills has not changed much since the 1">
+    <meta property="og:image" content="https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fimages.unsplash.com%2Fphoto-1461749280684-dccba630e2f6%3Fw%3D1200%26q%3D80">
+    <meta property="og:url" content="https://slametalbarkah.github.io/allnews9/artikel/breaking-your-file-has-a-birth-time-practical-statx-on-linux-5097.html">
+    <meta property="og:type" content="article">
+    <meta property="og:updated_time" content="2027-01-02T12:10:32+07:00">
+    <meta name="pubdate" content="2027-01-02T12:02:37+07:00">
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "NewsArticle", "headline": "Breaking: Your File Has a Birth Time: Practical statx on Linux", "image": ["https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fimages.unsplash.com%2Fphoto-1461749280684-dccba630e2f6%3Fw%3D1200%26q%3D80"], "datePublished": "2027-01-02T12:02:37+07:00", "dateModified": "2027-01-02T12:10:32+07:00", "inLanguage": "en", "author": {"@type": "Person", "name": "Global News Desk Editor"}, "publisher": {"@type": "NewsMediaOrganization", "name": "Global News Desk", "logo": {"@type": "ImageObject", "url": "https://slametalbarkah.github.io/allnews9/favicon.ico"}}, "mainEntityOfPage": {"@type": "WebPage", "@id": "https://slametalbarkah.github.io/allnews9/artikel/breaking-your-file-has-a-birth-time-practical-statx-on-linux-5097.html"}}</script>
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://slametalbarkah.github.io/allnews9/"}, {"@type": "ListItem", "position": 2, "name": "General", "item": "https://slametalbarkah.github.io/allnews9/category-general.html"}, {"@type": "ListItem", "position": 3, "name": "Breaking: Your File Has a Birth Time: Practical statx on Linux", "item": "https://slametalbarkah.github.io/allnews9/artikel/breaking-your-file-has-a-birth-time-practical-statx-on-linux-5097.html"}]}</script>
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "What is the main update regarding Breaking: Your File Has a Birth Time: Practical statx on Linux?", "acceptedAnswer": {"@type": "Answer", "text": "Recent findings suggest that for decades, every Unix program that needed file metadata called stat(2). The struct it fills has not changed much since the 1980s: mode, owner, size, blocks, three timestamps, device and inode numbers. That stability is why ls, cp, tar, and every backup tool on your sys"}}, {"@type": "Question", "name": "What are the key details about Breaking: Your File Has a Birth Time: Practical statx on Linux?", "acceptedAnswer": {"@type": "Answer", "text": "In a recent development, it is also why stat(2) cannot tell you when a file was created, which mount it came from, or what alignment direct I/O requires. The kernel knows more than the old struct can carry, and often it knows it without an extra disk read. On a Debian 13 system with GNU coreutils 9."}}]}</script>
+    <meta property="article:section" content="General">
+    <meta property="article:published_time" content="2027-01-02T12:02:37+07:00">
+    <meta property="article:modified_time" content="2027-01-02T12:10:32+07:00">
+    <style>
+        :root {
+            --primary: #2563eb;
+            --bg-color: #f8fafc;
+            --card-bg: #ffffff;
+            --text-main: #1e293b;
+            --text-muted: #64748b;
+            --border: #e2e8f0;
+            --badge-bg: #eff6ff;
+            --badge-text: #1d4ed8;
+        }
+        body.dark-mode {
+            --bg-color: #0f172a;
+            --card-bg: #1e293b;
+            --text-main: #f1f5f9;
+            --text-muted: #94a3b8;
+            --border: #334155;
+            --badge-bg: #1e3a8a;
+            --badge-text: #93c5fd;
+        }
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: var(--bg-color);
+            color: var(--text-main);
+            margin: 0;
+            padding: 20px;
+            line-height: 1.8;
+        }
+        .article-wrapper {
+            max-width: 840px;
+            margin: 0 auto;
+            background: var(--card-bg);
+            padding: 32px;
+            border-radius: 12px;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.06);
+        }
+        .top-nav {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding-bottom: 16px;
+            margin-bottom: 20px;
+            border-bottom: 1px solid var(--border);
+            flex-wrap: wrap;
+            gap: 10px;
+        }
+        .back-link {
+            text-decoration: none;
+            color: var(--primary);
+            font-weight: 700;
+            font-size: 14px;
+        }
+        .cat-badge {
+            background: var(--badge-bg);
+            color: var(--badge-text);
+            font-size: 12px;
+            font-weight: 700;
+            padding: 4px 10px;
+            border-radius: 6px;
+            text-decoration: none;
+        }
+        h1 {
+            font-size: 28px;
+            line-height: 1.35;
+            margin: 10px 0 14px 0;
+        }
+        .meta-line {
+            font-size: 13px;
+            color: var(--text-muted);
+            margin-bottom: 20px;
+        }
+        .ctrl-btn {
+            background: var(--bg-color);
+            color: var(--text-main);
+            border: 1px solid var(--border);
+            padding: 6px 12px;
+            border-radius: 8px;
+            cursor: pointer;
+            font-size: 12px;
+            font-weight: 600;
+        }
+        @media (max-width: 600px) {
+            body { padding: 0; }
+            .article-wrapper { border-radius: 0; padding: 20px; }
+            h1 { font-size: 22px; }
+        }
+    </style>
+    <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+    <link rel="preconnect" href="https://cdnjs.cloudflare.com" crossorigin>
+    <link rel="dns-prefetch" href="https://cdnjs.cloudflare.com">
+    <meta name="referrer" content="strict-origin-when-cross-origin">
+    <meta http-equiv="X-Content-Type-Options" content="nosniff">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Breaking: Your File Has a Birth Time: Practical statx on Linux">
+    <meta name="twitter:description" content="Recent findings suggest that for decades, every Unix program that needed file metadata called stat(2). The struct it fills has not changed much since the 1">
+    <meta name="twitter:image" content="https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fimages.unsplash.com%2Fphoto-1461749280684-dccba630e2f6%3Fw%3D1200%26q%3D80">
+</head>
+<body>
+    <div class="article-wrapper">
+        <div class="top-nav">
+            <a href="../index.html" class="back-link">&larr; Back to Portal Home</a>
+            <div style="display:flex; gap:8px; align-items:center; flex-wrap:wrap;">
+                <a href="../category-general.html" class="cat-badge">General</a>
+                <span class="cat-badge" style="background:#fef3c7; color:#d97706;">⚖️ Neutral</span>
+                <button class="ctrl-btn" onclick="document.body.classList.toggle('dark-mode')">🌙 Dark Mode</button>
+            </div>
+        </div>
+        <h1>Breaking: Your File Has a Birth Time: Practical statx on Linux</h1>
+        <div class="meta-line">🌐 Source: <strong>Dev</strong> &bull; 📅 <time datetime="2027-01-02T12:02:37+07:00">02 Jan 2027, 12:02 (9 mins ago)</time> &bull; ⏱️ 7 min read (1433 words, 📚 Deep Dive, 🟢 Easy)</div>
+        <div style="display:flex; gap:8px; flex-wrap:wrap; margin-bottom:18px;">
+            <a href="https://api.whatsapp.com/send?text=Breaking: Your File Has a Birth Time: Practical statx on Linux%20https://slametalbarkah.github.io/allnews9/artikel/breaking-your-file-has-a-birth-time-practical-statx-on-linux-5097.html" target="_blank" rel="noopener" style="background:#25d366; color:#fff; padding:6px 12px; border-radius:6px; font-size:12px; font-weight:700; text-decoration:none;">💬 WhatsApp</a>
+            <a href="https://twitter.com/intent/tweet?text=Breaking: Your File Has a Birth Time: Practical statx on Linux&url=https://slametalbarkah.github.io/allnews9/artikel/breaking-your-file-has-a-birth-time-practical-statx-on-linux-5097.html" target="_blank" rel="noopener" style="background:#0f172a; color:#fff; padding:6px 12px; border-radius:6px; font-size:12px; font-weight:700; text-decoration:none;">✖ Share on X</a>
+            <button class="ctrl-btn" onclick="navigator.clipboard.writeText(window.location.href).then(() => { this.innerText='✅ Copied!'; setTimeout(() => this.innerText='🔗 Copy Link', 1800); })">🔗 Copy Link</button>
+        </div>
+        
+        <div class="tldr-box" style="background: rgba(37, 99, 235, 0.08); border-left: 4px solid #2563eb; padding: 14px 18px; border-radius: 8px; margin: 18px 0;">
+            <div style="font-weight: 700; margin-bottom: 8px; color: #2563eb; font-size: 14px;">💡 Key Takeaways</div>
+            <ul style="margin: 0; padding-left: 18px; font-size: 14px; line-height: 1.6;"><li style='margin-bottom:6px;'>Recent findings suggest that for decades, every Unix program that needed file metadata called stat(2).</li><li style='margin-bottom:6px;'>In a recent development, it is also why stat(2) cannot tell you when a file was created, which mount it came from, or what alignment direct I/O requires.</li><li style='margin-bottom:6px;'>Sources indicate that the ext4 file has a creation time.</li></ul>
+        </div>
+        
+        
+        <div style="display:flex; flex-wrap:wrap; align-items:center; gap:8px; margin:12px 0 18px 0; padding:10px 14px; border:1px solid var(--border, #e2e8f0); border-radius:8px; font-size:13px;">
+            <strong style="color:var(--text-muted, #64748b);">📑 Quick Jump:</strong>
+            <a href="#sec-start-5097"  style="color:var(--primary, #2563eb); text-decoration:none; font-weight:600;">1. Overview</a>
+            <span style="color:var(--text-muted, #64748b);">•</span>
+            <a href="#sec-mid-5097"  style="color:var(--primary, #2563eb); text-decoration:none; font-weight:600;">2. Key Details</a>
+            <span style="color:var(--text-muted, #64748b);">•</span>
+            <a href="#sec-end-5097"  style="color:var(--primary, #2563eb); text-decoration:none; font-weight:600;">3. Closing Notes</a>
+        </div>
+        
+<div style="text-align:center; margin-bottom:20px;"><img decoding="async" alt="Breaking: Your File Has a Birth Time: Practical statx on Linux" loading="lazy" src="https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fimages.unsplash.com%2Fphoto-1461749280684-dccba630e2f6%3Fw%3D1200%26q%3D80" style="max-width:100%; height:auto; border-radius:8px;"/></div>
+<div style="text-align:center; margin:20px 0;">
+<script type="text/javascript">
+        atOptions = {
+            'key' : 'f9e40eb3b3cd05f1038aac7b36b33ad2',
+            'format' : 'iframe',
+            'height' : 90,
+            'width' : 728,
+            'params' : {}
+        };
+    </script>
+<script src="https://upholdbrilliancerecast.com/f9e40eb3b3cd05f1038aac7b36b33ad2/invoke.js" type="text/javascript"></script>
+</div>
+<div class="article-body" style="line-height: 1.8;">
+<p id="sec-start-5097">Recent findings suggest that for decades, every Unix program that needed file metadata called stat(2). The struct it fills has not changed much since the 1980s: mode, owner, size, blocks, three timestamps, device and inode numbers. That stability is why ls, cp, tar, and every backup tool on your system can agree on what a file is.</p>
+<p>In a recent development, it is also why stat(2) cannot tell you when a file was created, which mount it came from, or what alignment direct I/O requires. The kernel knows more than the old struct can carry, and often it knows it without an extra disk read. On a Debian 13 system with GNU coreutils 9.7:.</p>
+<p>Sources indicate that the ext4 file has a creation time. The procfs file does not. The system call that asks for it is statx(2), added in Linux 4.11 with a glibc wrapper in 2.28. It is not simply "stat with more fields." It is a negotiation: you pass a mask of what you want, and the kernel returns a second mask saying what it actually gave you.</p>
+<p>That single design choice — request mask in, returned mask out — explains most of the surprises in statx() code. Let's walk through the contract, then measure it on real filesystems.</p>
+<p>The man page describes the difference as an extended status query. The practical changes are:.</p>
+<p>It has been revealed that dirfd, path, and flags work like the other *at calls: an absolute path ignores dirfd, a relative path is resolved against dirfd or AT_FDCWD, and AT_SYMLINK_NOFOLLOW asks about the link itself. You need search permission on the path components, but no permission on the file itself. That is the same rule as stat(2).</p>
+<p>Two details are specific to statx:.</p>
+<p>The mask argument is an OR of STATX_* wants: STATX_BASIC_STATS (the classic fields), STATX_BTIME, STATX_MNT_ID, STATX_DIOALIGN, STATX_MNT_ID_UNIQUE, STATX_SUBVOL, STATX_WRITE_ATOMIC, and newer ones. The returned structure starts with stx_mask, using the same bits.</p>
+<p>Industry observers note that the man page states the rule plainly: the returned mask will not necessarily equal the requested mask. The kernel can return fields you did not ask for when they are already available at no cost, and it can omit fields you did ask for when the filesystem cannot supply them. You must check stx_mask before trusting a field.</p>
+<p>Industry observers note that when a field is unsupported, the kernel clears its mask bit and either leaves a fabricated compatibility value or zeroes the field. For example, stx_btime can be all zeros with STATX_BTIME clear. Never use a zero timestamp as a real timestamp.</p>
+<p>According to recent reports, the core fields mirror struct stat: stx_mode, stx_nlink, stx_uid, stx_gid, stx_ino, stx_size, stx_blocks, device numbers, and the four timestamps. Timestamps are struct statx_timestamp with a signed 64-bit seconds field and a 32-bit nanosecond field, so they do not overflow in 2038.</p>
+<p>The extended fields are where the useful details live:.</p>
+<p>Industry observers note that the exact struct grows over time, which is why the kernel enforces a mask and why you should compile against current headers rather than copying a struct definition from a blog post. The man page for Linux man-pages 6.20 documents fields that do not exist in the 6.12 headers on the machine used for the lab below.</p>
+<p>In a recent development, this program has modes for info, size, btime, none, fd, symlink, and err. It prints the returned mask in both hex and readable bit names, because that mask is the part people skip.</p>
+<p>Compile and set up a few test objects:.</p>
+<p id="sec-mid-5097">Here is the output on Debian 13, kernel 6.12.122+deb13-amd64, glibc 2.41, gcc 14.2.0, as an unprivileged uid 1000 user. The files were on ext4 (/etc/hostname), tmpfs (/tmp/statxlab/file), and procfs (/proc/self/status).</p>
+<p>The first surprise is the requested-mask test. Asking for STATX_SIZE alone returned 0x17ff, which includes nearly all of STATX_BASIC_STATS plus STATX_MNT_ID, but not STATX_BTIME. Asking for mask 0 returned the same 0x17ff. On this kernel, the VFS filled everything cheaply available and set the mask bits accordingly. A network filesystem with expensive attributes is where you would expect a tighter returned mask, but the rule is the same: the returned mask, not the request, is the truth.</p>
+<p>The second is filesystem variation. ext4 returned 0x3fff, including BTIME and DIOALIGN. tmpfs returned 0x1fff — it reports birth time, but not direct-I/O alignment. procfs returned 0x17ff — no birth time, no DIO alignment. A statx caller that checks only its request mask and reads stx_btime unconditionally would treat procfs's zero as a 1970 creation date.</p>
+<p>Industry observers note that the third is attribute masks. On ext4, stx_attributes_mask was 0x303874; on tmpfs 0x303070; on procfs 0x303000. Those masks are how the kernel states "these attribute bits mean something here." After chattr +d on the tmpfs file, stx_attributes became 0x40 (STATX_ATTR_NODUMP). Both / and /proc reported 0x2000 (STATX_ATTR_MOUNT_ROOT), which is expected at mount roots. If a file has STATX_ATTR_VERITY or STATX_ATTR_IMMUTABLE, check that the bit is also in stx_attributes_mask before concluding the filesystem enforces it.</p>
+<p>According to recent reports, AT_EMPTY_PATH worked on an O_PATH descriptor, and a NULL path with the flag also worked on 6.12 (as documented for 6.11+). Without the flag, an empty path fails with ENOENT. The symlink test indicates why AT_SYMLINK_NOFOLLOW matters: following the link reported the regular target (mode=100664, size 0), while nofollow reported the symlink itself (mode=120777, size 4, the length of file).</p>
+<p>Recent findings suggest that finally, the error paths are worth handling precisely. A reserved mask bit and an invalid flag both returned EINVAL. A missing path returned ENOENT, and an invalid dirfd returned EBADF.</p>
+<p>It has been revealed that birth time is not ctime. stx_ctime changes on chmod, chown, rename, and hard-link operations. stx_btime is the filesystem's creation timestamp where one exists. Backups, cleanup jobs, and "fresh files since yesterday" reports that use ctime are answering a different question. Check STATX_BTIME in stx_mask and fall back to ctime or mtime explicitly when it is absent.</p>
+<p>Mount identity through a file descriptor. stx_mnt_id lets a tool tell whether a path is on the mount it expects, including over bind mounts. If you need an ID that cannot be reused after unmount, request STATX_MNT_ID_UNIQUE (Linux 6.8+) and check the mask. The man page ties the classic ID to the first field of /proc/self/mountinfo, which makes it easy to correlate with statmount(2) and listmount(2).</p>
+<p>According to recent reports, direct I/O buffers and offsets. A program opening a file with O_DIRECT needs the right alignment. On the ext4 test file, stx_dio_mem_align=512 and stx_dio_offset_align=512. On tmpfs and procfs both were zero, meaning the filesystem does not support direct I/O, not that 1-byte alignment is fine. Treat zero as "unsupported" and check STATX_DIOALIGN in stx_mask. Filesystems such as ext4, f2fs, and xfs support the query on regular files since Linux 6.1.</p>
+<p>Industry observers note that avoiding path races. If you already hold an O_PATH or directory descriptor and want metadata for that exact object, apply AT_EMPTY_PATH to the descriptor instead of re-resolving a pathname. This composes with the rest of the *at family and avoids the classic check-then-reopen gap.</p>
+<p>It has been revealed that seccomp and sandbox allowlists. statx is a system call; on x86-64 it is number 332. A sandbox policy that only permits stat, fstat, and newfstatat can block modern callers with EPERM or make them fall back to the older calls if they handle ENOSYS or EPERM explicitly. Add statx to the allowlist when a tool needs birth time or the extended fields, and test the policy rather than assuming glibc hides the difference.</p>
+<p>Recent findings suggest that network filesystems. AT_STATX_DONT_SYNC returns cached attributes without a round trip; AT_STATX_FORCE_SYNC forces synchronization with the server. If a monitoring loop only needs approximate ages, AT_STATX_DONT_SYNC can be the difference between a local check and a network request per file. Be explicit about the trade-off.</p>
+<p>statx exists on Linux 4.11 and newer, with glibc support since 2.28. On older kernels the syscall returns ENOSYS; applications that care about old kernels should fall back to fstatat(2) and accept that birth time, mount ID, and DIO alignment are unavailable. Compile-time detection via #ifdef STATX_BTIME protects source portability; runtime checking of stx_mask protects correctness.</p>
+<p>A short checklist before you rely on a field:.</p>
+<p id="sec-end-5097">Recent findings suggest that stat(2) is still the right call when you need only the classic fields and want maximum compatibility. statx(2) is what you reach for when creation time, mount identity, attribute flags, or direct-I/O alignment are part of the question — and when you are willing to read the mask that tells you what the filesystem actually answered.</p>
+<div style="margin:16px 0;padding:12px 16px;background:rgba(37,99,235,0.05);border-left:3px solid #2563eb;border-radius:6px;font-size:14px;"><strong>📌 Read also:</strong><ul style="margin:6px 0 0 0;padding-left:18px;"><li><a href="ink-stars-jack-oconnell-guy-pearce-talk-the-birth-of-clickbait-ol-4125.html" style="color:var(--primary,#2563eb);font-weight:600;text-decoration:none;">‘Ink’ Stars Jack O’Connell &amp; Guy Pearce Talk The Birth Of Clickbait, Old Fleet Street &amp; The Magic Of Danny Boyle: “He’s Indefatigable”</a></li><li><a href="industry-news-trans-troops-cant-be-forced-to-serve-as-assigned-bi-4855.html" style="color:var(--primary,#2563eb);font-weight:600;text-decoration:none;">Industry News: Trans troops can’t be forced to serve as assigned birth sex, federal judge rules</a></li></ul></div>
+<p style="margin-top: 25px;">
+<a href="https://dev.to/lyraalishaikh/your-file-has-a-birth-time-practical-statx-on-linux-4168" rel="nofollow noopener" style="color: #0d6efd; text-decoration: none; font-weight: bold;" target="_blank">
+                        → Read original article
+                    </a>
+</p>
+</div>
+<div style="text-align:center; margin:20px 0;">
+<script type="text/javascript">
+        atOptions = {
+            'key' : 'f9e40eb3b3cd05f1038aac7b36b33ad2',
+            'format' : 'iframe',
+            'height' : 90,
+            'width' : 728,
+            'params' : {}
+        };
+    </script>
+<script src="https://upholdbrilliancerecast.com/f9e40eb3b3cd05f1038aac7b36b33ad2/invoke.js" type="text/javascript"></script>
+</div>
+
+        
+    <nav aria-label="Article navigation" style="display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px;margin-top:22px;padding:14px;background:var(--bg-color,#f8fafc);border:1px solid var(--border,#e2e8f0);border-radius:8px;font-size:13px;">
+        <div><a href="what-happens-when-two-ai-agents-write-to-the-same-sqlite-database-5096.html" style="color:var(--primary,#2563eb);text-decoration:none;font-weight:600;">&larr; Newer: #5096. What Happens When Two AI Agents Write to the Same SQLit</a></div>
+        <div><a href="how-to-test-an-ai-ticket-classifier-that-gets-95-right-5099.html" style="color:var(--primary,#2563eb);text-decoration:none;font-weight:600;">Older: #5099. How to Test an AI Ticket Classifier That Gets 95% Right &rarr;</a></div>
+    </nav>
+    
+        
+    <div style="margin-top: 28px; padding-top: 18px; border-top: 1px dashed var(--border, #e2e8f0);">
+        <h3 style="font-size: 16px; margin: 0 0 12px 0; color: var(--text-main, #1e293b);">🔗 Related Articles</h3>
+        
+        <a href="code-or-timeline-two-ways-to-time-a-title-card-5095.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #5095. Code or timeline? Two ways to time a title card
+        </a>
+        
+        <a href="why-it-might-be-time-for-your-own-debut-5039.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #5039. Why It Might Be Time for Your Own Debut
+        </a>
+        
+        <a href="latest-update-tims-billing-ai-cuts-call-handling-time-by-86-4985.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #4985. Latest Update: TIM's Billing AI Cuts Call Handling Time by 86%
+        </a>
+        
+        <a href="nvidia-is-down-28-for-2026-heres-what-history-indicates-about-the-4978.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #4978. Nvidia Is Down 28% for 2026. Here's What History Indicates About the Year After a Down Year. (Hint: It's a Smart Time to Buy)
+        </a>
+        
+    </div>
+    
+        
+    <div style="margin-top:22px;padding:14px 16px;border:1px solid var(--border,#e2e8f0);border-radius:8px;font-size:13px;">
+        <div style="font-weight:700;margin-bottom:8px;color:var(--text-main,#1e293b);">⚡ Freshly Published Articles</div>
+        <ul style="margin:0;padding-left:18px;"><li style="margin-bottom:5px;"><a href="rune-an-oss-go-based-native-gpu-accelerated-ide-with-a-contributo-5100.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #5100. Rune, an OSS Go-Based Native GPU-Accelerated IDE, with a Contributor Revenue-Sharing Program</a></li><li style="margin-bottom:5px;"><a href="my-2027-goals-write-more-ship-more-games-and-finally-learn-market-5094.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #5094. My 2027 goals: write more, ship more games, and finally learn marketing</a></li><li style="margin-bottom:5px;"><a href="code-or-timeline-two-ways-to-time-a-title-card-5095.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #5095. Code or timeline? Two ways to time a title card</a></li><li style="margin-bottom:5px;"><a href="what-happens-when-two-ai-agents-write-to-the-same-sqlite-database-5096.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #5096. What Happens When Two AI Agents Write to the Same SQLite Database?</a></li><li style="margin-bottom:5px;"><a href="breaking-your-file-has-a-birth-time-practical-statx-on-linux-5097.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #5097. Breaking: Your File Has a Birth Time: Practical statx on Linux</a></li><li style="margin-bottom:5px;"><a href="how-to-test-an-ai-ticket-classifier-that-gets-95-right-5099.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #5099. How to Test an AI Ticket Classifier That Gets 95% Right</a></li><li style="margin-bottom:5px;"><a href="how-i-work-out-which-side-of-the-plane-gets-the-sun-5101.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #5101. How I work out which side of the plane gets the sun</a></li><li style="margin-bottom:5px;"><a href="tech-report-transfer-learning-and-foundation-models-ch08-engineer-5102.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #5102. Tech Report: Transfer Learning and Foundation Models — Ch.08: Engineering and Deployment [EN]</a></li><li style="margin-bottom:5px;"><a href="industry-news-transfer-learning-and-foundation-models-ch05-parame-5103.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #5103. Industry News: Transfer Learning and Foundation Models — Ch.05: Parameter Efficient Tuning [EN]</a></li><li style="margin-bottom:5px;"><a href="hands-on-batch-restoring-old-family-photos-with-browser-side-encr-5105.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #5105. Hands-on: batch-restoring old family photos with browser-side encryption (Hereagain)</a></li><li style="margin-bottom:5px;"><a href="massive-aaa-open-world-rpg-will-officially-be-unplayable-forever--4993.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #4993. Massive AAA Open-World RPG Will Officially Be Unplayable Forever On January 31</a></li><li style="margin-bottom:5px;"><a href="prediction-jensen-huang-will-be-out-as-nvidias-ceo-again-by-the-e-4969.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #4969. Prediction: Jensen Huang Will Be Out as Nvidia&#x27;s CEO Again By the End of 2027</a></li></ul>
+    </div>
+    
+        <footer style="margin-top:28px; padding-top:16px; border-top:1px solid var(--border); font-size:13px; color:var(--text-muted); display:flex; flex-wrap:wrap; gap:14px; justify-content:space-between;">
+            <span>&copy; Global News Desk</span>
+            <span style="display:flex; gap:14px; flex-wrap:wrap;">
+                <a href="../index.html" style="color:var(--primary); text-decoration:none;">Home</a>
+                <a href="../about.html" style="color:var(--primary); text-decoration:none;">About</a>
+                <a href="../editorial-policy.html" style="color:var(--primary); text-decoration:none;">Editorial Policy</a>
+                <a href="../sitemap.html" style="color:var(--primary); text-decoration:none;">Sitemap</a>
+                <a href="../feed.xml" style="color:var(--primary); text-decoration:none;">RSS</a>
+            </span>
+        </footer>
+    </div>
+    <script>
+        (function() {
+            const saved = localStorage.getItem('themeMode');
+            if (saved === 'dark' || saved === 'oled' || (!saved && new Date().getHours() >= 18)) {
+                document.body.classList.add('dark-mode');
+            }
+            const btn = document.querySelector('.top-nav .ctrl-btn');
+            if (btn) {
+                btn.onclick = function() {
+                    document.body.classList.toggle('dark-mode');
+                    localStorage.setItem('themeMode', document.body.classList.contains('dark-mode') ? 'dark' : 'light');
+                };
+            }
+        })();
+    </script>
+</body>
+</html>
